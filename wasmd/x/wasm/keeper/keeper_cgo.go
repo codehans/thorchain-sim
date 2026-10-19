@@ -67,6 +67,14 @@ func NewKeeper(
 	for _, o := range preOpts {
 		o.apply(keeper)
 	}
+	keeper.simulationVMConfig = wasmvmtypes.VMConfig{
+		Cache: wasmvmtypes.CacheOptions{
+			AvailableCapabilities:    availableCapabilities,
+			MemoryCacheSizeBytes:     wasmvmtypes.NewSizeMebi(nodeConfig.MemoryCacheSize),
+			InstanceMemoryLimitBytes: wasmvmtypes.NewSizeMebi(contractMemoryLimit),
+		},
+		WasmLimits: vmConfig.WasmLimits,
+	}
 	// only set the wasmvm if no one set this in the options
 	// NewVM does a lot, so better not to create it and silently drop it.
 	if keeper.wasmVM == nil {

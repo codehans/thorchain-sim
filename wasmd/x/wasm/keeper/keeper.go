@@ -93,6 +93,7 @@ type Keeper struct {
 	portKeeper            types.PortKeeper
 	capabilityKeeper      types.CapabilityKeeper
 	wasmVM                types.WasmEngine
+	simulationVMConfig    wasmvmtypes.VMConfig
 	wasmVMQueryHandler    WasmVMQueryHandler
 	wasmVMResponseHandler WasmVMResponseHandler
 	messenger             Messenger
@@ -183,9 +184,9 @@ func (k Keeper) create(ctx context.Context, creator sdk.AccAddress, wasmCode []b
 	isSimulation := sdkCtx.ExecMode() == sdk.ExecModeSimulate
 	if isSimulation {
 		// only simulate storing the code, no files are written
-		checksum, gasUsed, err = k.wasmVM.SimulateStoreCode(wasmCode, gasLeft)
+		checksum, gasUsed, err = k.wasmEngine(ctx).SimulateStoreCode(wasmCode, gasLeft)
 	} else {
-		checksum, gasUsed, err = k.wasmVM.StoreCode(wasmCode, gasLeft)
+		checksum, gasUsed, err = k.wasmEngine(ctx).StoreCode(wasmCode, gasLeft)
 	}
 	k.consumeRuntimeGas(sdkCtx, gasUsed)
 	if err != nil {
@@ -194,7 +195,7 @@ func (k Keeper) create(ctx context.Context, creator sdk.AccAddress, wasmCode []b
 	// simulation gets default value for capabilities
 	var requiredCapabilities string
 	if !isSimulation {
-		report, err := k.wasmVM.AnalyzeCode(checksum)
+		report, err := k.wasmEngine(ctx).AnalyzeCode(checksum)
 		if err != nil {
 			return 0, checksum, errorsmod.Wrap(types.ErrCreateFailed, err.Error())
 		}
@@ -235,7 +236,7 @@ func (k Keeper) importCode(ctx context.Context, codeID uint64, codeInfo types.Co
 			return types.ErrCreateFailed.Wrap(errorsmod.Wrap(err, "uncompress wasm archive").Error())
 		}
 	}
-	newCodeHash, err := k.wasmVM.StoreCodeUnchecked(wasmCode)
+	newCodeHash, err := k.wasmEngine(ctx).StoreCodeUnchecked(wasmCode)
 	if err != nil {
 		return errorsmod.Wrap(types.ErrCreateFailed, err.Error())
 	}
@@ -347,7 +348,7 @@ func (k Keeper) instantiate(
 
 	// instantiate wasm contract
 	gasLeft := k.runtimeGasForContract(sdkCtx)
-	res, gasUsed, err := k.wasmVM.Instantiate(codeInfo.CodeHash, env, info, initMsg, vmStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
+	res, gasUsed, err := k.wasmEngine(ctx).Instantiate(codeInfo.CodeHash, env, info, initMsg, vmStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
 	k.consumeRuntimeGas(sdkCtx, gasUsed)
 	if err != nil {
 		return nil, nil, errorsmod.Wrap(types.ErrVMError, err.Error())
@@ -368,7 +369,7 @@ func (k Keeper) instantiate(
 	contractInfo := types.NewContractInfo(codeID, creator, admin, label, createdAt)
 
 	// check for IBC flag
-	report, err := k.wasmVM.AnalyzeCode(codeInfo.CodeHash)
+	report, err := k.wasmEngine(ctx).AnalyzeCode(codeInfo.CodeHash)
 	if err != nil {
 		return nil, nil, errorsmod.Wrap(types.ErrVMError, err.Error())
 	}
@@ -440,7 +441,7 @@ func (k Keeper) execute(ctx context.Context, contractAddress, caller sdk.AccAddr
 	// prepare querier
 	querier := k.newQueryHandler(sdkCtx, contractAddress)
 	gasLeft := k.runtimeGasForContract(sdkCtx)
-	res, gasUsed, execErr := k.wasmVM.Execute(codeInfo.CodeHash, env, info, msg, prefixStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
+	res, gasUsed, execErr := k.wasmEngine(ctx).Execute(codeInfo.CodeHash, env, info, msg, prefixStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
 	k.consumeRuntimeGas(sdkCtx, gasUsed)
 	if execErr != nil {
 		return nil, errorsmod.Wrap(types.ErrVMError, execErr.Error())
@@ -499,7 +500,7 @@ func (k Keeper) migrate(
 	}
 
 	// check for IBC flag
-	report, err := k.wasmVM.AnalyzeCode(newCodeInfo.CodeHash)
+	report, err := k.wasmEngine(ctx).AnalyzeCode(newCodeInfo.CodeHash)
 	switch {
 	case err != nil:
 		return nil, errorsmod.Wrap(types.ErrVMError, err.Error())
@@ -519,7 +520,7 @@ func (k Keeper) migrate(
 
 	// check for migrate version
 	oldCodeInfo := k.GetCodeInfo(ctx, contractInfo.CodeID)
-	oldReport, err := k.wasmVM.AnalyzeCode(oldCodeInfo.CodeHash)
+	oldReport, err := k.wasmEngine(ctx).AnalyzeCode(oldCodeInfo.CodeHash)
 	if err != nil {
 		return nil, errorsmod.Wrap(types.ErrVMError, err.Error())
 	}
@@ -606,7 +607,7 @@ func (k Keeper) callMigrateEntrypoint(
 		Sender:            senderAddress.String(),
 		OldMigrateVersion: oldMigrateVersion,
 	}
-	res, gasUsed, err := k.wasmVM.MigrateWithInfo(newChecksum, env, msg, migrateInfo, vmStore, cosmwasmAPI, &querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
+	res, gasUsed, err := k.wasmEngine(sdkCtx).MigrateWithInfo(newChecksum, env, msg, migrateInfo, vmStore, cosmwasmAPI, &querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
 
 	k.consumeRuntimeGas(sdkCtx, gasUsed)
 	if err != nil {
@@ -648,7 +649,7 @@ func (k Keeper) Sudo(ctx context.Context, contractAddress sdk.AccAddress, msg []
 	// prepare querier
 	querier := k.newQueryHandler(sdkCtx, contractAddress)
 	gasLeft := k.runtimeGasForContract(sdkCtx)
-	res, gasUsed, execErr := k.wasmVM.Sudo(codeInfo.CodeHash, env, msg, prefixStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
+	res, gasUsed, execErr := k.wasmEngine(ctx).Sudo(codeInfo.CodeHash, env, msg, prefixStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), gasLeft, costJSONDeserialization)
 	k.consumeRuntimeGas(sdkCtx, gasUsed)
 	if execErr != nil {
 		return nil, errorsmod.Wrap(types.ErrVMError, execErr.Error())
@@ -694,7 +695,7 @@ func (k Keeper) reply(ctx sdk.Context, contractAddress sdk.AccAddress, reply was
 	querier := k.newQueryHandler(ctx, contractAddress)
 	gasLeft := k.runtimeGasForContract(ctx)
 
-	res, gasUsed, execErr := k.wasmVM.Reply(codeInfo.CodeHash, env, reply, prefixStore, cosmwasmAPI, querier, k.gasMeter(ctx), gasLeft, costJSONDeserialization)
+	res, gasUsed, execErr := k.wasmEngine(ctx).Reply(codeInfo.CodeHash, env, reply, prefixStore, cosmwasmAPI, querier, k.gasMeter(ctx), gasLeft, costJSONDeserialization)
 	k.consumeRuntimeGas(ctx, gasUsed)
 	if execErr != nil {
 		return nil, errorsmod.Wrap(types.ErrVMError, execErr.Error())
@@ -889,7 +890,7 @@ func (k Keeper) QuerySmart(ctx context.Context, contractAddr sdk.AccAddress, req
 	querier := k.newQueryHandler(sdkCtx, contractAddr)
 
 	env := types.NewEnv(sdkCtx, contractAddr)
-	queryResult, gasUsed, qErr := k.wasmVM.Query(codeInfo.CodeHash, env, req, prefixStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), k.runtimeGasForContract(sdkCtx), costJSONDeserialization)
+	queryResult, gasUsed, qErr := k.wasmEngine(ctx).Query(codeInfo.CodeHash, env, req, prefixStore, cosmwasmAPI, querier, k.gasMeter(sdkCtx), k.runtimeGasForContract(sdkCtx), costJSONDeserialization)
 	k.consumeRuntimeGas(sdkCtx, gasUsed)
 	if qErr != nil {
 		return nil, errorsmod.Wrap(types.ErrVMError, qErr.Error())
@@ -973,6 +974,19 @@ func (k Keeper) contractInstance(ctx context.Context, contractAddress sdk.AccAdd
 	}
 	var codeInfo types.CodeInfo
 	k.cdc.MustUnmarshal(codeInfoBz, &codeInfo)
+	if simulation, ok := simulationFromContext(ctx); ok {
+		if checksum, found := simulation.overrides[contractAddress.String()]; found {
+			codeInfo.CodeHash = append([]byte(nil), checksum...)
+		}
+		if err := simulation.engine.ensure(codeInfo.CodeHash); err != nil {
+			return contractInfo, codeInfo, nil, err
+		}
+		if k.IsPinnedCode(ctx, contractInfo.CodeID) {
+			if err := simulation.engine.Pin(codeInfo.CodeHash); err != nil {
+				return contractInfo, codeInfo, nil, err
+			}
+		}
+	}
 	prefixStoreKey := types.GetContractStorePrefix(contractAddress)
 	prefixStore := prefix.NewStore(runtime.KVStoreAdapter(k.storeService.OpenKVStore(ctx)), prefixStoreKey)
 	return contractInfo, codeInfo, types.NewStoreAdapter(prefixStore), nil
@@ -1146,7 +1160,7 @@ func (k Keeper) GetByteCode(ctx context.Context, codeID uint64) ([]byte, error) 
 		return nil, nil
 	}
 	k.cdc.MustUnmarshal(codeInfoBz, &codeInfo)
-	return k.wasmVM.GetCode(codeInfo.CodeHash)
+	return k.wasmEngine(ctx).GetCode(codeInfo.CodeHash)
 }
 
 // pinCode pins the wasm contract in wasmvm cache
@@ -1169,7 +1183,7 @@ func (k Keeper) pinCode(ctx context.Context, codeID uint64) error {
 	// Add the new code to pin
 	checksums = append(checksums, codeInfo.CodeHash)
 
-	err = k.wasmVM.SyncPinnedCodes(checksums)
+	err = k.wasmEngine(ctx).SyncPinnedCodes(checksums)
 	if err != nil {
 		return errorsmod.Wrap(types.ErrSyncPinnedCodesFailed, err.Error())
 	}
@@ -1205,7 +1219,7 @@ func (k Keeper) unpinCode(ctx context.Context, codeID uint64) error {
 		return err
 	}
 
-	err = k.wasmVM.SyncPinnedCodes(checksums)
+	err = k.wasmEngine(ctx).SyncPinnedCodes(checksums)
 	if err != nil {
 		return errorsmod.Wrap(types.ErrSyncPinnedCodesFailed, err.Error())
 	}
@@ -1295,7 +1309,7 @@ func (k Keeper) InitializePinnedCodes(ctx context.Context) error {
 		return nil
 	}
 
-	if err := k.wasmVM.SyncPinnedCodes(checksums); err != nil {
+	if err := k.wasmEngine(ctx).SyncPinnedCodes(checksums); err != nil {
 		return errorsmod.Wrap(types.ErrPinContractFailed, err.Error())
 	}
 	return nil
