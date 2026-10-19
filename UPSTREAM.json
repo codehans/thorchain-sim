@@ -18,5 +18,8 @@
     "toolchain": "go1.26.9",
     "wasmvm": "v2.2.9",
     "cosmos_sdk": "v0.53.0"
-  }
+  },
+  "profile": "develop",
+  "sync_compatible_with_current_mainnet": false,
+  "consensus_version_label": "3.20.0"
 }

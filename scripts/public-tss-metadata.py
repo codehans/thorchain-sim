@@ -2,7 +2,9 @@
 """Reproduce or verify node-only public helpers without private signing imports."""
 from pathlib import Path
 import argparse
-root=Path(__file__).resolve().parent.parent/'thornode'
+check=argparse.ArgumentParser();check.add_argument('--check',action='store_true');check.add_argument('--profile',choices=['develop','mainnet'],default='develop');args=check.parse_args()
+root=Path(__file__).resolve().parent.parent
+root=root/('mainnet/thornode' if args.profile=='mainnet' else 'thornode')
 
 def function(source,name):
     start=source.index(f'func {name}(')
@@ -31,7 +33,6 @@ import (
 )
 
 '''+peer+'\n\n'+threshold+'\n'
-check=argparse.ArgumentParser();check.add_argument('--check',action='store_true');args=check.parse_args()
 for filename,text in [('rounds.go',rounds),('helpers.go',helpers)]:
     path=root/'common/tssmeta'/filename
     if args.check:
