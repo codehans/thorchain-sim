@@ -47,6 +47,29 @@ mod arb_lot {
                 .sum()
         })
     }
+    pub(crate) fn reserve_capacities(storage: &dyn Storage, config: &Config) -> [Uint128; 2] {
+        let mut capacities = [Side::Base, Side::Quote].map(|side| {
+            Pool::iter(storage, &side, &None::<Decimal>)
+                .map(|item| item.total())
+                .sum::<Uint128>()
+        });
+        let mut reserves = [cosmwasm_std::Uint256::zero(); 2];
+        for range in crate::ranges::Range::list(storage, None, usize::MAX, None).unwrap() {
+            if range.base >= config.range_min && range.ask < range.high {
+                reserves[0] += cosmwasm_std::Uint256::from(range.base.atomics());
+            }
+            if range.quote >= config.range_min && range.bid > range.low {
+                reserves[1] += cosmwasm_std::Uint256::from(range.quote.atomics());
+            }
+        }
+        for index in 0..2 {
+            capacities[index] += Uint128::try_from(
+                reserves[index] / cosmwasm_std::Uint256::from(Decimal::one().atomics()),
+            )
+            .unwrap();
+        }
+        capacities
+    }
     pub(crate) fn probe(
         storage: &dyn Storage,
         config: &Config,
@@ -228,6 +251,16 @@ fn exact_quote(
     cap: Option<u128>,
     counts: &Counts,
 ) -> Option<ArbLot> {
+    quote_with_retry(snapshot, actor_env, req, cap, counts, true)
+}
+fn quote_with_retry(
+    snapshot: &Snapshot,
+    actor_env: &Env,
+    req: &ArbQuoteRequest,
+    cap: Option<u128>,
+    counts: &Counts,
+    halve_on_failure: bool,
+) -> Option<ArbLot> {
     let max_depth = if req.offer_denom == "rune" {
         20_000
     } else {
@@ -300,6 +333,9 @@ fn exact_quote(
                     }
                 }
             }
+        }
+        if !halve_on_failure {
+            return None;
         }
         amount /= 2;
     }
@@ -600,6 +636,15 @@ fn full_run(data: &Dataset, normal_count: usize) -> ResultRow {
     row
 }
 fn bulk(data: &Dataset, amounts: &[(bool, u128)]) -> ResultRow {
+    bulk_capacity(data, amounts, false, false, false)
+}
+fn bulk_capacity(
+    data: &Dataset,
+    amounts: &[(bool, u128)],
+    reserve_capacity: bool,
+    total: bool,
+    strict: bool,
+) -> ResultRow {
     use rujira_rs::exchange::SwapContext;
     let counts = Rc::new(Counts::default());
     let mut inner = MemoryStorage::default();
@@ -611,7 +656,11 @@ fn bulk(data: &Dataset, amounts: &[(bool, u128)]) -> ResultRow {
         counts: counts.clone(),
     };
     let start = Instant::now();
-    let capacities = arb_lot::capacities(&storage, &data.cfg);
+    let capacities = if reserve_capacity {
+        arb_lot::reserve_capacities(&storage, &data.cfg)
+    } else {
+        arb_lot::capacities(&storage, &data.cfg)
+    };
     let mut actor_env = data.env.clone();
     actor_env.contract.address = Addr::unchecked(&data.snapshot.own_address);
     let mut best: Option<arb_lot::Probe> = None;
@@ -628,7 +677,14 @@ fn bulk(data: &Dataset, amounts: &[(bool, u128)]) -> ResultRow {
             ask_denom: data.cfg.denoms.ask(&side).to_string(),
             max_offer: Some(cap),
         };
-        let Some(lot) = exact_quote(&data.snapshot, &actor_env, &req, Some(amount), &counts) else {
+        let Some(lot) = quote_with_retry(
+            &data.snapshot,
+            &actor_env,
+            &req,
+            Some(amount),
+            &counts,
+            !strict,
+        ) else {
             continue;
         };
         let Some(probe) = arb_lot::probe(&storage, &data.cfg, &side, &lot) else {
@@ -642,7 +698,23 @@ fn bulk(data: &Dataset, amounts: &[(bool, u128)]) -> ResultRow {
                 q += coin.amount.u128();
             }
         }
-        let value = b * 2 + q;
+        let mut value = b * 2 + q;
+        if total {
+            let plan: PlannedLot = from_json(&lot.plan).unwrap();
+            let deps = mock_dependencies();
+            let (expanded, projection) =
+                project_candidate(&data.snapshot, deps.as_ref(), &actor_env, &plan).unwrap();
+            let key = planner::key(expanded.last().unwrap()).unwrap();
+            let gross = projection
+                .credits
+                .iter()
+                .find(|credit| (&credit.tx_id, credit.index) == (&key.0, key.1))
+                .unwrap()
+                .amount
+                .u128();
+            value +=
+                (gross - lot.ask.amount.u128()) * if lot.ask.denom == "btc-btc" { 2 } else { 1 };
+        }
         if value > result.value {
             result.value = value;
             result.base = b;
@@ -692,7 +764,107 @@ fn geometric(data: &Dataset, levels: usize) -> Vec<(bool, u128)> {
     }
     amounts
 }
+fn capacity_search(data: &Dataset, raw: bool, total: bool) -> ResultRow {
+    let mut st = MemoryStorage::default();
+    for (k, v) in &data.records {
+        st.set(k, v)
+    }
+    let internal = if raw {
+        arb_lot::reserve_capacities(&st, &data.cfg)
+    } else {
+        arb_lot::capacities(&st, &data.cfg)
+    }
+    .map(|x| x.u128());
+    let caps = [internal[0].min(10_000), internal[1].min(20_000)];
+    let initial = [true, false]
+        .into_iter()
+        .flat_map(|dir| {
+            [10_000u128, 5000, 2500].map(|bps| (dir, caps[usize::from(!dir)] * bps / 10_000))
+        })
+        .collect::<Vec<_>>();
+    let first = bulk_capacity(data, &initial, raw, total, true);
+    let refinement = if first.value == 0 {
+        [true, false]
+            .into_iter()
+            .flat_map(|dir| {
+                [1250u128, 312, 78].map(|bps| (dir, caps[usize::from(!dir)] * bps / 10_000))
+            })
+            .collect::<Vec<_>>()
+    } else {
+        let dir = first.direction == "base";
+        [5u128, 6, 7, 9, 10, 12]
+            .map(|n| (dir, (first.amount * n / 8).min(caps[usize::from(!dir)])))
+            .to_vec()
+    };
+    let second = bulk_capacity(data, &refinement, raw, total, true);
+    if second.value > first.value {
+        second
+    } else {
+        first
+    }
+}
+fn capacity_comparison() {
+    let corpus = vec![
+        fixture("flat-small-edge", &[("1.8", 20_000)], &[], 0, &[]),
+        fixture("flat-very-small-edge", &[("1.94", 20_000)], &[], 0, &[]),
+        fixture("flat-dust-edge", &[("1.95", 20_000)], &[], 0, &[]),
+        fixture("flat-large-edge", &[("1.3", 20_000)], &[], 0, &[]),
+        fixture(
+            "tiered",
+            &[("1.5", 2000), ("1.8", 8000), ("2.2", 10_000)],
+            &[],
+            0,
+            &[],
+        ),
+        fixture("reverse-small-edge", &[], &[("2.2", 40_000)], 0, &[]),
+        fixture(
+            "no-arb-spread",
+            &[("2.1", 20_000)],
+            &[("1.9", 40_000)],
+            0,
+            &[],
+        ),
+        fixture("range-only", &[], &[], 5, &[("rune", "btc-btc", 25_000)]),
+        fixture(
+            "orders-ranges",
+            &[("2.05", 2000), ("2.4", 8000)],
+            &[("1.7", 20_000)],
+            5,
+            &[("rune", "btc-btc", 25_000)],
+        ),
+        fixture(
+            "queue-counterflow",
+            &[("2.1", 20_000)],
+            &[("1.9", 40_000)],
+            0,
+            &[("rune", "btc-btc", 60_000), ("btc-btc", "rune", 25_000)],
+        ),
+    ];
+    println!("case,objective,sliced_value,reserve_value,sliced_amount,reserve_amount,sliced_direction,reserve_direction");
+    for data in corpus {
+        for total in [false, true] {
+            let old = capacity_search(&data, false, total);
+            let raw = capacity_search(&data, true, total);
+            println!(
+                "{},{},{},{},{},{},{},{}",
+                data.name,
+                if total { "total" } else { "fin" },
+                old.value,
+                raw.value,
+                old.amount,
+                raw.amount,
+                old.direction,
+                raw.direction
+            );
+        }
+    }
+}
+
 fn main() {
+    if std::env::args().any(|arg| arg == "--capacity") {
+        capacity_comparison();
+        return;
+    }
     let mut corpus = vec![
         fixture("flat-small-edge", &[("1.8", 20_000)], &[], 0, &[]),
         fixture("flat-very-small-edge", &[("1.94", 20_000)], &[], 0, &[]),

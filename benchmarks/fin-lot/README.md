@@ -16,6 +16,8 @@ or an independent check of the native execution model. The Go/SDK replay corpus
 elsewhere in this repository measures actual native handlers, gas, settlement,
 and bank-realized surplus.
 
+For the later reserve-capacity bound comparison, see [CAPACITY.md](CAPACITY.md).
+
 ## Run
 
 Expected adjacent checkout layout:
@@ -53,7 +55,8 @@ Outputs:
 The `sources/*.19df5f64.rs` files are verbatim copies from that commit. A private
 reply-ID constant is exposed only through a harness shim with its original value 1.
 The build script adapts the frozen contract's optional `Arb` constructor/pattern
-syntax to the current shared interface by supplying `objective: None`; the frozen
+syntax to the current shared interface by supplying `objective: None` and rejecting
+the new `SettleArb` callback, which the historical caller cannot initiate; the frozen
 source files remain unchanged and the original matching policy is preserved.
 The remaining supporting crates are relative path dependencies on the adjacent
 contracts checkout. The metadata records their source hashes so changes can be

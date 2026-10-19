@@ -7,7 +7,7 @@ fn main() {
     println!("cargo:rerun-if-changed={}", baseline.display());
     println!("cargo:rerun-if-changed={}", interface.display());
     let mut source = fs::read_to_string(&baseline).unwrap();
-    if fs::read_to_string(interface)
+    if fs::read_to_string(&interface)
         .unwrap()
         .contains("objective: Option<ArbObjective>")
     {
@@ -19,6 +19,16 @@ fn main() {
                 "ExecuteMsg::Arb { then: None }",
                 "ExecuteMsg::Arb { then: None, objective: None }",
             );
+    }
+    if fs::read_to_string(&interface)
+        .unwrap()
+        .contains("SettleArb")
+    {
+        // The frozen caller cannot initiate the new settlement protocol.
+        source = source.replace(
+            "match msg {\n        ExecuteMsg::Swap(req)",
+            "match msg {\n        ExecuteMsg::SettleArb {} => Err(ContractError::Unauthorized {}),\n        ExecuteMsg::Swap(req)",
+        );
     }
     fs::write(
         PathBuf::from(env::var("OUT_DIR").unwrap()).join("contract_compat.rs"),
