@@ -5,6 +5,7 @@ package keeper
 import (
 	"encoding/binary"
 	"encoding/json"
+	"fmt"
 	"github.com/CosmWasm/wasmd/x/wasm/keeper/testdata"
 	"github.com/CosmWasm/wasmd/x/wasm/types"
 	wasmvm "github.com/CosmWasm/wasmvm/v2"
@@ -123,4 +124,44 @@ func TestSimulationNestedQueriesRepliesAndDiscardedWrites(t *testing.T) {
 	require.True(t, ks.BankKeeper.GetBalance(parent, recipient, "denom").IsZero())
 	_, err = ks.WasmKeeper.QuerySmart(parent, first.Contract, []byte(`{"sub_msg_result":{"id":7}}`))
 	require.Error(t, err)
+}
+
+func TestSimulationMigrationSelectsAddressOverrideAndPreservesPermissions(t *testing.T) {
+	parent, ks := CreateTestInput(t, false, AvailableCapabilities)
+	instance := InstantiateHackatomExampleContract(t, parent, ks)
+	original := ks.WasmKeeper.GetCodeInfo(parent, instance.CodeID).CodeHash
+	path := filepath.Join(t.TempDir(), "migrate.wasm")
+	code := append(append([]byte(nil), testdata.HackatomContractWasm()...), []byte{0, 2, 1, 'x'}...)
+	require.NoError(t, os.WriteFile(path, code, 0600))
+	child, _ := parent.CacheContext()
+	ctx, manifest, cleanup, err := ks.WasmKeeper.NewSimulationContext(child, []string{instance.Contract.String() + ":" + path}, "")
+	require.NoError(t, err)
+	defer cleanup()
+	simulation, _ := simulationFromContext(ctx)
+	spy := &simulationMigrationSpy{WasmEngine: simulation.engine.WasmEngine}
+	simulation.engine.WasmEngine = spy
+	verifier := RandomAccountAddress(t)
+	msg, err := json.Marshal(map[string]string{"verifier": verifier.String()})
+	require.NoError(t, err)
+	_, err = ks.ContractKeeper.Migrate(ctx, instance.Contract, RandomAccountAddress(t), instance.CodeID, msg)
+	require.Error(t, err)
+	require.Empty(t, spy.checksums)
+	_, err = ks.ContractKeeper.Migrate(ctx, instance.Contract, instance.CreatorAddr, instance.CodeID, msg)
+	require.NoError(t, err)
+	require.Len(t, spy.checksums, 1)
+	require.Equal(t, manifest[0].Checksum, fmt.Sprintf("%x", spy.checksums[0]))
+	require.NotEqual(t, original, spy.checksums[0])
+	require.NotEqual(t, string(ks.WasmKeeper.QueryRaw(parent, instance.Contract, []byte("config"))), string(ks.WasmKeeper.QueryRaw(ctx, instance.Contract, []byte("config"))))
+	require.Equal(t, original, ks.WasmKeeper.GetCodeInfo(parent, instance.CodeID).CodeHash)
+	require.Equal(t, original, ks.WasmKeeper.GetCodeInfo(ctx, instance.CodeID).CodeHash)
+}
+
+type simulationMigrationSpy struct {
+	types.WasmEngine
+	checksums [][]byte
+}
+
+func (s *simulationMigrationSpy) MigrateWithInfo(checksum wasmvm.Checksum, env vmtypes.Env, msg []byte, info vmtypes.MigrateInfo, store wasmvm.KVStore, api wasmvm.GoAPI, q wasmvm.Querier, meter wasmvm.GasMeter, limit uint64, cost vmtypes.UFraction) (*vmtypes.ContractResult, uint64, error) {
+	s.checksums = append(s.checksums, append([]byte(nil), checksum...))
+	return s.WasmEngine.MigrateWithInfo(checksum, env, msg, info, store, api, q, meter, limit, cost)
 }

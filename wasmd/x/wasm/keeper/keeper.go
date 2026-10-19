@@ -499,6 +499,14 @@ func (k Keeper) migrate(
 		return nil, errorsmod.Wrap(sdkerrors.ErrUnauthorized, "to use new code")
 	}
 
+	// Local simulation selects target migration bytecode by address, while
+	// preserving the real admin, code-ID and instantiate-permission checks.
+	if simulation, ok := simulationFromContext(ctx); ok {
+		if checksum, found := simulation.overrides[contractAddress.String()]; found {
+			newCodeInfo.CodeHash = append([]byte(nil), checksum...)
+		}
+	}
+
 	// check for IBC flag
 	report, err := k.wasmEngine(ctx).AnalyzeCode(newCodeInfo.CodeHash)
 	switch {
