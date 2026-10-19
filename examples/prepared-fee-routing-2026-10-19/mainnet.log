@@ -1,0 +1,11 @@
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain
+    simulation_prepared_fee_test.go:80: memoless module fee changed Pool RUNE 10000000000 -> 11000000023 without adding a swap
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard
+--- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit (0.14s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account (0.05s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain (0.04s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard (0.04s)
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/app	1.763s
