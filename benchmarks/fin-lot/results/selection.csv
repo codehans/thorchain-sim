@@ -1,0 +1,13 @@
+case,baseline_value,baseline_direction,baseline_amount,grid6_value,grid6_direction,grid6_amount,refined_value,refined_amount,dense_value,dense_amount,grid3_value,grid3_refined_value,grid3_us,grid3_refined_us,baseline_us,grid6_us,refined_us,baseline_rows,grid6_rows,refined_rows,baseline_projections,grid6_projections,refined_projections,bulk_grid3_us,bulk_grid3_refined_us,bulk_grid3_rows,bulk_grid3_refined_rows
+flat-small-edge,0,,0,182,base,2500,186,2187,186,2100,182,186,123,355,35,255,635,2,18,38,2,12,32,91,265,4,10
+flat-very-small-edge,0,,0,0,,0,0,0,2,100,0,0,121,121,35,245,246,2,18,18,2,12,12,88,87,4,4
+flat-dust-edge,0,,0,0,,0,0,0,0,0,0,0,121,122,35,242,244,2,18,18,2,12,12,88,88,4,4
+flat-large-edge,4918,base,10000,4918,base,10000,4918,10000,4918,10000,4918,4918,129,245,39,261,375,2,18,24,2,12,18,94,180,4,7
+flat-interior-optimum,246,base,10000,1110,base,5000,1110,5000,1112,5200,1110,1110,130,361,39,262,648,2,18,38,2,12,32,95,270,4,10
+tiered,0,,0,846,base,2500,852,2187,852,2100,846,852,149,413,41,293,728,5,45,94,2,12,32,106,300,9,20
+reverse-small-edge,0,,0,130,quote,5000,141,3750,142,3400,130,141,128,371,37,265,655,2,18,38,2,12,32,95,273,4,10
+no-arb-spread,0,,0,0,,0,0,0,0,0,0,0,233,233,70,463,467,4,36,36,4,24,24,175,174,8,8
+range-only,0,,0,619,base,2500,625,2812,626,2800,619,625,1684,3268,396,3051,6215,20,160,260,4,24,44,1303,2561,40,70
+orders-ranges,0,,0,638,base,2500,702,3750,704,3600,638,702,1469,2861,376,3001,5593,25,201,336,4,24,44,1054,1988,50,89
+queue-counterflow,0,,0,106,quote,2500,110,2812,112,3000,76,110,365,749,111,713,1330,4,36,66,4,24,44,313,627,8,14
+queue-both-directions,0,,0,3222,quote,10000,3222,10000,3222,10000,3222,3222,897,1812,290,1765,3252,4,34,64,4,24,44,826,1596,8,14

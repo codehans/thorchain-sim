@@ -1,0 +1,24 @@
+[package]
+name = "fin-lot-bench"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+cosmwasm-std = { version = "2.2.2", features = ["cosmwasm_2_0"] }
+cw-utils = "2.0.0"
+cw2 = "2.0.0"
+cw-storage-plus = "2.0.0"
+
+itertools = "0.14.0"
+rujira-fin = { path = "../../../rujira/contracts/rujira-fin", features = ["library"] }
+rujira-thorchain-arb = { path = "../../../rujira/contracts/rujira-thorchain-arb", features = ["library"] }
+rujira-rs = { path = "../../../rujira/packages/rujira-rs", features = ["interface-fin", "interface-thorchain-arb", "exchange"] }
+
+[features]
+library = []
+default = ["library"]
+
+[profile.release]
+debug = false
