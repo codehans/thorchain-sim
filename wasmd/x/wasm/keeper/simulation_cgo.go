@@ -91,5 +91,5 @@ func (k Keeper) NewSimulationContext(ctx sdk.Context, specs []string, cacheDir s
 		simulation.overrides[address] = append(wasmvm.Checksum(nil), checksum...)
 		manifest = append(manifest, SimulationCode{Address: address, Path: path, Checksum: hex.EncodeToString(checksum), CompileGas: gas})
 	}
-	return ctx.WithValue(simulationContextKey{}, simulation), manifest, cleanup, nil
+	return withSimulationNativeTrace(ctx.WithValue(simulationContextKey{}, simulation)), manifest, cleanup, nil
 }

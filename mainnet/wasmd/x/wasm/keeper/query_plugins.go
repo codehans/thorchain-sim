@@ -175,13 +175,7 @@ func (e QueryPlugins) HandleQuery(ctx sdk.Context, caller sdk.AccAddress, req wa
 	case req.Stargate != nil:
 		return e.Stargate(ctx, req.Stargate)
 	case req.Grpc != nil:
-		resp, err := e.Grpc(ctx, req.Grpc)
-		if err != nil {
-			return nil, err
-		}
-		// Marshaling the response here instead of inside the query
-		// plugin makes sure that the response is always protobuf encoded.
-		return proto.Marshal(resp)
+		return queryGrpcWithSimulationTrace(ctx, caller, req.Grpc, e.Grpc)
 	case req.Wasm != nil:
 		return e.Wasm(ctx, req.Wasm)
 	case req.Distribution != nil:
