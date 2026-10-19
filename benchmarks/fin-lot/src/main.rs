@@ -29,10 +29,7 @@ mod error {
     pub use rujira_fin::ContractError;
 }
 mod contract {
-    include!(concat!(
-        env!("CARGO_MANIFEST_DIR"),
-        "/sources/contract.19df5f64.rs"
-    ));
+    include!(concat!(env!("OUT_DIR"), "/contract_compat.rs"));
 }
 mod arb_lot {
     include!(concat!(
@@ -328,7 +325,6 @@ fn fixture(
             commits: vec![],
         },
         arb_market_makers: vec![ArbMarketMaker::Endblock(provider.to_string())],
-        arb_objective: rujira_rs::fin::ArbObjective::FinSurplus,
         arb_commits: vec![],
         tick: Tick::new(8),
         fee_maker: Decimal::zero(),
@@ -376,6 +372,9 @@ fn fixture(
     let mut actor_env = env.clone();
     actor_env.contract.address = provider.clone();
     let mut snapshot = Snapshot {
+        envelope: None,
+        opaque_depths: BTreeMap::new(),
+        raw_asgard_rune: Uint128::new(10_000_000),
         queue: vec![],
         pools: BTreeMap::from([(
             "BTC.BTC".into(),
@@ -572,7 +571,7 @@ fn full_run(data: &Dataset, normal_count: usize) -> ResultRow {
             sender: scheduler,
             funds: vec![],
         },
-        rujira_rs::fin::ExecuteMsg::Arb { then: None },
+        from_json::<rujira_rs::fin::ExecuteMsg>(br#"{"arb":{}}"#).unwrap(),
     )
     .unwrap();
     let mut row = ResultRow {

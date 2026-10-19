@@ -33,6 +33,7 @@ record = {
     "benchmark": "FIN local counterleg/projection microcorpus; FIN-only surplus",
     "baseline_commit": "19df5f640a1b94c70a95f7c220a29960154d7e07",
     "baseline_sources_sha256": {path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted((benchmark / "sources").glob("*.rs"))},
+    "harness_sources_sha256": {str(path.relative_to(benchmark)): hashlib.sha256(path.read_bytes()).hexdigest() for path in [benchmark / "Cargo.toml", benchmark / "Cargo.lock", benchmark / "build.rs", benchmark / "run.sh", benchmark / "src/main.rs"]},
     "supporting_contracts_commit": cmd("git", "-C", str(contracts), "rev-parse", "HEAD"),
     "supporting_contracts_dirty": bool(cmd("git", "-C", str(contracts), "status", "--porcelain")),
     "supporting_rust_sources_sha256": source_hashes,

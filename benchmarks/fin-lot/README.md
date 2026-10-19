@@ -52,6 +52,9 @@ Outputs:
 
 The `sources/*.19df5f64.rs` files are verbatim copies from that commit. A private
 reply-ID constant is exposed only through a harness shim with its original value 1.
+The build script adapts the frozen contract's optional `Arb` constructor/pattern
+syntax to the current shared interface by supplying `objective: None`; the frozen
+source files remain unchanged and the original matching policy is preserved.
 The remaining supporting crates are relative path dependencies on the adjacent
 contracts checkout. The metadata records their source hashes so changes can be
 identified; this directory does not vendor the entire contracts repository.
@@ -61,9 +64,9 @@ identified; this directory does not vendor the entire contracts repository.
 All surplus in these CSVs is **FIN-distributable surplus**, expressed in RUNE atoms
 using a fixed common reference of 2 RUNE atoms per BTC atom. Provider fees and the
 retained reserve are excluded from these scores. Subsequent production FIN code
-supports a configurable objective; its default counts total prospective Rujira
-surplus, including those components, so its choice can differ. The harness sets
-`arb_objective` to `fin_surplus` for its historical comparison. A projected native
+supports a per-call `Arb` objective; its default counts total prospective Rujira
+surplus, including those components, so its choice can differ. This historical
+comparison always ranks the FIN-only component in the harness. A projected native
 reserve is not bank-realized income.
 
 Fixtures start with 100,000 BTC atoms / 200,000 RUNE atoms, native asset precision 8,
