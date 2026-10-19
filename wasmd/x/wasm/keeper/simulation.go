@@ -2,7 +2,9 @@ package keeper
 
 import (
 	"context"
+	"encoding/json"
 	"fmt"
+	sdk "github.com/cosmos/cosmos-sdk/types"
 	"net/url"
 	"path/filepath"
 	"strings"
@@ -13,8 +15,10 @@ import (
 
 type simulationContextKey struct{}
 type simulationContext struct {
-	engine    *simulationEngine
-	overrides map[string]wasmvm.Checksum
+	engine     *simulationEngine
+	overrides  map[string]wasmvm.Checksum
+	trace      []SimulationCallTrace
+	traceDepth uint32
 }
 
 // SimulationCode describes immutable code selected for one disposable request.
@@ -95,4 +99,50 @@ func (e *simulationEngine) SyncPinnedCodes(checksums []wasmvm.Checksum) error {
 		}
 	}
 	return e.WasmEngine.SyncPinnedCodes(checksums)
+}
+
+// SimulationCallTrace reports inclusive SDK gas for a real keeper entry point.
+// Nested calls overlap their parents and must not be summed as disjoint costs.
+type SimulationCallTrace struct {
+	Kind     string          `json:"kind"`
+	Contract string          `json:"contract"`
+	Msg      json.RawMessage `json:"msg,omitempty"`
+	Depth    uint32          `json:"depth"`
+	GasUsed  uint64          `json:"gas_used"`
+	Error    string          `json:"error,omitempty"`
+}
+
+func (k Keeper) SimulationTrace(ctx context.Context) []SimulationCallTrace {
+	if simulation, ok := simulationFromContext(ctx); ok {
+		return append([]SimulationCallTrace(nil), simulation.trace...)
+	}
+	return nil
+}
+
+func (k Keeper) traceSimulationCall(ctx context.Context, kind string, address sdk.AccAddress, msg []byte) func(*error) {
+	simulation, ok := simulationFromContext(ctx)
+	if !ok {
+		return func(*error) {}
+	}
+	meter := sdk.UnwrapSDKContext(ctx).GasMeter()
+	initial := meter.GasConsumed()
+	depth := simulation.traceDepth
+	simulation.traceDepth++
+	record := SimulationCallTrace{Kind: kind, Contract: address.String(), Msg: append([]byte(nil), msg...), Depth: depth}
+	return func(err *error) {
+		simulation.traceDepth--
+		record.GasUsed = meter.GasConsumed() - initial
+		recovered := recover()
+		if recovered != nil {
+			record.Error = fmt.Sprintf("panic: %v", recovered)
+		} else if err != nil && *err != nil {
+			record.Error = (*err).Error()
+		}
+		if len(simulation.trace) < 256 {
+			simulation.trace = append(simulation.trace, record)
+		}
+		if recovered != nil {
+			panic(recovered)
+		}
+	}
 }

@@ -118,6 +118,16 @@ func TestSimulationNestedQueriesRepliesAndDiscardedWrites(t *testing.T) {
 	require.NoError(t, err)
 	_, err = ks.ContractKeeper.Execute(ctx, first.Contract, first.CreatorAddr, execute, nil)
 	require.NoError(t, err)
+	trace := ks.WasmKeeper.SimulationTrace(ctx)
+	require.Len(t, trace, 4)
+	require.Equal(t, "query", trace[0].Kind)
+	require.Equal(t, second.Contract.String(), trace[0].Contract)
+	require.EqualValues(t, 1, trace[0].Depth)
+	require.EqualValues(t, 0, trace[1].Depth)
+	require.Equal(t, "reply", trace[2].Kind)
+	require.Equal(t, "execute", trace[3].Kind)
+	require.GreaterOrEqual(t, trace[3].GasUsed, trace[2].GasUsed)
+	require.Empty(t, ks.WasmKeeper.SimulationTrace(parent))
 	require.Len(t, spy.replies, 1)
 	require.Equal(t, []byte(sim.overrides[first.Contract.String()]), spy.replies[0])
 	require.Equal(t, sdk.NewInt64Coin("denom", 1), ks.BankKeeper.GetBalance(ctx, recipient, "denom"))
@@ -164,4 +174,23 @@ type simulationMigrationSpy struct {
 func (s *simulationMigrationSpy) MigrateWithInfo(checksum wasmvm.Checksum, env vmtypes.Env, msg []byte, info vmtypes.MigrateInfo, store wasmvm.KVStore, api wasmvm.GoAPI, q wasmvm.Querier, meter wasmvm.GasMeter, limit uint64, cost vmtypes.UFraction) (*vmtypes.ContractResult, uint64, error) {
 	s.checksums = append(s.checksums, append([]byte(nil), checksum...))
 	return s.WasmEngine.MigrateWithInfo(checksum, env, msg, info, store, api, q, meter, limit, cost)
+}
+
+func TestSimulationTraceRetainsGasAndRethrowsPanics(t *testing.T) {
+	parent, ks := CreateTestInput(t, false, ReflectCapabilities)
+	instance := InstantiateReflectExampleContract(t, parent, ks)
+	simulation := &simulationContext{}
+	ctx := parent.WithValue(simulationContextKey{}, simulation)
+	require.PanicsWithValue(t, "original panic", func() {
+		var err error
+		defer ks.WasmKeeper.traceSimulationCall(ctx, "execute", instance.Contract, []byte(`{}`))(&err)
+		ctx.GasMeter().ConsumeGas(17, "simulation trace test")
+		panic("original panic")
+	})
+	trace := ks.WasmKeeper.SimulationTrace(ctx)
+	require.Len(t, trace, 1)
+	require.EqualValues(t, 17, trace[0].GasUsed)
+	require.Equal(t, "panic: original panic", trace[0].Error)
+	require.Zero(t, simulation.traceDepth)
+	require.Empty(t, ks.WasmKeeper.SimulationTrace(parent))
 }
