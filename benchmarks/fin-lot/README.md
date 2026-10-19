@@ -61,8 +61,10 @@ identified; this directory does not vendor the entire contracts repository.
 All surplus in these CSVs is **FIN-distributable surplus**, expressed in RUNE atoms
 using a fixed common reference of 2 RUNE atoms per BTC atom. Provider fees and the
 retained reserve are excluded from these scores. Subsequent production FIN code
-scores total prospective Rujira surplus, including those components; its choice
-can therefore differ. A projected native reserve is not bank-realized income.
+supports a configurable objective; its default counts total prospective Rujira
+surplus, including those components, so its choice can differ. The harness sets
+`arb_objective` to `fin_surplus` for its historical comparison. A projected native
+reserve is not bank-realized income.
 
 Fixtures start with 100,000 BTC atoms / 200,000 RUNE atoms, native asset precision 8,
 a 10% input-depth cap, 1% provider fee, 1% retained reserve, sufficient bank inventory,

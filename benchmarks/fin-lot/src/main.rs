@@ -328,6 +328,7 @@ fn fixture(
             commits: vec![],
         },
         arb_market_makers: vec![ArbMarketMaker::Endblock(provider.to_string())],
+        arb_objective: rujira_rs::fin::ArbObjective::FinSurplus,
         arb_commits: vec![],
         tick: Tick::new(8),
         fee_maker: Decimal::zero(),
