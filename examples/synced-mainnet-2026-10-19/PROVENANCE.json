@@ -15,59 +15,65 @@
   "catching_up": true,
   "scope": "Actual dedicated release node committed mainnet state; simulation requests discard caches and broadcast nothing. Queries are separately height-pinned; these three heights are not claimed to be one atomic scenario. EndBlock repetitions at H28305875 are identical except durations. Runtime continues syncing after this evidence capture.",
   "files": {
-    "arb-predecessor-metadata.json": {
-      "sha256": "f108126796dbf071e31caf891fc3123be9892de2453cd60524391b6aa8881c47",
-      "bytes": 350
+    "README.md": {
+      "sha256": "abbf79bd8d324fe1e0469eac7128135f9dc309dcbf553dfdec9135c315d35494",
+      "bytes": 2647
     },
     "app-hash-verification.json": {
       "sha256": "567843a96c91d11bc8fa73f6f4365a3689bc69e7a11fd3331418fff3c925724c",
       "bytes": 380
     },
-    "migration-request.json": {
-      "sha256": "20fc6b126fff04827fce42d80f32377482f0cb03ec7801c07e546ee8c9265abd",
-      "bytes": 1396
+    "arb-predecessor-metadata.json": {
+      "sha256": "f108126796dbf071e31caf891fc3123be9892de2453cd60524391b6aa8881c47",
+      "bytes": 350
     },
-    "sudo-result.json": {
-      "sha256": "e3f19b49397a751a654004768d8d13f81694c5995c8d954123762bed1d47fa93",
-      "bytes": 486697
+    "caught-up-app-hash-verification.json": {
+      "sha256": "1735a44d16148598bcf5ef644d342c5e5f150cce0434ab414867497d5b11ba39",
+      "bytes": 410
     },
     "endblock-repeated.json": {
       "sha256": "ef709688e7c4b33698cce8339787c051797aa77d353b78dce21bdeaf733ea601",
       "bytes": 957537
     },
-    "sudo-parent-config.json": {
-      "sha256": "3f9ddfea82a3b2634e4fcb82b635c686e4e42d899764f9dc8c628c34f436cd59",
-      "bytes": 1171
+    "endblock-request.json": {
+      "sha256": "b985a571d38b1f794eedddfa5892da997d13da003cabc685f20ea1522923ce2a",
+      "bytes": 287
     },
-    "README.md": {
-      "sha256": "692d6eb6233d4c14cb9fcf0aa63b75c6e4506135e62100a2ecc9ea7e567b5c9f",
-      "bytes": 1883
-    },
-    "migration-stderr.txt": {
-      "sha256": "870779c74eb7563c66f21b53eac005de2f68a523bab654ee8402b3192ec128ec",
-      "bytes": 1525
+    "fin-original.json": {
+      "sha256": "447c35db36af0688de8278c1944239887d4c70d0042a4bef2ce5990ae97733f9",
+      "bytes": 849
     },
     "fin-override.json": {
       "sha256": "299c98212c3424f696c728de79df5cb369d75a25620a92b2f796c182f5de7cf3",
       "bytes": 1172
     },
-    "endblock-request.json": {
-      "sha256": "b985a571d38b1f794eedddfa5892da997d13da003cabc685f20ea1522923ce2a",
-      "bytes": 287
-    },
     "migration-height.json": {
       "sha256": "e8780d342bb1546a91591e5c4b2ee0592ddfa41d6e8935f9886226164eab4c9e",
       "bytes": 52
+    },
+    "migration-request.json": {
+      "sha256": "20fc6b126fff04827fce42d80f32377482f0cb03ec7801c07e546ee8c9265abd",
+      "bytes": 1396
+    },
+    "migration-stderr.txt": {
+      "sha256": "870779c74eb7563c66f21b53eac005de2f68a523bab654ee8402b3192ec128ec",
+      "bytes": 1525
+    },
+    "sudo-parent-config.json": {
+      "sha256": "3f9ddfea82a3b2634e4fcb82b635c686e4e42d899764f9dc8c628c34f436cd59",
+      "bytes": 1171
     },
     "sudo-request.json": {
       "sha256": "10413cadb11e341110374e8b2e123dc7b9c27fce1d0b2a8008e522273039e010",
       "bytes": 695
     },
-    "fin-original.json": {
-      "sha256": "447c35db36af0688de8278c1944239887d4c70d0042a4bef2ce5990ae97733f9",
-      "bytes": 849
+    "sudo-result.json": {
+      "sha256": "e3f19b49397a751a654004768d8d13f81694c5995c8d954123762bed1d47fa93",
+      "bytes": 486697
     }
   },
   "migration_snapshot_height": 28306743,
-  "migration_result": "Rejected by actual candidate migration: repay legacy debt before arb migration"
+  "migration_result": "Rejected by actual candidate migration: repay legacy debt before arb migration",
+  "historical_policy_correction": "The earlier sudo/migration diagnostics used bare WASMD before native wrapper parity; they do not establish native global-halt authorization. Current simulator applies full native policy; see README and live-book-28308739.",
+  "subsequent_caught_up_proof": "caught-up-app-hash-verification.json"
 }

@@ -1,0 +1,61 @@
+{
+  "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+  "execution_height": 28308740,
+  "gas_limit": 1000000000,
+  "native_probes": [
+    {
+      "path": "/types.Query/Network"
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjRBVkFYLlVTREMtMFhCOTdFRjlFRjg3MzRDNzE5MDREODAwMkY4QjZCQzY2REQ5QzQ4QTZF"
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjRBVkFYLlVTRFQtMFg5NzAyMjMwQThFQTUzNjAxRjVDRDJEQzAwRkRCQzEzRDRERjRBOEM3"
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjRCQVNFLlVTREMtMFg4MzM1ODlGQ0Q2RURCNkUwOEY0QzdDMzJENEY3MUI1NEJEQTAyOTEz"
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CgdCQ0guQkNI"
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNCU0MuVVNEQy0wWDhBQzc2QTUxQ0M5NTBEOTgyMkQ2OEI4M0ZFMUFEOTdCMzJDRDU4MEQ="
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNCU0MuVVNEVC0wWDU1RDM5ODMyNkY5OTA1OUZGNzc1NDg1MjQ2OTk5MDI3QjMxOTc5NTU="
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CgdCVEMuQlRD"
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjJFVEguREFJLTBYNkIxNzU0NzRFODkwOTRDNDREQTk4Qjk1NEVFREVBQzQ5NTI3MUQwRg=="
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CgdFVEguRVRI"
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNFVEguVVNEQy0wWEEwQjg2OTkxQzYyMThCMzZDMUQxOUQ0QTJFOUVCMENFMzYwNkVCNDg="
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNFVEguVVNEVC0wWERBQzE3Rjk1OEQyRUU1MjNBMjIwNjIwNjk5NDU5N0MxM0Q4MzFFQzc="
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CixUUk9OLlVTRFQtVFI3TkhRSkVLUVhHVENJOFE4Wlk0UEw4T1RTWkdKTEo2VA=="
+    },
+    {
+      "path": "/types.Query/Pools"
+    }
+  ]
+}

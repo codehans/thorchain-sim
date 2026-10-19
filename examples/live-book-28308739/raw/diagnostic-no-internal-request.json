@@ -1,0 +1,126 @@
+{
+  "gas_limit": 1000000000,
+  "overrides": [
+    "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl:/private/tmp/rujira-fin-no-internal-arb.wasm"
+  ],
+  "instantiations": [
+    {
+      "ref": "arb",
+      "creator": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+      "admin": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+      "wasm_path": "/private/tmp/rujira-arb-continuation.wasm",
+      "label": "counterfactual-live-book-arb",
+      "salt": "rujira-live-book-v1",
+      "msg": {
+        "markets": [
+          "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl"
+        ],
+        "denoms": [
+          "rune",
+          "btc-btc"
+        ],
+        "max_queue": 128,
+        "max_offer_bps": 1000,
+        "reserve_fee": "0.01",
+        "fee": [
+          "0.01",
+          "thor1gm8q2gr25nzzsxzdp2mpja4hyvyhjlr4s6krcsgv2y953uu0js3qhwpus7"
+        ],
+        "chain_defaults": {
+          "EnableAdvSwapQueue": 0,
+          "PoolCycle": 43200,
+          "AdvSwapQueueRapidSwapMax": 1,
+          "MinSwapsPerBlock": 10,
+          "MaxSwapsPerBlock": 100,
+          "SecuredAssetSlipMinBps": 5,
+          "L1SlipMinBps": 0,
+          "StableSlipMinBps": 0,
+          "WasmArbSlipMinBps": 10,
+          "StreamingSwapPause": 0
+        }
+      }
+    }
+  ],
+  "transfers": [
+    {
+      "from": "thor1qqpda2lg2n2x765d4y9ydl0n4dhtaaay7wvn3v",
+      "to": "$arb",
+      "amount": [
+        {
+          "denom": "rune",
+          "amount": "50000000000"
+        }
+      ]
+    },
+    {
+      "from": "thor1pmvzkqdzx0eqkwhkrmq77apn4z7cuw4p3xcxme",
+      "to": "$arb",
+      "amount": [
+        {
+          "denom": "btc-btc",
+          "amount": "300000"
+        }
+      ]
+    }
+  ],
+  "sudos": [
+    {
+      "contract": "$arb",
+      "msg": {
+        "set_paused": {
+          "paused": false
+        }
+      }
+    },
+    {
+      "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "msg": {
+        "update_config": {
+          "market_makers": [],
+          "arb_market_makers": [
+            {
+              "endblock": "$arb"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "schedules": [
+    {
+      "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "msg": {
+        "arb": {}
+      }
+    }
+  ],
+  "after_queries": [
+    {
+      "contract": "$arb",
+      "msg": {
+        "status": {}
+      }
+    },
+    {
+      "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "msg": {
+        "config": {}
+      }
+    }
+  ],
+  "balances": [
+    "$arb",
+    "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+    "thor1qqpda2lg2n2x765d4y9ydl0n4dhtaaay7wvn3v",
+    "thor1pmvzkqdzx0eqkwhkrmq77apn4z7cuw4p3xcxme",
+    "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g",
+    "thor1gm8q2gr25nzzsxzdp2mpja4hyvyhjlr4s6krcsgv2y953uu0js3qhwpus7"
+  ],
+  "policy_overrides": [
+    {
+      "mimir": "HaltWasmGlobal",
+      "value": 0,
+      "reason": "Explicit discarded governance counterfactual: assume WASM is enabled solely to measure the fresh actor against the actual retained BTC/RUNE order book. No live policy/funding/debt is modified."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "snapshot_height": 28308739,
+  "execution_height": 28308740,
+  "real_native_policy": "HaltWasmGlobal=1; pure probes do not override native policy. Exact production allowlist and QueryHandler are used. Probe gas includes1000 metadata lookup gas; native trace excludes it.",
+  "repeats_identical": true,
+  "measurements": [
+    {
+      "path": "/types.Query/Network",
+      "asset": null,
+      "native_sdk_gas": 4505694,
+      "probe_sdk_gas": 4506694,
+      "request_bytes": 0,
+      "response_bytes": 193,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+      "native_sdk_gas": 340489,
+      "probe_sdk_gas": 341489,
+      "request_bytes": 54,
+      "response_bytes": 240,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+      "native_sdk_gas": 339231,
+      "probe_sdk_gas": 340231,
+      "request_bytes": 54,
+      "response_bytes": 256,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+      "native_sdk_gas": 336234,
+      "probe_sdk_gas": 337234,
+      "request_bytes": 54,
+      "response_bytes": 250,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "BCH.BCH",
+      "native_sdk_gas": 338815,
+      "probe_sdk_gas": 339815,
+      "request_bytes": 9,
+      "response_bytes": 254,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "BSC.USDC-0X8AC76A51CC950D9822D68B83FE1AD97B32CD580D",
+      "native_sdk_gas": 339147,
+      "probe_sdk_gas": 340147,
+      "request_bytes": 53,
+      "response_bytes": 256,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "BSC.USDT-0X55D398326F99059FF775485246999027B3197955",
+      "native_sdk_gas": 340549,
+      "probe_sdk_gas": 341549,
+      "request_bytes": 53,
+      "response_bytes": 267,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "BTC.BTC",
+      "native_sdk_gas": 338980,
+      "probe_sdk_gas": 339980,
+      "request_bytes": 9,
+      "response_bytes": 271,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+      "native_sdk_gas": 339204,
+      "probe_sdk_gas": 340204,
+      "request_bytes": 52,
+      "response_bytes": 268,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "ETH.ETH",
+      "native_sdk_gas": 338902,
+      "probe_sdk_gas": 339902,
+      "request_bytes": 9,
+      "response_bytes": 255,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+      "native_sdk_gas": 340681,
+      "probe_sdk_gas": 341681,
+      "request_bytes": 53,
+      "response_bytes": 296,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+      "native_sdk_gas": 340405,
+      "probe_sdk_gas": 341405,
+      "request_bytes": 53,
+      "response_bytes": 251,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pool",
+      "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+      "native_sdk_gas": 340138,
+      "probe_sdk_gas": 341138,
+      "request_bytes": 46,
+      "response_bytes": 251,
+      "error": null
+    },
+    {
+      "path": "/types.Query/Pools",
+      "asset": null,
+      "native_sdk_gas": 0,
+      "probe_sdk_gas": 1000,
+      "request_bytes": 0,
+      "response_bytes": 0,
+      "error": "unsupported request: '/types.Query/Pools' path is not allowed from the contract"
+    }
+  ]
+}

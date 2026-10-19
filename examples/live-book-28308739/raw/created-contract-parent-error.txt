@@ -1,0 +1,1 @@
+2:07PM ERR failure when running app err="rpc error: code = Unknown desc = address thor1vdaye922nzqzpsvxawzrcfndktypk9jcqh2efpzmp7s7t7la9uhq9sytwn: no such contract: unknown request"

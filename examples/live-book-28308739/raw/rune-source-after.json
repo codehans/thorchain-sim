@@ -1,0 +1,11 @@
+{
+  "balances": [
+    {
+      "denom": "rune",
+      "amount": "147510424250"
+    }
+  ],
+  "pagination": {
+    "total": "1"
+  }
+}

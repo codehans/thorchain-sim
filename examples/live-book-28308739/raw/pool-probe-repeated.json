@@ -1,0 +1,213 @@
+{
+  "native_probe_results": [
+    {
+      "path": "/types.Query/Network",
+      "response": "Cg4zMzU2OTE3MjcyODE5OBIIMTE2NDAzNDgaEDU5MTYwMTg0NDI1Nzc4MjUiEDI1MzU3NjUxMTczNjc1ODMyDzE3OTI4MjUyNzc5NjMxODoPMjMxMTgwMzg2NjE0Mjc3QgMxMDBKBzIwMDAwMDBSBzIwMDAwMDBaCjEwMDAwMDAwMDBiAjIwagg2NDk2OTE5NXIJMTUzOTE5MTAwehA0OTA1OTQ2OTQ1NjE4MjMyggEQNzA1NjA5MjUyODE3NzkzMg==",
+      "gas_used": 4506694
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjRBVkFYLlVTREMtMFhCOTdFRjlFRjg3MzRDNzE5MDREODAwMkY4QjZCQzY2REQ5QzQ4QTZF",
+      "response": "CjRBVkFYLlVTREMtMFhCOTdFRjlFRjg3MzRDNzE5MDREODAwMkY4QjZCQzY2REQ5QzQ4QTZFGglBdmFpbGFibGUgBioBMDIBMDoNODYwNjA2NDA0MzAyMEIOMTMyNTE0NjA0MjE2MjhKCTEwMDAzODM4MVIONzU1MTAxMzk3Mjc0ODlaDjc1NTEwMTM5NzI3NDg5YgEwagEwcgEwegEwggEBMIoBATCQAQGaAQ4xMDMyNzI3Njg1MTYyNLoBATDKAQ05NDg2NDg3OTU4NTEw0gENNjA1MTY1Mjg3NTQwMtoBATDiAQo3MDgyNzYxMzU1",
+      "gas_used": 341489
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjRBVkFYLlVTRFQtMFg5NzAyMjMwQThFQTUzNjAxRjVDRDJEQzAwRkRCQzEzRDRERjRBOEM3",
+      "response": "CjRBVkFYLlVTRFQtMFg5NzAyMjMwQThFQTUzNjAxRjVDRDJEQzAwRkRCQzEzRDRERjRBOEM3GglBdmFpbGFibGUgBioBMDIBMDoNNjI5NTY4MDk3NjExMEINOTY5MDI1NTQxNTIxOEoIOTk5OTk5OTlSDTMyODEwNTg4MjA3NDlaDTMxOTMxMDI0MjMzOTRiCzg3OTU2Mzk3MzU1agwzMzc1NDA2ODI5NDByATB6ATCCAQEwigEBMJABAZoBDTcyMTcyNzY0ODgzOTK6AQEwygENNDQzNjU1NjU5NjY3MNIBDTI4NDkxODcyMjA4MTnaAQEw4gEKMzA1NzUwMTgzNQ==",
+      "gas_used": 340231
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjRCQVNFLlVTREMtMFg4MzM1ODlGQ0Q2RURCNkUwOEY0QzdDMzJENEY3MUI1NEJEQTAyOTEz",
+      "response": "CjRCQVNFLlVTREMtMFg4MzM1ODlGQ0Q2RURCNkUwOEY0QzdDMzJENEY3MUI1NEJEQTAyOTEzGglBdmFpbGFibGUgBioBMDIBMDoNNTcxMjMwNDkxNDA1MkINODc4NjU0NDc4MjQ5NEoIOTk5MzQyMjBSDTQ0NDQzMzM4MDQwMDJaDTQ0NDQzMzM4MDQwMDJiATBqATByATB6ATCCAQEwigEBMJABAZoBDTY4NTQ3NjU4OTY4NjK6AQEwygEOMzAzMTc2MDA3MjQ0MDDSAQ4xOTUxMDYzNDMyOTc5MtoBDTYxMzExNzc3Mjg3NzTiAQsxNTYwNTgwNDM3Mw==",
+      "gas_used": 337234
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CgdCQ0guQkNI",
+      "response": "CgdCQ0guQkNIEgFjGglBdmFpbGFibGUqBzIwNTk1OTYyATA6DDQ5Mzg1MzgyOTE4MkIPMjEwODczOTE0MjY0MTQ0SgsyNzc0MTYyNjQ2MlIOODMxODI5MjY4MzQ1ODdaDjM3OTU3MTc3Nzg0NDQyYg40NTIyNTc0OTA1MDE0NWoMNTM3MDA3MDU2NTE5cgw1MzUyMzc1ODIzNjd6DDQ5MTQyNDMzNDkzN4IBATCKAQEwkAEBmgELNTU2MTc1Mzg0OTm6AQUxMDAwMMoBDzI1NjE5MzkzNTk0MTM5MdIBDDYwMTQ2Mjg0NzM0N9oBATDiAQwyNzI4MTY0NTA5Njg=",
+      "gas_used": 339815
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNCU0MuVVNEQy0wWDhBQzc2QTUxQ0M5NTBEOTgyMkQ2OEI4M0ZFMUFEOTdCMzJDRDU4MEQ=",
+      "response": "CjNCU0MuVVNEQy0wWDhBQzc2QTUxQ0M5NTBEOTgyMkQ2OEI4M0ZFMUFEOTdCMzJDRDU4MEQaCUF2YWlsYWJsZSoBMDIBMDoNMzMwMzU2MTQxNjQ0NkINNTA5MDY1MDc2MjI3NkoJMTAwMTE0ODI3Ug40OTgzODU4MzMzMjMwMFoONDk3MDMzMTM2NDk2MzliDDEzNTI2OTY4MjY2MWoLMTc5MzI3NjExMDlyATB6ATCCAQEwigEBMJABAZoBDTM5NDYzNDA5Mzg2Mja6AQEwygENNDk5ODI5NDU1MTQ3ONIBDTMxNzQ2OTkyMzI1MzfaAQEw4gEKMjcwNzY2MDk5NQ==",
+      "gas_used": 340147
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNCU0MuVVNEVC0wWDU1RDM5ODMyNkY5OTA1OUZGNzc1NDg1MjQ2OTk5MDI3QjMxOTc5NTU=",
+      "response": "CjNCU0MuVVNEVC0wWDU1RDM5ODMyNkY5OTA1OUZGNzc1NDg1MjQ2OTk5MDI3QjMxOTc5NTUaCUF2YWlsYWJsZSoBMDIBMDoNNjIzMDg4MDAyMTI5OEINOTU3OTA2NzcyNDI3NEoIOTk4ODA2NDVSDjEzMTQwNDA1NDA2NzIyWg4xMzEzMDU1NjEzNzU0OWIKOTg0OTI2OTE3M2oKOTM0MDU5NjgyNnIBMHoBMIIBATCKAQEwkAEBmgENNzQ2NzcxNTQyODczMboBATDKAQ42OTA1NDY3MzYyMDUyMtIBDjQ0MjczNjc2ODEyNzU12gENMzIwMDg5NzcyMTY0MOIBCzMyNTkzOTk4MjY4",
+      "gas_used": 341549
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CgdCVEMuQlRD",
+      "response": "CgdCVEMuQlRDEgFiGglBdmFpbGFibGUqCTE1NjA3OTg0OTIBMDoLMTgyMjcwMjk2ODhCEDIzMTA1NzY2MzUzMzgyNTNKDTgyMzU5MTcwMTczODJSGjEwMTYyNzI1ODE2OTE4NTI4MzYxNjE5NDQwWg8xOTY0MTI4OTg1MjcwODNiGjEwMTYyNzI1ODE2NzIyMTE1NDYzMDkyMzU3ags1MTc0MTY0MTY3OXILNTE2MTMxMzkyMTF6CzQ5MTY3ODMwNTkyggEBMIoBATCQAQGaAQEwugEFMTAwMDDKARAzMTU3OTg0OTkzNjM1MjE00gELMjQ4Njc3NjIzODbaAQEw4gENMzExMzY2MDQxMjA2Ng==",
+      "gas_used": 339980
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjJFVEguREFJLTBYNkIxNzU0NzRFODkwOTRDNDREQTk4Qjk1NEVFREVBQzQ5NTI3MUQwRg==",
+      "response": "CjJFVEguREFJLTBYNkIxNzU0NzRFODkwOTRDNDREQTk4Qjk1NEVFREVBQzQ5NTI3MUQwRhoJQXZhaWxhYmxlKgEwMggxMTk4NjY0NToOMTY0ODY2ODY3NzYyMjJCDjI1Mzc2ODgzNTI5OTIzSgkxMDAwMDI4NTFSDTMzNTg5MjE4OTc3NTFaDTMxMjQ4NjgyNTExMjBiDDIzNDA1MzY0NjYzMWoNMjI5NzYyMzYyOTQzNnIBMHoBMIIBATCKAQEwkAEBmgEOMTc0ODY0MDA1MDIwMzC6AQEwygEOMzI0NjY2MDI0NjY0MDXSAQ4yMDg3NDI3NzY0NjM4NtoBATDiAQsxNTE0ODg1NDkxMw==",
+      "gas_used": 340204
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CgdFVEguRVRI",
+      "response": "CgdFVEguRVRIEgFlGglBdmFpbGFibGUqBzE1ODQwMDAyBzEwMDAwMDA6DDE4NDg0MzU0NDI3OEIPNjg4ODA5ODgxNTEwNDc0SgwyNDIxMDQzMzU3NzVSDzIzOTU2MTExNDQ3NjI1OVoONjI1MTU1MDc4MzY4OTViDzE3NzA0NTYwNjYzOTM2NGoMMjczMjE0MTAyMzk0cgwyNzA4Mzk4NjMzMzJ6DDI0NDgwMTM1MDY5OYIBATCKAQEwkAEBmgEBMLoBBTEwMDAwygEQMTA1ODg5ODY3NzczNjc1NdIBDDI4MzE5MzA3NTEzNNoBATDiAQ0xMTIwMjA5MjQ2Mzk4",
+      "gas_used": 339902
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNFVEguVVNEQy0wWEEwQjg2OTkxQzYyMThCMzZDMUQxOUQ0QTJFOUVCMENFMzYwNkVCNDg=",
+      "response": "CjNFVEguVVNEQy0wWEEwQjg2OTkxQzYyMThCMzZDMUQxOUQ0QTJFOUVCMENFMzYwNkVCNDgaCUF2YWlsYWJsZSAGKgEwMgEwOg8yMzI5MjE0MzI2Nzg1NThCDzM1ODY5ODM1NzQ1OTE3OEoJMTAwMDUyMzc5Ug4zMDUyMzEwMDIzNDYzMFoOMzAwMTQ1MjgxOTYwNDBiDDUwODU3MjAzODU5MGoNNzc2MTgxNDk0OTIxNnINNDc5ODUyMDI4NzA3MHoNNDI0ODkxMDUxNjI1OIIBATCKAQEwkAEBmgEPMjcxNzQzOTA0MjY1MDUzugEBMMoBDzMxNDYzNTA2Njg3MTk0MNIBDzIwMTYwMDUyMzQyOTY0NNoBATDiAQwyMzk2MzMwMzgxMDc=",
+      "gas_used": 341681
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CjNFVEguVVNEVC0wWERBQzE3Rjk1OEQyRUU1MjNBMjIwNjIwNjk5NDU5N0MxM0Q4MzFFQzc=",
+      "response": "CjNFVEguVVNEVC0wWERBQzE3Rjk1OEQyRUU1MjNBMjIwNjIwNjk5NDU5N0MxM0Q4MzFFQzcaCUF2YWlsYWJsZSAGKgEwMgEwOg8xMTgwMzc1MDQxMTU0NjBCDzE4MTY1NDM3ODQ1MjkwNkoIOTk5ODQ2NTFSDjI0NTI4Njg5MzgwNDExWg4yNDUyODY4OTM4MDQxMWIBMGoBMHIBMHoBMIIBATCKAQEwkAEBmgEPMTQxNjQ1MDA0OTM4NTUyugEBMMoBEDI0MzgxODQwMzE1MzA4MjTSARAxNTY4NzU5OTM4MzQwMTI52gEBMOIBDTI0MzUwMTEwNjQ0ODI=",
+      "gas_used": 341405
+    },
+    {
+      "path": "/types.Query/Pool",
+      "data": "CixUUk9OLlVTRFQtVFI3TkhRSkVLUVhHVENJOFE4Wlk0UEw4T1RTWkdKTEo2VA==",
+      "response": "CixUUk9OLlVTRFQtVFI3TkhRSkVLUVhHVENJOFE4Wlk0UEw4T1RTWkdKTEo2VBoJQXZhaWxhYmxlIAYqATAyATA6DjI0MzE5NDY0NDg2MDM0Qg4zNzQwNTEwNTg5Mzg5M0oIOTk5MjczNDlSDjI5NjQwNjYzMjIyMjIxWg4yOTY0MDY2MzIyMjIyMWIBMGoBMHIBMHoBMIIBATCKAQEwkAEBmgEOMjkxODMzNTczODMyNDC6AQEwygEPMjkxNDUxMjMxNDM1NjIz0gEPMTg2MzQ5NTcwMjg1OTYz2gEONDE5OTkwMTIyNjc0NTjiAQwxMTI0OTczMjY3MDQ=",
+      "gas_used": 341138
+    },
+    {
+      "path": "/types.Query/Pools",
+      "error": "unsupported request: '/types.Query/Pools' path is not allowed from the contract",
+      "gas_used": 1000
+    }
+  ],
+  "native_queries": [
+    {
+      "path": "/types.Query/Network",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 4505694,
+      "request_bytes": 0,
+      "response_bytes": 193
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 340489,
+      "request_bytes": 54,
+      "response_bytes": 240
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 339231,
+      "request_bytes": 54,
+      "response_bytes": 256
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 336234,
+      "request_bytes": 54,
+      "response_bytes": 250
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 338815,
+      "request_bytes": 9,
+      "response_bytes": 254
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 339147,
+      "request_bytes": 53,
+      "response_bytes": 256
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 340549,
+      "request_bytes": 53,
+      "response_bytes": 267
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 338980,
+      "request_bytes": 9,
+      "response_bytes": 271
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 339204,
+      "request_bytes": 52,
+      "response_bytes": 268
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 338902,
+      "request_bytes": 9,
+      "response_bytes": 255
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 340681,
+      "request_bytes": 53,
+      "response_bytes": 296
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 340405,
+      "request_bytes": 53,
+      "response_bytes": 251
+    },
+    {
+      "path": "/types.Query/Pool",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 340138,
+      "request_bytes": 46,
+      "response_bytes": 251
+    },
+    {
+      "path": "/types.Query/Pools",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 0,
+      "gas_used": 0,
+      "request_bytes": 0,
+      "response_bytes": 0,
+      "error": "unsupported request: '/types.Query/Pools' path is not allowed from the contract"
+    }
+  ],
+  "preparation_gas_used": 2912212,
+  "native_gas_used": 8592469,
+  "scheduled_gas_used": 0,
+  "diagnostics": "2:32PM DBG Redacting submessage error cause=\"unsupported request: '/types.Query/Pools' path is not allowed from the contract\" module=x/wasm\n",
+  "snapshot_height": 28308739,
+  "execution_height": 28308739,
+  "block_time": "2026-10-19T12:09:19.876121853Z",
+  "overrides": [],
+  "events": [],
+  "gas_used": 8592469,
+  "prepare_nanos": 1486167,
+  "execution_nanos": 7507250
+}

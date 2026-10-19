@@ -1,0 +1,22 @@
+Usage:
+  thornode-sim-mainnet sim endblock REQUEST.json|- [flags]
+
+Flags:
+      --gas-limit uint         SDK gas ceiling (default 100 million)
+      --grpc-addr string       the gRPC endpoint to use for this chain
+      --grpc-insecure          allow gRPC over insecure channels, if not the server must use TLS
+      --height int             Use a specific height to query state at (this can error if the node is pruning state)
+  -h, --help                   help for endblock
+      --node string            <host>:<port> to CometBFT RPC interface for this chain (default "tcp://localhost:26657")
+  -o, --output string          Output format (text|json) (default "text")
+      --override stringArray   Address:/absolute/file.wasm override (repeatable)
+      --repeat int             Repeat against the first selected snapshot height (default 1)
+
+Global Flags:
+      --home string         directory for config and data (default "/home/user/.thornode")
+      --log_format string   The logging format (json|plain) (default "plain")
+      --log_level string    The logging level (trace|debug|info|warn|error|fatal|panic|disabled or '*:<level>,<key>:<level>') (default "info")
+      --log_no_color        Disable colored logs
+      --trace               print out full stack trace on errors
+
+2:05PM ERR failure when running app err="rpc error: code = Unknown desc = store_code arb: wasm halted: unauthorized [gitlab.com/thorchain/thornode/v3/x/thorchain/manager_wasm_current.go:311]"
