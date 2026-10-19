@@ -56,7 +56,9 @@ The `sources/*.19df5f64.rs` files are verbatim copies from that commit. A privat
 reply-ID constant is exposed only through a harness shim with its original value 1.
 The build script adapts the frozen contract's optional `Arb` constructor/pattern
 syntax to the current shared interface by supplying `objective: None` and rejecting
-the new `SettleArb` callback, which the historical caller cannot initiate; the frozen
+the new `SettleArb` and `ScheduleArb` callbacks, which the historical caller cannot
+initiate. Optional prepared-fact fields are omitted (`None`) in historical calls
+and projected plans; the frozen
 source files remain unchanged and the original matching policy is preserved.
 The remaining supporting crates are relative path dependencies on the adjacent
 contracts checkout. The metadata records their source hashes so changes can be

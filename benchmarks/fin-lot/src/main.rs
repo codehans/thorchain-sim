@@ -288,6 +288,7 @@ fn quote_with_retry(
             native_min_return: coin(1, &req.ask_denom),
             pools: planner::pools(&req.offer_denom, &req.ask_denom).unwrap(),
             snapshot_hash: Binary::default(),
+            prepared: None,
         };
         counts.projections.set(counts.projections.get() + 1);
         if let Ok((expanded, p)) = project_candidate(snapshot, deps.as_ref(), actor_env, &lot) {

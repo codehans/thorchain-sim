@@ -30,6 +30,19 @@ fn main() {
             "match msg {\n        ExecuteMsg::SettleArb {} => Err(ContractError::Unauthorized {}),\n        ExecuteMsg::Swap(req)",
         );
     }
+    let current_interface = fs::read_to_string(&interface).unwrap();
+    if current_interface.contains("prepared: Option<u64>") {
+        source = source.replace(
+            "ExecuteMsg::Arb { then: None, objective: None }",
+            "ExecuteMsg::Arb { then: None, objective: None, prepared: None }",
+        );
+    }
+    if current_interface.contains("ScheduleArb") {
+        source = source.replace(
+            "match msg {\n        ExecuteMsg::SettleArb",
+            "match msg {\n        ExecuteMsg::ScheduleArb { .. } => Err(ContractError::Unauthorized {}),\n        ExecuteMsg::SettleArb",
+        );
+    }
     fs::write(
         PathBuf::from(env::var("OUT_DIR").unwrap()).join("contract_compat.rs"),
         source,
