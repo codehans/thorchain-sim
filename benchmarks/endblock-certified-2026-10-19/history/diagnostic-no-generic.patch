@@ -1,0 +1,20 @@
+--- original-prepared/contract.rs
++++ diagnostic-no-generic/contract.rs
+@@ -137,16 +137,7 @@
+             let swap_iter = SwapIter::new(deps.querier, &arb_config);
+             let mut messages: Vec<CosmosMsg> = vec![];
+             let mut fees = NativeBalance::default();
+-            let mut arb = Arber::new(create_context(&arb_config), CONTRACT_NAME.to_string());
+-            let base_iter = swap_iter.iter(deps.storage, &Side::Base, &oracle);
+-            let quote_iter = swap_iter.iter(deps.storage, &Side::Quote, &oracle);
+-            let res = arb.run(base_iter, quote_iter)?;
+-            let mut response = arb
+-                .context
+-                .commit(deps.storage, Response::default().add_events(res.events))?;
+-
+-            fees += coin(res.profit_quote.u128(), config.denoms.bid(&Side::Quote));
+-            fees += coin(res.profit_base.u128(), config.denoms.bid(&Side::Base));
++            let mut response = Response::default();
+             let mut deferred = Response::default();
+             let settlement = if let Some(lot) = crate::arb_lot::execute(
+                 deps.branch(),

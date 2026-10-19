@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "result": {
+    "response": {
+      "code": 1,
+      "log": "sequence step 0: store_code fin_candidate: wasm halted: unauthorized [gitlab.com/thorchain/thornode/v3/x/thorchain/manager_wasm_current.go:311]",
+      "info": "",
+      "index": "0",
+      "key": null,
+      "value": null,
+      "proofOps": null,
+      "height": "28308739",
+      "codespace": ""
+    }
+  }
+}

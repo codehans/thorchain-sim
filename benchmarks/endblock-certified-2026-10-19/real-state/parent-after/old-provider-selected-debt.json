@@ -1,0 +1,44 @@
+[
+  {
+    "denom": "btc-btc",
+    "vault": "thor18e6gxcvmqfn06l09gurgwh3urlj9xztqagaslgspl2l74ejuujnqqlzzun",
+    "response": {
+      "data": {
+        "addr": "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g",
+        "denom": "btc-btc",
+        "limit": "0",
+        "current": "2891389",
+        "shares": "1944114.261605379898929711",
+        "available": "0"
+      }
+    }
+  },
+  {
+    "denom": "eth-usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "vault": "thor1hs6wzyk4tf25ujd7lu07hhnkj4tl38m3wpp6qqw50y5r3e3x7zksnvj3qr",
+    "response": {
+      "data": {
+        "addr": "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g",
+        "denom": "eth-usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "limit": "0",
+        "current": "533179577685",
+        "shares": "485098182178.37236585740022892",
+        "available": "0"
+      }
+    }
+  },
+  {
+    "denom": "rune",
+    "vault": "thor12xadusl39ad4ru8j333pgylav2lqkgldf0l2etx6wv9u5npzm3as4l5nxx",
+    "response": {
+      "data": {
+        "addr": "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g",
+        "denom": "rune",
+        "limit": "0",
+        "current": "3348292514140",
+        "shares": "1636603635357.050699550180622628",
+        "available": "0"
+      }
+    }
+  }
+]

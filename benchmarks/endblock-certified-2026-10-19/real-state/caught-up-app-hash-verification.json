@@ -1,0 +1,10 @@
+{
+  "verified_height": 28310354,
+  "app_hash": "F0067C856B4606E10BC715C7FD056A52F4A5BF4CB661BDF8C4F7BC5793097BDD",
+  "chain_id": "thorchain-1",
+  "header_source": "https://gateway.liquify.com/chain/thorchain_rpc/block?height=28310355",
+  "header_block_hash": "D25A9A2FC049C5F5DA958B080671929E7AA31C119CDCAC08DB4D07433D8F17DC",
+  "local_release": "3.20.3",
+  "catching_up": false,
+  "status_height": 28310355
+}

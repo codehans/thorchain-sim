@@ -1,5 +1,7 @@
 # Full-state live-book simulation
 
+The later [certified EndBlock report](../../benchmarks/endblock-certified-2026-10-19/README.md) completes this retained real-book scenario with the final attested four-fact-job plus FIN execution model, while preserving the genuine halt and discarded-setup assumptions. The historical unprepared failures and native query measurements below remain valid for their recorded artifacts.
+
 The dedicated release node replayed actual `thorchain-1` consensus and serves retained committed height 28,308,739. These experiments use that complete application state, its real 47-entry native queue and existing BTC/RUNE FIN book. They are separate from the funded synthetic native corpus. Nothing is broadcast.
 
 The genuine policy case fails at native code upload with `wasm halted: unauthorized`: `HaltWasmGlobal=1`. The simulator applies the actual native WASM manager, deployer policy and permissions. The old provider also retains its real debt; no migration or storage edit clears it.
