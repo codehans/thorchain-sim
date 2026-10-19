@@ -1,0 +1,59 @@
+=== RUN   TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges
+    simulation_preparation_facts_test.go:90: prepared available-pool Rune=10000000000; completed=11000000000; unchanged Asgard Rune=11000000000; queue/mimir/supply guards unchanged
+--- PASS: TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges (0.11s)
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain
+    simulation_prepared_fee_test.go:80: memoless module fee changed Pool RUNE 10000000000 -> 11000000023 without adding a swap
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard
+--- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit (0.18s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account (0.05s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain (0.05s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard (0.09s)
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/single
+    simulation_prepared_native_test.go:215: single height101 job0 gas222410
+    simulation_prepared_native_test.go:215: single height101 job1 gas161573
+    simulation_prepared_native_test.go:215: single height101 job2 gas161573
+    simulation_prepared_native_test.go:215: single height101 job3 gas161573
+    simulation_prepared_native_test.go:215: single height101 job4 gas1082741
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/shared-pool
+    simulation_prepared_native_test.go:215: shared-pool height101 job0 gas222636
+    simulation_prepared_native_test.go:215: shared-pool height101 job1 gas161798
+    simulation_prepared_native_test.go:215: shared-pool height101 job2 gas161798
+    simulation_prepared_native_test.go:215: shared-pool height101 job3 gas161798
+    simulation_prepared_native_test.go:215: shared-pool height101 job4 gas1083670
+    simulation_prepared_native_test.go:215: shared-pool height101 job5 gas227855
+    simulation_prepared_native_test.go:215: shared-pool height101 job6 gas161810
+    simulation_prepared_native_test.go:215: shared-pool height101 job7 gas161810
+    simulation_prepared_native_test.go:215: shared-pool height101 job8 gas161810
+    simulation_prepared_native_test.go:215: shared-pool height101 job9 gas144448
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/wrong-checksum
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/impure-config
+--- PASS: TestSimulationPreparedPublicArbConsecutiveJobs (1.65s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/single (0.48s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/shared-pool (0.51s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/wrong-checksum (0.43s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/impure-config (0.23s)
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/missing-chunk
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/failed-chunk
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/capacity
+--- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback (1.64s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/missing-chunk (0.47s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/failed-chunk (0.76s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/capacity (0.42s)
+=== RUN   TestSimulationPreparedSchedulerLeavesPoolKVUnchanged
+--- PASS: TestSimulationPreparedSchedulerLeavesPoolKVUnchanged (0.44s)
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-zero-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-zero-fee
+--- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients (3.32s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-fee (0.69s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-zero-fee (0.87s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-fee (0.93s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-zero-fee (0.82s)
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/app	10.611s
