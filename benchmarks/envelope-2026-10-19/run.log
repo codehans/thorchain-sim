@@ -1,0 +1,135 @@
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 raw-unfunded repeat0 gas=4811949 scheduled=2001436 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 raw-unfunded repeat1 gas=4811949 scheduled=2001436 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 raw-unfunded repeat2 gas=4811949 scheduled=2001436 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 raw-funded repeat0 gas=7071903 scheduled=2001436 native=5070467 arb_fills=0 trade_withdrawal_events=1 native_swap_events=2 remaining=46
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 raw-funded repeat1 gas=7071903 scheduled=2001436 native=5070467 arb_fills=0 trade_withdrawal_events=1 native_swap_events=2 remaining=46
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 raw-funded repeat2 gas=7071903 scheduled=2001436 native=5070467 arb_fills=0 trade_withdrawal_events=1 native_swap_events=2 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 forced-trade-funded repeat0 gas=8828451 scheduled=2001316 native=6827135 arb_fills=0 trade_withdrawal_events=4 native_swap_events=8 remaining=46
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 forced-trade-funded repeat1 gas=8828451 scheduled=2001316 native=6827135 arb_fills=0 trade_withdrawal_events=4 native_swap_events=8 remaining=46
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 forced-trade-funded repeat2 gas=8828451 scheduled=2001316 native=6827135 arb_fills=0 trade_withdrawal_events=4 native_swap_events=8 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 forced-trade-unfunded repeat0 gas=5033503 scheduled=2001316 native=3032187 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 forced-trade-unfunded repeat1 gas=5033503 scheduled=2001316 native=3032187 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001316}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 forced-trade-unfunded repeat2 gas=5033503 scheduled=2001316 native=3032187 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 expired-limits repeat0 gas=5338945 scheduled=2001436 native=3337509 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=10
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 expired-limits repeat1 gas=5338945 scheduled=2001436 native=3337509 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=10
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 expired-limits repeat2 gas=5338945 scheduled=2001436 native=3337509 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=10
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000874}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000874}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-ready repeat0 gas=8266097 scheduled=2000874 native=6265223 arb_fills=0 trade_withdrawal_events=0 native_swap_events=10 remaining=44
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000874}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000874}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-ready repeat1 gas=8266097 scheduled=2000874 native=6265223 arb_fills=0 trade_withdrawal_events=0 native_swap_events=10 remaining=44
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000874}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000874}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-ready repeat2 gas=8266097 scheduled=2000874 native=6265223 arb_fills=0 trade_withdrawal_events=0 native_swap_events=10 remaining=44
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000526}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000526}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-canonical repeat0 gas=7564910 scheduled=2000526 native=5564384 arb_fills=0 trade_withdrawal_events=1 native_swap_events=20 remaining=46
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000526}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000526}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-canonical repeat1 gas=7564910 scheduled=2000526 native=5564384 arb_fills=0 trade_withdrawal_events=1 native_swap_events=20 remaining=46
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000526}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000526}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-canonical repeat2 gas=7564910 scheduled=2000526 native=5564384 arb_fills=0 trade_withdrawal_events=1 native_swap_events=20 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000056}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000056}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-ready-canonical repeat0 gas=8785023 scheduled=2000056 native=6784967 arb_fills=0 trade_withdrawal_events=0 native_swap_events=28 remaining=44
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000056}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000056}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-ready-canonical repeat1 gas=8785023 scheduled=2000056 native=6784967 arb_fills=0 trade_withdrawal_events=0 native_swap_events=28 remaining=44
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000056}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000056}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 streams-ready-canonical repeat2 gas=8785023 scheduled=2000056 native=6784967 arb_fills=0 trade_withdrawal_events=0 native_swap_events=28 remaining=44
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:947336}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 intersecting-stable repeat0 gas=3758041 scheduled=947336 native=2810705 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:947336}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 intersecting-stable repeat1 gas=3758041 scheduled=947336 native=2810705 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:947336}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 intersecting-stable repeat2 gas=3758041 scheduled=947336 native=2810705 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:750564}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-escrow repeat0 gas=2788550 scheduled=750564 native=2037986 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:750564}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-escrow repeat1 gas=2788550 scheduled=750564 native=2037986 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:750564}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-escrow repeat2 gas=2788550 scheduled=750564 native=2037986 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:943362}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-native-capacity repeat0 gas=3753875 scheduled=943362 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:943362}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-native-capacity repeat1 gas=3753875 scheduled=943362 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:943362}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-native-capacity repeat2 gas=3753875 scheduled=943362 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001415}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001415}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 staged-opaque-refunds repeat0 gas=4400257 scheduled=2001415 native=2398842 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=10
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001415}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001415}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 staged-opaque-refunds repeat1 gas=4400257 scheduled=2001415 native=2398842 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=10
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001415}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2001415}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 staged-opaque-refunds repeat2 gas=4400257 scheduled=2001415 native=2398842 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=10
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:364436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 l1-limit-rejected repeat0 gas=3174943 scheduled=364436 native=2810507 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:364436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 l1-limit-rejected repeat1 gas=3174943 scheduled=364436 native=2810507 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:364436}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 l1-limit-rejected repeat2 gas=3174943 scheduled=364436 native=2810507 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+--- PASS: TestSimulationEnvelopeLiveShapedNativeQueue (15.58s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded (0.99s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded (1.05s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded (1.16s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded (1.02s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits (1.04s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready (1.22s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical (1.20s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical (1.16s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable (1.01s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow (1.10s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity (1.82s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds (1.25s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected (1.54s)
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/app	17.210s
