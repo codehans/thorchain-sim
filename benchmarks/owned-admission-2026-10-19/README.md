@@ -14,4 +14,4 @@ Artifacts were built in a fresh target directory, avoiding shared Cargo target r
 
 These funded synthetic results do not establish real-book feasibility. The retained real BTC/RUNE book exhausts its scheduler budget before querying this actor. The standalone full-state quote costs 5,107,333 SDK gas, including a 4,505,694 native Network query. See examples/live-book-28308739 for genuine halted deployment, explicit hypothetical unhalt/funding and production-allowlist query measurements.
 
-Reproduce using the artifacts matching these hashes, RUJIRA_QUEUE_PREFIX=1 and RUJIRA_SIM_REPEATS=2 with TestSimulationRujiraArbNativeQueue in each pinned app, then scripts/compare-corpus.py with --before-fin-wasm and --profile. Strict comparison requires identical accepted outcomes; timings remain machine-dependent.
+Reproduce using the artifacts matching these hashes, RUJIRA_QUEUE_PREFIX=1 and RUJIRA_SIM_REPEATS=2 with TestSimulationRujiraRealFINAndArbNativeSettlement in each pinned app, then scripts/compare-corpus.py with --before-fin-wasm and --profile. Strict comparison requires identical accepted outcomes; timings remain machine-dependent.
