@@ -1,0 +1,318 @@
+{
+  "profile": "develop 0cfb286dda9ebe202cae378a51347806cfe2e088",
+  "fixture": "app/simulation_rujira_test.go; synthetic funded native state, actual FIN and arb WASM, actual release scheduler and both swap queues",
+  "timing": "Median excluding the first request. Execution includes native EndBlock; preparation/override compilation is separately measured. Timings are machine-dependent; SDK gas is deterministic.",
+  "artifacts": {
+    "before_arb": {
+      "sha256": "95ddfbbb856e878d79bf282d918d5a727ff9121d78e7b9412596dcb71237ba29",
+      "bytes": 1106390
+    },
+    "after_arb": {
+      "sha256": "95ddfbbb856e878d79bf282d918d5a727ff9121d78e7b9412596dcb71237ba29",
+      "bytes": 1106390
+    },
+    "before_fin": {
+      "sha256": "2c8fd0c85299817431f50e15522fd79f0e83f4a2a9db9c3cda6d9ee90a98f870",
+      "bytes": 1356395
+    },
+    "after_fin": {
+      "sha256": "d48fe0dddbb0dc65c4a0c7318fba609d3fd46b9636cb2f4b3fdfde2ef1601eae",
+      "bytes": 1362608
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "budget-rejected",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1151527,
+      "after_scheduled_gas": 1151497,
+      "scheduled_gas_reduction_percent": 0.003,
+      "before_warm_endblock_ms": 29.102,
+      "after_warm_endblock_ms": 28.148,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "disjoint-budget",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 2512864,
+      "after_scheduled_gas": 2512802,
+      "scheduled_gas_reduction_percent": 0.002,
+      "before_warm_endblock_ms": 50.962,
+      "after_warm_endblock_ms": 86.87,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        "",
+        ""
+      ],
+      "after_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "scenario": "disjoint",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 2309208,
+      "after_scheduled_gas": 2309147,
+      "scheduled_gas_reduction_percent": 0.003,
+      "before_warm_endblock_ms": 74.402,
+      "after_warm_endblock_ms": 34.852,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        "",
+        ""
+      ],
+      "after_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "scenario": "empty",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1038059,
+      "after_scheduled_gas": 1038028,
+      "scheduled_gas_reduction_percent": 0.003,
+      "before_warm_endblock_ms": 166.634,
+      "after_warm_endblock_ms": 25.272,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "failing-tail",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1156830,
+      "after_scheduled_gas": 1156800,
+      "scheduled_gas_reduction_percent": 0.003,
+      "before_warm_endblock_ms": 58.227,
+      "after_warm_endblock_ms": 43.615,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "legacy-rejected",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 267259,
+      "after_scheduled_gas": 267197,
+      "scheduled_gas_reduction_percent": 0.023,
+      "before_warm_endblock_ms": 13.852,
+      "after_warm_endblock_ms": 10.509,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "lifecycle",
+      "repeats": 1,
+      "sequence_steps": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 2105504,
+      "after_scheduled_gas": 2105459,
+      "scheduled_gas_reduction_percent": 0.002,
+      "before_warm_endblock_ms": null,
+      "after_warm_endblock_ms": null,
+      "before_sequence_endblock_ms": 72.462,
+      "after_sequence_endblock_ms": 75.792,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "live-budget-rejected",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1594839,
+      "after_scheduled_gas": 1594809,
+      "scheduled_gas_reduction_percent": 0.002,
+      "before_warm_endblock_ms": 61.405,
+      "after_warm_endblock_ms": 89.827,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "live-empty",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1038059,
+      "after_scheduled_gas": 1038028,
+      "scheduled_gas_reduction_percent": 0.003,
+      "before_warm_endblock_ms": 44.335,
+      "after_warm_endblock_ms": 20.923,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "live-queued49",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1583836,
+      "after_scheduled_gas": 1583806,
+      "scheduled_gas_reduction_percent": 0.002,
+      "before_warm_endblock_ms": 58.877,
+      "after_warm_endblock_ms": 94.351,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "prior-after-budget",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1870114,
+      "after_scheduled_gas": 1870021,
+      "scheduled_gas_reduction_percent": 0.005,
+      "before_warm_endblock_ms": 90.269,
+      "after_warm_endblock_ms": 42.323,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        "",
+        ""
+      ],
+      "after_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "scenario": "priority-after-budget",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 458858,
+      "after_scheduled_gas": 458796,
+      "scheduled_gas_reduction_percent": 0.014,
+      "before_warm_endblock_ms": 44.999,
+      "after_warm_endblock_ms": 17.795,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "queued-nine",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1140612,
+      "after_scheduled_gas": 1140582,
+      "scheduled_gas_reduction_percent": 0.003,
+      "before_warm_endblock_ms": 29.339,
+      "after_warm_endblock_ms": 31.493,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "queued-one",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1052004,
+      "after_scheduled_gas": 1051974,
+      "scheduled_gas_reduction_percent": 0.003,
+      "before_warm_endblock_ms": 29.17,
+      "after_warm_endblock_ms": 40.428,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "shared-pool",
+      "repeats": 2,
+      "sequence_steps": null,
+      "outcome": "identical",
+      "before_scheduled_gas": 1375074,
+      "after_scheduled_gas": 1374981,
+      "scheduled_gas_reduction_percent": 0.007,
+      "before_warm_endblock_ms": 23.469,
+      "after_warm_endblock_ms": 26.989,
+      "before_sequence_endblock_ms": null,
+      "after_sequence_endblock_ms": null,
+      "before_errors": [
+        "",
+        ""
+      ],
+      "after_errors": [
+        "",
+        ""
+      ]
+    }
+  ]
+}
