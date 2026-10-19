@@ -1,0 +1,2611 @@
+{
+  "status": "STRICT_SUPPORTED_FILLS_AND_NEGATIVE_CONTROLS_PASS",
+  "scope": "SYNTHETIC imported raw queue/pool/Asgard observations plus fabricated contract inventory, FIN book, secured/trade accounts, native fee/vault/genesis state and TTL indexes. Two genuine consecutive native EndBlocks from synthetic parent; NOT an atomic full-live-state replay.",
+  "native_profile": {
+    "version": "3.20.3",
+    "commit": "b08d81f79275093b0fcb753e0d68ff1c16c51cb8"
+  },
+  "contracts_source_snapshot": "/private/tmp/rujira-prepared-final-source",
+  "fixture": "mainnet/thornode/app/simulation_envelope_test.go",
+  "captured_height": 28308739,
+  "raw_queue_protobuf_sha256": "093dc2035c261b7c8303998119eb7934f630531b26f8fc6bda5eb9c89dc31387",
+  "artifacts": {
+    "arb": {
+      "sha256": "83c941e589148c02bbb5db84490937e04a2655dd7fff02e6f8a56aba70e4a5be",
+      "bytes": 1228237,
+      "file": "rujira_thorchain_arb.wasm"
+    },
+    "fin": {
+      "sha256": "a8ea5688722bfd9dcb7f9f53a76080fb2aa0734e9293ceb2833a8f52f421fb90",
+      "bytes": 1472455,
+      "file": "rujira_fin.wasm"
+    }
+  },
+  "entrypoint": "ordinary FIN Arb with total_rujira_surplus at first height; provider PrepareFacts queues four chunks and FIN queues its independent job; actual quote and fill occur only at second EndBlock",
+  "scheduler_jobs_per_cohort": 5,
+  "scheduler_gas_limit_per_job": 2000000,
+  "native_max_messages_per_height": 10,
+  "address_overrides": false,
+  "genuine_uploaded_fin_code_metadata": true,
+  "strict_test_exit_code": 0,
+  "scenarios": [
+    {
+      "scenario": "expired-limits",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 668566,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1657523,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        3835490,
+        3835490,
+        3835490
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 11,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 1,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 44,
+      "queue_after_final": 10,
+      "economic_fingerprint_sha256": "dae8150188ba9c3cec1a1c412da060605afdb956bdc8a08537c5696937b46d8e",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 668566,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 390515,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95717,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 381614,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 633213,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 999902,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1657523,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/expired-limits.json.gz",
+        "sha256": "aeb419b2ab3ec886f255c7e5bbdfbabd12e3e50a2e8b8e38d46a15061b77e360",
+        "gzip_sha256": "0b354e95e4f5c34f16bb247ede60b1bacb9f2483fbea9d45383d1ccb399f5a59",
+        "bytes": 857754,
+        "gzip_bytes": 79721
+      },
+      "full_sequence_trace": {
+        "path": "sequences/expired-limits.json.gz",
+        "sha256": "94de2551879bf3f550177aa05e405c5b863e76feae372baa7d4c7705a994f1ff",
+        "gzip_sha256": "59d86295a670d39c4838ba8303a9b9b23d108d5284ce7a90168d4ae034ad6a79",
+        "bytes": 1391077,
+        "gzip_bytes": 120782
+      }
+    },
+    {
+      "scenario": "forced-trade-funded",
+      "status": "clean_refusal",
+      "rejection_reason": "First native EndBlock creates partial-output trade limits/children; fact classification refuses unsafe discovery settlement.",
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 0,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 248180,
+          "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+        },
+        {
+          "index": 1,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "index": 2,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "index": 3,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "index": 4,
+          "gas_used": 236074,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        911229,
+        911229,
+        911229
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 1,
+        "/types.Query/MimirWithKey": 1
+      },
+      "native_swap_events_two_heights": 14,
+      "trade_withdrawal_events_two_heights": 7,
+      "queue_before_final": 46,
+      "queue_after_final": 45,
+      "economic_fingerprint_sha256": "8922f18119e02a0014f684711b654207a3ff03d06b9fe1ec3f05cfc160493667",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 248180,
+          "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 73935,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_prepared_market",
+          "depth": 1,
+          "gas_used": 78338,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 236074,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71312,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/forced-trade-funded.json.gz",
+        "sha256": "22bd2977a3069e3d1620a12b7af6c7fb10170be8ef66d74d38031f81c87f3d66",
+        "gzip_sha256": "6537c059e13fdd60b1ecb6834e3a4c7c06771adee26d24c78159df7d7b5a364e",
+        "bytes": 629574,
+        "gzip_bytes": 50868
+      },
+      "full_sequence_trace": {
+        "path": "sequences/forced-trade-funded.json.gz",
+        "sha256": "128c21fa8c15ce2d5481890f05f25c086d0c1b32a2c1da69bbd8ede5b35aea7d",
+        "gzip_sha256": "5bd26fda4af8e4f13435546ca89600321cf5e9391c11a1f18c50333aff80db78",
+        "bytes": 1309281,
+        "gzip_bytes": 98634
+      }
+    },
+    {
+      "scenario": "forced-trade-unfunded",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 678807,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1688090,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        3876298,
+        3876298,
+        3876298
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 11,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 1,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 47,
+      "queue_after_final": 47,
+      "economic_fingerprint_sha256": "6b7f604c1514149d0fcdbbf679fe19fd9ecba4cf5ac267da3bd3771c60244e59",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 678807,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 407967,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 96315,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 391569,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 643168,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1009857,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1688090,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/forced-trade-unfunded.json.gz",
+        "sha256": "a6ec66f40fcbdf6f5b3a3a5ef317d30d9edbdc754e1f82afa1ebd061015bca58",
+        "gzip_sha256": "db330b0798ba77ec78d20e2a6011fb6622c6c58f5fc53606a44ba40c0e789af8",
+        "bytes": 797496,
+        "gzip_bytes": 87753
+      },
+      "full_sequence_trace": {
+        "path": "sequences/forced-trade-unfunded.json.gz",
+        "sha256": "0c3d337cf1e23060d5c4eb97a45053eb91d2261839979b0bbc8418d01ce72ad7",
+        "gzip_sha256": "711462ee29374eb4262e70a0f0c36fd444d5b939975495dd401ec59db529c3c3",
+        "bytes": 1328173,
+        "gzip_bytes": 129780
+      }
+    },
+    {
+      "scenario": "insufficient-escrow",
+      "status": "clean_refusal",
+      "rejection_reason": "Conservative opaque-pool RUNE reserve exceeds available Asgard RUNE.",
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 0,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 675631,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 661003,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        2846035,
+        2846035,
+        2846035
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 22,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 1
+      },
+      "native_swap_events_two_heights": 0,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 47,
+      "queue_after_final": 47,
+      "economic_fingerprint_sha256": "99c53865e246f924c37d91effb163af60ace5108744b44c81c2c9f97bbb95e22",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 675631,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 308826,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_prepared_market",
+          "depth": 1,
+          "gas_used": 268376,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 661003,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71312,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/insufficient-escrow.json.gz",
+        "sha256": "38a3c17b443a5744ef1261ed0a2c88805c9ab392e98f03c5e987bfba6c29d484",
+        "gzip_sha256": "959730a7b606b9db9e481209af81c9958c5420a69fd789e079b19bd51a863c12",
+        "bytes": 507765,
+        "gzip_bytes": 43198
+      },
+      "full_sequence_trace": {
+        "path": "sequences/insufficient-escrow.json.gz",
+        "sha256": "eb3825ff0cb0e5930ff32b79d66d94243dd37c207e97370ec82002e1f21b65c8",
+        "gzip_sha256": "aaf105bdd0702dddefb04277226d5a638720b3b4e70708bbdd973a86eb523bc1",
+        "bytes": 1005885,
+        "gzip_bytes": 82269
+      }
+    },
+    {
+      "scenario": "insufficient-native-capacity",
+      "status": "clean_refusal",
+      "rejection_reason": "Raw queue plus proposed native order exceeds first-iteration capacity.",
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 0,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 678160,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 866196,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        3053757,
+        3053757,
+        3053757
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 22,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 1
+      },
+      "native_swap_events_two_heights": 0,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 47,
+      "queue_after_final": 47,
+      "economic_fingerprint_sha256": "8cbd72614277b69fb0fa4abeafe8df43edd7299382d427f25b3e05c86dbd7f6c",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 678160,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 398119,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 83808,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_prepared_market",
+          "depth": 1,
+          "gas_used": 270904,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 866196,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71312,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/insufficient-native-capacity.json.gz",
+        "sha256": "eec9942ee6e7f3ea75122a15fbe42503b0decde4bb0d13230a41cf8daf7b9f5b",
+        "gzip_sha256": "6f44ce6ec920c3e097217736dcdd12f036ff04740b32f802b6dc01f8ab612489",
+        "bytes": 655887,
+        "gzip_bytes": 78776
+      },
+      "full_sequence_trace": {
+        "path": "sequences/insufficient-native-capacity.json.gz",
+        "sha256": "eaed423bbc5381b0f14812a9f82b7c835177975369cab9cf91682fc5f40d9243",
+        "gzip_sha256": "8bf649973da73be725b8c365e60b39aa2adec722c501594958892785ba6cc012",
+        "bytes": 1175226,
+        "gzip_bytes": 120780
+      }
+    },
+    {
+      "scenario": "intersecting-stable",
+      "status": "clean_refusal",
+      "rejection_reason": "Protected route intersects opaque native queue.",
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 0,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 679656,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 577521,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 592866,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 222106,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 867229,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        2939378,
+        2939378,
+        2939378
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 22,
+        "/types.Query/Pool": 9,
+        "/types.Query/SecuredAsset": 1
+      },
+      "native_swap_events_two_heights": 0,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 47,
+      "queue_after_final": 47,
+      "economic_fingerprint_sha256": "79eca791a116b6b396127c5d4694e5723d5f7a8f30acba008b60c7fea45b46d7",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67827,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 679656,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67827,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 577521,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67827,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 592866,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67827,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 222106,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67827,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 398949,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 83492,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67827,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_prepared_market",
+          "depth": 1,
+          "gas_used": 271043,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 867229,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71455,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/intersecting-stable.json.gz",
+        "sha256": "bfec2b97d3a6e2c475ad25e7c8da05a57eaf19326f102b8ad7862de011084111",
+        "gzip_sha256": "d7545acaa0bfdeef421719bdef1d8c72264f8f5c4600c45253ebd45572da7aa6",
+        "bytes": 658659,
+        "gzip_bytes": 79423
+      },
+      "full_sequence_trace": {
+        "path": "sequences/intersecting-stable.json.gz",
+        "sha256": "ea1eb4bbd4f7c216ddcd2ee733663ba6cb461d3c53559f1e7e6fbce6d701da12",
+        "gzip_sha256": "fcb3ddc8c2fa6c7e9d8c0e93d93055ec4ee1f36ad4494c8b22976638b2487c43",
+        "bytes": 1179018,
+        "gzip_bytes": 121681
+      }
+    },
+    {
+      "scenario": "l1-limit-rejected",
+      "status": "clean_refusal",
+      "rejection_reason": "Fact classification refuses unsafe L1 limit discovery settlement.",
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 0,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 252431,
+          "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+        },
+        {
+          "index": 1,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "index": 2,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "index": 3,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "index": 4,
+          "gas_used": 236074,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        915480,
+        915480,
+        915480
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 1,
+        "/types.Query/MimirWithKey": 1
+      },
+      "native_swap_events_two_heights": 0,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 47,
+      "queue_after_final": 47,
+      "economic_fingerprint_sha256": "97a8f69468b8e232babb2af44fa716ee8573ef0615041fe6f1c0a4f72b0fc0bd",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 252431,
+          "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 142325,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 73935,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_prepared_market",
+          "depth": 1,
+          "gas_used": 78338,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 236074,
+          "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71312,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/l1-limit-rejected.json.gz",
+        "sha256": "7132feae8f1b89e3f1c79d90ffeb8f3de457ba27fcefb62d427200d4a47a57bd",
+        "gzip_sha256": "81261ca80b72807f01bd5c0fc1eb4c2ce05c6d9e495e5ca025ec8abb19bd5c37",
+        "bytes": 505785,
+        "gzip_bytes": 44571
+      },
+      "full_sequence_trace": {
+        "path": "sequences/l1-limit-rejected.json.gz",
+        "sha256": "1f6ca7addc29bc55e5402c90ff2f0490cc1c5daabc12d3dc0856d835d7033221",
+        "gzip_sha256": "74195f25167ccb74ae290b3d6e417b1a55912c67372a95abfd2f8f82a609e4a7",
+        "bytes": 1022196,
+        "gzip_bytes": 85747
+      }
+    },
+    {
+      "scenario": "raw-funded",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 673499,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 574502,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 592784,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1672057,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        3860354,
+        3860354,
+        3860354
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 11,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 3,
+      "trade_withdrawal_events_two_heights": 1,
+      "queue_before_final": 46,
+      "queue_after_final": 46,
+      "economic_fingerprint_sha256": "e073e63136b977b8dc50a5e808becbcd6e697a04b648ade609678fb04a88a37a",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 673499,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 574502,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 592784,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 398732,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95990,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 386487,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 638086,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1004775,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1672057,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/raw-funded.json.gz",
+        "sha256": "8d46e7cece801a301b99a7b26aa5f84685d045c455fd119b699b942f18f21027",
+        "gzip_sha256": "3b7a9630bd4e07e126844e6bd197855b14a36afc2b46b2a18ae6c4e037fa2673",
+        "bytes": 756861,
+        "gzip_bytes": 84197
+      },
+      "full_sequence_trace": {
+        "path": "sequences/raw-funded.json.gz",
+        "sha256": "a6003fe7a4393dbacd2baa996048be450bd3c2f9a6a05b9e6380b6f3bff7e2b5",
+        "gzip_sha256": "47a6611a7fd32fde9d9776bbc0cf5f8c7ce7e43a34e8870d045e785adcad517b",
+        "bytes": 1352901,
+        "gzip_bytes": 129302
+      }
+    },
+    {
+      "scenario": "raw-unfunded",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 678160,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1686062,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        3873623,
+        3873623,
+        3873623
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 11,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 1,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 47,
+      "queue_after_final": 47,
+      "economic_fingerprint_sha256": "faee198fde39fa7ae2ba21670ee643dcd770edc610f9f4389d4a52ec30ad9d5d",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 678160,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 571795,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 590094,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 347512,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 406797,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 96283,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 390927,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 642526,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1009215,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1686062,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/raw-unfunded.json.gz",
+        "sha256": "05df1ec14177be8f25526ebebddef38362afce3c16246be0d5f5b03ba0eea1e0",
+        "gzip_sha256": "0893ae50c481f69abe71a953ec08434b1ae81dc20145149286c3f2ec38045fee",
+        "bytes": 785892,
+        "gzip_bytes": 86843
+      },
+      "full_sequence_trace": {
+        "path": "sequences/raw-unfunded.json.gz",
+        "sha256": "d97ed9b3fd76cb7d9522dab0d91d963e09b64ae1bc8c15efd002267fe642adeb",
+        "gzip_sha256": "861138bb87c9258254bc371a60209387023d8c8d926a8337f5d3b3cee3275ae1",
+        "bytes": 1311699,
+        "gzip_bytes": 128754
+      }
+    },
+    {
+      "scenario": "staged-opaque-refunds",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 610035,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 528103,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 524453,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 324831,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1676695,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        3664117,
+        3664117,
+        3664117
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 11,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 1,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 47,
+      "queue_after_final": 10,
+      "economic_fingerprint_sha256": "f98af84eb2e3a758f532a9d6a1383a06e1d723730877baabe0d5b36daf516f32",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 610035,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 528103,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 524453,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 324831,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 401207,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 96153,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 388207,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 639806,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1006385,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1676695,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/staged-opaque-refunds.json.gz",
+        "sha256": "5bb4be60692337d8b24ef4e721e16b54a0392078bf0573dfbf8963c873f40d47",
+        "gzip_sha256": "eada8f184f6af219ac11d2ac4116a358d00bdd5ae8c32c1d22186ad392b0df7c",
+        "bytes": 845574,
+        "gzip_bytes": 76755
+      },
+      "full_sequence_trace": {
+        "path": "sequences/staged-opaque-refunds.json.gz",
+        "sha256": "8332a3f10e6eaa1ac3036913470111fb8ff2bc26d9ff294360362c014898f82d",
+        "gzip_sha256": "276d79cd0136ea0702b328a0f070dc3ac050b8ad56043abfc149e0de2abb7ed3",
+        "bytes": 1353057,
+        "gzip_bytes": 114208
+      }
+    },
+    {
+      "scenario": "streams-canonical",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308739,
+        28308740
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 671563,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 577218,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 598201,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 350170,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1659762,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        3856914,
+        3856914,
+        3856914
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 11,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 39,
+      "trade_withdrawal_events_two_heights": 1,
+      "queue_before_final": 46,
+      "queue_after_final": 46,
+      "economic_fingerprint_sha256": "e4905d8d5c2d8d682e2fc3895ce17a73905d95d6131854a6784c08d2e078089f",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 671563,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 577218,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 598201,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 350170,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 391427,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95789,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 382779,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 634378,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1001067,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1659762,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/streams-canonical.json.gz",
+        "sha256": "578e5f77e150f84084ab1838cf84f47ad36d8c929288c2bbaadb8cb41179dd8d",
+        "gzip_sha256": "94df841594dc3bde201a54fa2fe575475b40e088c64d77f965abb1f3930b2cad",
+        "bytes": 903969,
+        "gzip_bytes": 85594
+      },
+      "full_sequence_trace": {
+        "path": "sequences/streams-canonical.json.gz",
+        "sha256": "23b797c9c78290f30f7a0514fec24f7928445512a9c3d0812dbe575324e532d5",
+        "gzip_sha256": "14cbc093dc973d407b8faca947434078956d9d558785a6c302f2741de261c4bf",
+        "bytes": 1690656,
+        "gzip_bytes": 136176
+      }
+    },
+    {
+      "scenario": "streams-ready-canonical",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308799,
+        28308800
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 667568,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 575319,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 582230,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 610905,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1648564,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        4084586,
+        4084586,
+        4084586
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 13,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 47,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 44,
+      "queue_after_final": 42,
+      "economic_fingerprint_sha256": "d804d73b14a2e220ac7ea34acafd9c63acfba4c65e196d81efeb996befab3932",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 667568,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 575319,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 582230,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 610905,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 384342,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95553,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 379205,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 630804,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 998286,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1648564,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/streams-ready-canonical.json.gz",
+        "sha256": "b6a7660a40ed432c0497af7fb8f386f8cd18a33d8e603b5af6e5de77ccc5690b",
+        "gzip_sha256": "e23d514b7fba1158b15848c1b7963c793b35c27bcd1d866082960cc6f1ef67d7",
+        "bytes": 1023594,
+        "gzip_bytes": 94208
+      },
+      "full_sequence_trace": {
+        "path": "sequences/streams-ready-canonical.json.gz",
+        "sha256": "a048e14ae34e198860f0b162eadbb8fa12f93ab0f0a48926c19eb5c3f76cddfa",
+        "gzip_sha256": "664f48f9197e4dce2bb189e674660e7300e9b24a1405e8a0261d2de0ac4a43ce",
+        "bytes": 1789257,
+        "gzip_bytes": 142944
+      }
+    },
+    {
+      "scenario": "streams-ready",
+      "status": "fill",
+      "rejection_reason": null,
+      "repeats": 3,
+      "execution_heights": [
+        28308799,
+        28308800
+      ],
+      "fin_fills": 3,
+      "first_run_jobs": [
+        {
+          "index": 0,
+          "gas_used": 669270,
+          "error": null
+        },
+        {
+          "index": 1,
+          "gas_used": 572600,
+          "error": null
+        },
+        {
+          "index": 2,
+          "gas_used": 582230,
+          "error": null
+        },
+        {
+          "index": 3,
+          "gas_used": 602823,
+          "error": null
+        },
+        {
+          "index": 4,
+          "gas_used": 1661538,
+          "error": null
+        }
+      ],
+      "scheduler_gas_per_repeat": [
+        4088461,
+        4088461,
+        4088461
+      ],
+      "first_step_native_queries": 0,
+      "first_step_fin_fills": 0,
+      "first_step_scheduled_jobs": 0,
+      "first_run_native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 13,
+        "/types.Query/SecuredAsset": 2
+      },
+      "native_swap_events_two_heights": 11,
+      "trade_withdrawal_events_two_heights": 0,
+      "queue_before_final": 44,
+      "queue_after_final": 44,
+      "economic_fingerprint_sha256": "b6c892a3df3bc835a7a995f6ebec21def80fc37e366e7c04a91326c9bb4c373b",
+      "parent_kv_unchanged_verified": true,
+      "genuine_uploaded_fin_checksum_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 669270,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 572600,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 582230,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 1,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "fact_chunk",
+          "depth": 0,
+          "gas_used": 602823,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 391647,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95745,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 2,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "config",
+          "depth": 4,
+          "gas_used": 67611,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 383603,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 635202,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1002684,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 1,
+          "gas_used": 10075,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 1661538,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 72020,
+          "error": null
+        }
+      ],
+      "final_trace": {
+        "path": "raw/streams-ready.json.gz",
+        "sha256": "aa254f65003984dfaadf1164cbb3b1a7f56c58c568ca488e4a922cb46d1186dd",
+        "gzip_sha256": "d69de2e2c1264debeffcf04762636efec2608ff9f52532e13bddaafa50832b2e",
+        "bytes": 864741,
+        "gzip_bytes": 90807
+      },
+      "full_sequence_trace": {
+        "path": "sequences/streams-ready.json.gz",
+        "sha256": "411cb7f5e43ed3c4886c9870b629539633d6fd0c7b2b4a3365bb0100d38d43f0",
+        "gzip_sha256": "51bfeece4f90d48d7c67e9b869b558c9a74ae3b785ee433a855266e54bb0ad1d",
+        "bytes": 1395177,
+        "gzip_bytes": 131874
+      }
+    }
+  ],
+  "runs": 39,
+  "supported_scenarios": 8,
+  "supported_fills": 24,
+  "negative_scenarios": 5,
+  "negative_refusals": 15,
+  "max_fact_job_gas": 679656,
+  "max_supported_fin_job_gas": 1688090,
+  "network_queries": 0,
+  "native_queries_in_public_request_step": 0,
+  "parent_kv_unchanged_verified": true,
+  "strict_log_sha256": "3d9728396d9f474c9c50529c0f3e3e18b47ea9d36dd005cec66d33cd20d476b5"
+}

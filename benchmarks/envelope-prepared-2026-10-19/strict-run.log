@@ -1,0 +1,264 @@
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded
+    simulation_envelope_test.go:299: native job0 gas=678160 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1686062 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 raw-unfunded repeat0 gas=9292985 scheduled=3873623 native=5419362 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=678160 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1686062 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 raw-unfunded repeat1 gas=9292985 scheduled=3873623 native=5419362 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=678160 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1686062 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 raw-unfunded repeat2 gas=9292985 scheduled=3873623 native=5419362 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded
+    simulation_envelope_test.go:299: native job0 gas=673499 error=""
+    simulation_envelope_test.go:299: native job1 gas=574502 error=""
+    simulation_envelope_test.go:299: native job2 gas=592784 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1672057 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 raw-funded repeat0 gas=8731109 scheduled=3860354 native=4870755 arb_fills=1 trade_withdrawal_events=1 native_swap_events=3 remaining=46
+    simulation_envelope_test.go:299: native job0 gas=673499 error=""
+    simulation_envelope_test.go:299: native job1 gas=574502 error=""
+    simulation_envelope_test.go:299: native job2 gas=592784 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1672057 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 raw-funded repeat1 gas=8731109 scheduled=3860354 native=4870755 arb_fills=1 trade_withdrawal_events=1 native_swap_events=3 remaining=46
+    simulation_envelope_test.go:299: native job0 gas=673499 error=""
+    simulation_envelope_test.go:299: native job1 gas=574502 error=""
+    simulation_envelope_test.go:299: native job2 gas=592784 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1672057 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 raw-funded repeat2 gas=8731109 scheduled=3860354 native=4870755 arb_fills=1 trade_withdrawal_events=1 native_swap_events=3 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded
+    simulation_envelope_test.go:299: native job0 gas=248180 error="Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job1 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job2 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job3 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job4 gas=236074 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:387: SYNTHETIC imported47 forced-trade-funded repeat0 gas=8040207 scheduled=911229 native=7128978 arb_fills=0 trade_withdrawal_events=7 native_swap_events=14 remaining=45
+    simulation_envelope_test.go:299: native job0 gas=248180 error="Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job1 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job2 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job3 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job4 gas=236074 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:387: SYNTHETIC imported47 forced-trade-funded repeat1 gas=8040207 scheduled=911229 native=7128978 arb_fills=0 trade_withdrawal_events=7 native_swap_events=14 remaining=45
+    simulation_envelope_test.go:299: native job0 gas=248180 error="Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job1 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job2 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job3 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job4 gas=236074 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:387: SYNTHETIC imported47 forced-trade-funded repeat2 gas=8040207 scheduled=911229 native=7128978 arb_fills=0 trade_withdrawal_events=7 native_swap_events=14 remaining=45
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded
+    simulation_envelope_test.go:299: native job0 gas=678807 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1688090 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 forced-trade-unfunded repeat0 gas=9758550 scheduled=3876298 native=5882252 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=678807 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1688090 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 forced-trade-unfunded repeat1 gas=9758550 scheduled=3876298 native=5882252 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=678807 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1688090 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 forced-trade-unfunded repeat2 gas=9758550 scheduled=3876298 native=5882252 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits
+    simulation_envelope_test.go:299: native job0 gas=668566 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1657523 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 expired-limits repeat0 gas=9336501 scheduled=3835490 native=5501011 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+    simulation_envelope_test.go:299: native job0 gas=668566 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1657523 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 expired-limits repeat1 gas=9336501 scheduled=3835490 native=5501011 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+    simulation_envelope_test.go:299: native job0 gas=668566 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=1657523 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 expired-limits repeat2 gas=9336501 scheduled=3835490 native=5501011 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready
+    simulation_envelope_test.go:299: native job0 gas=669270 error=""
+    simulation_envelope_test.go:299: native job1 gas=572600 error=""
+    simulation_envelope_test.go:299: native job2 gas=582230 error=""
+    simulation_envelope_test.go:299: native job3 gas=602823 error=""
+    simulation_envelope_test.go:299: native job4 gas=1661538 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-ready repeat0 gas=10593439 scheduled=4088461 native=6504978 arb_fills=1 trade_withdrawal_events=0 native_swap_events=11 remaining=44
+    simulation_envelope_test.go:299: native job0 gas=669270 error=""
+    simulation_envelope_test.go:299: native job1 gas=572600 error=""
+    simulation_envelope_test.go:299: native job2 gas=582230 error=""
+    simulation_envelope_test.go:299: native job3 gas=602823 error=""
+    simulation_envelope_test.go:299: native job4 gas=1661538 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-ready repeat1 gas=10593439 scheduled=4088461 native=6504978 arb_fills=1 trade_withdrawal_events=0 native_swap_events=11 remaining=44
+    simulation_envelope_test.go:299: native job0 gas=669270 error=""
+    simulation_envelope_test.go:299: native job1 gas=572600 error=""
+    simulation_envelope_test.go:299: native job2 gas=582230 error=""
+    simulation_envelope_test.go:299: native job3 gas=602823 error=""
+    simulation_envelope_test.go:299: native job4 gas=1661538 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-ready repeat2 gas=10593439 scheduled=4088461 native=6504978 arb_fills=1 trade_withdrawal_events=0 native_swap_events=11 remaining=44
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical
+    simulation_envelope_test.go:299: native job0 gas=671563 error=""
+    simulation_envelope_test.go:299: native job1 gas=577218 error=""
+    simulation_envelope_test.go:299: native job2 gas=598201 error=""
+    simulation_envelope_test.go:299: native job3 gas=350170 error=""
+    simulation_envelope_test.go:299: native job4 gas=1659762 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-canonical repeat0 gas=9269796 scheduled=3856914 native=5412882 arb_fills=1 trade_withdrawal_events=1 native_swap_events=39 remaining=46
+    simulation_envelope_test.go:299: native job0 gas=671563 error=""
+    simulation_envelope_test.go:299: native job1 gas=577218 error=""
+    simulation_envelope_test.go:299: native job2 gas=598201 error=""
+    simulation_envelope_test.go:299: native job3 gas=350170 error=""
+    simulation_envelope_test.go:299: native job4 gas=1659762 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-canonical repeat1 gas=9269796 scheduled=3856914 native=5412882 arb_fills=1 trade_withdrawal_events=1 native_swap_events=39 remaining=46
+    simulation_envelope_test.go:299: native job0 gas=671563 error=""
+    simulation_envelope_test.go:299: native job1 gas=577218 error=""
+    simulation_envelope_test.go:299: native job2 gas=598201 error=""
+    simulation_envelope_test.go:299: native job3 gas=350170 error=""
+    simulation_envelope_test.go:299: native job4 gas=1659762 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-canonical repeat2 gas=9269796 scheduled=3856914 native=5412882 arb_fills=1 trade_withdrawal_events=1 native_swap_events=39 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical
+    simulation_envelope_test.go:299: native job0 gas=667568 error=""
+    simulation_envelope_test.go:299: native job1 gas=575319 error=""
+    simulation_envelope_test.go:299: native job2 gas=582230 error=""
+    simulation_envelope_test.go:299: native job3 gas=610905 error=""
+    simulation_envelope_test.go:299: native job4 gas=1648564 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-ready-canonical repeat0 gas=11187165 scheduled=4084586 native=7102579 arb_fills=1 trade_withdrawal_events=0 native_swap_events=47 remaining=42
+    simulation_envelope_test.go:299: native job0 gas=667568 error=""
+    simulation_envelope_test.go:299: native job1 gas=575319 error=""
+    simulation_envelope_test.go:299: native job2 gas=582230 error=""
+    simulation_envelope_test.go:299: native job3 gas=610905 error=""
+    simulation_envelope_test.go:299: native job4 gas=1648564 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-ready-canonical repeat1 gas=11187165 scheduled=4084586 native=7102579 arb_fills=1 trade_withdrawal_events=0 native_swap_events=47 remaining=42
+    simulation_envelope_test.go:299: native job0 gas=667568 error=""
+    simulation_envelope_test.go:299: native job1 gas=575319 error=""
+    simulation_envelope_test.go:299: native job2 gas=582230 error=""
+    simulation_envelope_test.go:299: native job3 gas=610905 error=""
+    simulation_envelope_test.go:299: native job4 gas=1648564 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 streams-ready-canonical repeat2 gas=11187165 scheduled=4084586 native=7102579 arb_fills=1 trade_withdrawal_events=0 native_swap_events=47 remaining=42
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable
+    simulation_envelope_test.go:299: native job0 gas=679656 error=""
+    simulation_envelope_test.go:299: native job1 gas=577521 error=""
+    simulation_envelope_test.go:299: native job2 gas=592866 error=""
+    simulation_envelope_test.go:299: native job3 gas=222106 error=""
+    simulation_envelope_test.go:299: native job4 gas=867229 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 intersecting-stable repeat0 gas=5746038 scheduled=2939378 native=2806660 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=679656 error=""
+    simulation_envelope_test.go:299: native job1 gas=577521 error=""
+    simulation_envelope_test.go:299: native job2 gas=592866 error=""
+    simulation_envelope_test.go:299: native job3 gas=222106 error=""
+    simulation_envelope_test.go:299: native job4 gas=867229 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 intersecting-stable repeat1 gas=5746038 scheduled=2939378 native=2806660 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=679656 error=""
+    simulation_envelope_test.go:299: native job1 gas=577521 error=""
+    simulation_envelope_test.go:299: native job2 gas=592866 error=""
+    simulation_envelope_test.go:299: native job3 gas=222106 error=""
+    simulation_envelope_test.go:299: native job4 gas=867229 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 intersecting-stable repeat2 gas=5746038 scheduled=2939378 native=2806660 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow
+    simulation_envelope_test.go:299: native job0 gas=675631 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=661003 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 insufficient-escrow repeat0 gas=4854860 scheduled=2846035 native=2008825 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=675631 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=661003 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 insufficient-escrow repeat1 gas=4854860 scheduled=2846035 native=2008825 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=675631 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=661003 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 insufficient-escrow repeat2 gas=4854860 scheduled=2846035 native=2008825 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity
+    simulation_envelope_test.go:299: native job0 gas=678160 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=866196 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 insufficient-native-capacity repeat0 gas=5858881 scheduled=3053757 native=2805124 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=678160 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=866196 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 insufficient-native-capacity repeat1 gas=5858881 scheduled=3053757 native=2805124 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=678160 error=""
+    simulation_envelope_test.go:299: native job1 gas=571795 error=""
+    simulation_envelope_test.go:299: native job2 gas=590094 error=""
+    simulation_envelope_test.go:299: native job3 gas=347512 error=""
+    simulation_envelope_test.go:299: native job4 gas=866196 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 insufficient-native-capacity repeat2 gas=5858881 scheduled=3053757 native=2805124 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds
+    simulation_envelope_test.go:299: native job0 gas=610035 error=""
+    simulation_envelope_test.go:299: native job1 gas=528103 error=""
+    simulation_envelope_test.go:299: native job2 gas=524453 error=""
+    simulation_envelope_test.go:299: native job3 gas=324831 error=""
+    simulation_envelope_test.go:299: native job4 gas=1676695 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 staged-opaque-refunds repeat0 gas=7459417 scheduled=3664117 native=3795300 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+    simulation_envelope_test.go:299: native job0 gas=610035 error=""
+    simulation_envelope_test.go:299: native job1 gas=528103 error=""
+    simulation_envelope_test.go:299: native job2 gas=524453 error=""
+    simulation_envelope_test.go:299: native job3 gas=324831 error=""
+    simulation_envelope_test.go:299: native job4 gas=1676695 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 staged-opaque-refunds repeat1 gas=7459417 scheduled=3664117 native=3795300 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+    simulation_envelope_test.go:299: native job0 gas=610035 error=""
+    simulation_envelope_test.go:299: native job1 gas=528103 error=""
+    simulation_envelope_test.go:299: native job2 gas=524453 error=""
+    simulation_envelope_test.go:299: native job3 gas=324831 error=""
+    simulation_envelope_test.go:299: native job4 gas=1676695 error=""
+    simulation_envelope_test.go:387: SYNTHETIC imported47 staged-opaque-refunds repeat2 gas=7459417 scheduled=3664117 native=3795300 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected
+    simulation_envelope_test.go:299: native job0 gas=252431 error="Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job1 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job2 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job3 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job4 gas=236074 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:387: SYNTHETIC imported47 l1-limit-rejected repeat0 gas=3720598 scheduled=915480 native=2805118 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=252431 error="Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job1 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job2 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job3 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job4 gas=236074 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:387: SYNTHETIC imported47 l1-limit-rejected repeat1 gas=3720598 scheduled=915480 native=2805118 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:299: native job0 gas=252431 error="Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job1 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job2 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job3 gas=142325 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:299: native job4 gas=236074 error="type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+    simulation_envelope_test.go:387: SYNTHETIC imported47 l1-limit-rejected repeat2 gas=3720598 scheduled=915480 native=2805118 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+--- PASS: TestSimulationEnvelopeLiveShapedNativeQueue (25.27s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded (1.88s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded (1.89s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded (2.03s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded (2.05s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits (2.12s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready (2.12s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical (1.98s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical (2.42s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable (1.82s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow (1.71s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity (1.88s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds (1.72s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected (1.66s)
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/app	26.936s
