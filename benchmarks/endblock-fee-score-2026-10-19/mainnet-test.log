@@ -1,0 +1,135 @@
+=== RUN   TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges
+    simulation_preparation_facts_test.go:90: prepared available-pool Rune=10000000000; completed=11000000000; unchanged Asgard Rune=11000000000; queue/mimir/supply guards unchanged
+--- PASS: TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges (0.06s)
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain
+    simulation_prepared_fee_test.go:80: memoless module fee changed Pool RUNE 10000000000 -> 11000000023 without adding a swap
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard
+--- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit (0.14s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account (0.05s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain (0.04s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard (0.05s)
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/single
+    simulation_prepared_native_test.go:215: single height102 job0 gas222379
+    simulation_prepared_native_test.go:215: single height102 job1 gas161546
+    simulation_prepared_native_test.go:215: single height102 job2 gas161546
+    simulation_prepared_native_test.go:215: single height102 job3 gas161546
+    simulation_prepared_native_test.go:215: single height102 job4 gas1080504
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/shared-pool
+    simulation_prepared_native_test.go:215: shared-pool height102 job0 gas222604
+    simulation_prepared_native_test.go:215: shared-pool height102 job1 gas161771
+    simulation_prepared_native_test.go:215: shared-pool height102 job2 gas161771
+    simulation_prepared_native_test.go:215: shared-pool height102 job3 gas161771
+    simulation_prepared_native_test.go:215: shared-pool height102 job4 gas1081432
+    simulation_prepared_native_test.go:215: shared-pool height102 job5 gas227823
+    simulation_prepared_native_test.go:215: shared-pool height102 job6 gas161783
+    simulation_prepared_native_test.go:215: shared-pool height102 job7 gas161783
+    simulation_prepared_native_test.go:215: shared-pool height102 job8 gas161783
+    simulation_prepared_native_test.go:215: shared-pool height102 job9 gas144409
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/wrong-checksum
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/impure-config
+--- PASS: TestSimulationPreparedPublicArbConsecutiveJobs (2.70s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/single (0.74s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/shared-pool (1.08s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/wrong-checksum (0.55s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/impure-config (0.32s)
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/missing-chunk
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/failed-chunk
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/capacity
+--- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback (1.58s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/missing-chunk (0.66s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/failed-chunk (0.59s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/capacity (0.33s)
+=== RUN   TestSimulationPreparedSchedulerLeavesPoolKVUnchanged
+--- PASS: TestSimulationPreparedSchedulerLeavesPoolKVUnchanged (0.36s)
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-zero-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-zero-fee
+--- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients (2.58s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-fee (0.68s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-zero-fee (0.67s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-fee (0.62s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-zero-fee (0.61s)
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/empty
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM empty run0: gas=1614397 scheduled=966847 native=647550 execution_ns=29431458 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:966847}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM empty run1: gas=1614397 scheduled=966847 native=647550 execution_ns=42944417 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:966847}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/queued-one
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM queued-one run0: gas=1941234 scheduled=979193 native=962041 execution_ns=22784791 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:979193}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM queued-one run1: gas=1941234 scheduled=979193 native=962041 execution_ns=21651125 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:979193}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/queued-nine
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM queued-nine run0: gas=4637209 scheduled=1052477 native=3584732 execution_ns=31575292 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1052477}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM queued-nine run1: gas=4637209 scheduled=1052477 native=3584732 execution_ns=55085625 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1052477}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/budget-rejected
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM budget-rejected run0: gas=4702566 scheduled=1061505 native=3641061 execution_ns=85517208 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1061505}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM budget-rejected run1: gas=4702566 scheduled=1061505 native=3641061 execution_ns=34179625 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1061505}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/shared-pool
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM shared-pool run0: gas=1774443 scheduled=1111889 native=662554 execution_ns=23599250 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:967724} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:144165}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM shared-pool run1: gas=1774443 scheduled=1111889 native=662554 execution_ns=22998458 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:967724} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:144165}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/live-empty
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM live-empty run0: gas=1618087 scheduled=966847 native=651240 execution_ns=73520083 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:966847}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM live-empty run1: gas=1618087 scheduled=966847 native=651240 execution_ns=23067875 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:966847}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/live-queued49
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM live-queued49 run0: gas=20669764 scheduled=1419135 native=19250629 execution_ns=88748375 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1419135}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM live-queued49 run1: gas=20669764 scheduled=1419135 native=19250629 execution_ns=108599875 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1419135}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/live-budget-rejected
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM live-budget-rejected run0: gas=20871556 scheduled=1428436 native=19443120 execution_ns=165626291 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1428436}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM live-budget-rejected run1: gas=20871556 scheduled=1428436 native=19443120 execution_ns=67259791 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1428436}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/legacy-rejected
+    simulation_rujira_test.go:199: actual quote present: false
+    simulation_rujira_test.go:268: actual WASM legacy-rejected run0: gas=560158 scheduled=180695 native=379463 execution_ns=10934791 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:180695}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000btc-btc thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy: thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10000000000rune]
+    simulation_rujira_test.go:268: actual WASM legacy-rejected run1: gas=560158 scheduled=180695 native=379463 execution_ns=10360667 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:180695}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000btc-btc thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy: thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10000000000rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/priority-after-budget
+    simulation_rujira_test.go:199: actual quote present: false
+    simulation_rujira_test.go:268: actual WASM priority-after-budget run0: gas=3954998 scheduled=372088 native=3582910 execution_ns=37671666 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:372088}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000btc-btc thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy: thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10000000000rune]
+    simulation_rujira_test.go:268: actual WASM priority-after-budget run1: gas=3954998 scheduled=372088 native=3582910 execution_ns=50910083 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:372088}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000btc-btc thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy: thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10000000000rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/failing-tail
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM failing-tail run0: gas=4543736 scheduled=1065541 native=3478195 execution_ns=28773625 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1065541}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+    simulation_rujira_test.go:268: actual WASM failing-tail run1: gas=4543736 scheduled=1065541 native=3478195 execution_ns=28437792 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1065541}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM disjoint run0: gas=3109376 scheduled=2092288 native=1017088 execution_ns=35719875 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:976391} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1115897}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,375000000eth-eth,451976799rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10024767443rune]
+    simulation_rujira_test.go:268: actual WASM disjoint run1: gas=3109376 scheduled=2092288 native=1017088 execution_ns=32543667 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:976391} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1115897}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,375000000eth-eth,451976799rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10024767443rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint-budget
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM disjoint-budget run0: gas=5956155 scheduled=2261518 native=3694637 execution_ns=75008834 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1062737} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1198781}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,375000000eth-eth,451976799rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10024767443rune]
+    simulation_rujira_test.go:268: actual WASM disjoint-budget run1: gas=5956155 scheduled=2261518 native=3694637 execution_ns=50514958 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1062737} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1198781}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,375000000eth-eth,451976799rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10024767443rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/prior-after-budget
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM prior-after-budget run0: gas=5183962 scheduled=1558713 native=3625249 execution_ns=45831333 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1114827} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:443886}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:437500000btc-btc,8176489685rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10092691816rune]
+    simulation_rujira_test.go:268: actual WASM prior-after-budget run1: gas=5183962 scheduled=1558713 native=3625249 execution_ns=71151958 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1114827} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:443886}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:437500000btc-btc,8176489685rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10092691816rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/lifecycle
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:246: actual multiheight lifecycle passed: heights101/102/103, jobs 1/0/1, finalbalancesmap[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1900000001rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:875000000btc-btc,290270399rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10022123944rune]
+--- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement (16.40s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/empty (0.99s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/queued-one (0.91s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/queued-nine (1.06s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/budget-rejected (1.16s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/shared-pool (1.11s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/live-empty (1.09s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/live-queued49 (1.29s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/live-budget-rejected (1.18s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/legacy-rejected (1.04s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/priority-after-budget (1.19s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/failing-tail (1.31s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint (0.94s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint-budget (0.92s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/prior-after-budget (0.94s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/lifecycle (1.26s)
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/app	25.438s

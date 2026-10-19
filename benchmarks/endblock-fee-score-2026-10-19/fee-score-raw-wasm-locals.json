@@ -1,0 +1,11 @@
+[
+  {
+    "path": "/private/tmp/rujira-fin-range-fee-wasm/wasm32-unknown-unknown/wasm/rujira_fin.wasm",
+    "sha256": "c0447243d98334fd23c93a0aff82f6001e064cd7cb24b71f7f39db2b4dfbf1ec",
+    "bytes": 1546339,
+    "defined_functions": 3220,
+    "total_declared_locals": 10380,
+    "max_declared_locals_per_function": 80,
+    "development_local_limits_pass": false
+  }
+]

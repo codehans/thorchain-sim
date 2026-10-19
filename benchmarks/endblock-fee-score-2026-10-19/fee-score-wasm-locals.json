@@ -1,0 +1,20 @@
+[
+  {
+    "path": "/private/tmp/rujira-fin-range-fee-oz.wasm",
+    "sha256": "35ff42e1e3f381fb413283bbc44023eb315d718afd2d7355b0615fde77dff758",
+    "bytes": 929572,
+    "defined_functions": 1511,
+    "total_declared_locals": 6963,
+    "max_declared_locals_per_function": 95,
+    "development_local_limits_pass": true
+  },
+  {
+    "path": "/private/tmp/rujira-certified-pools-wasm/wasm32-unknown-unknown/wasm/rujira_thorchain_arb.wasm",
+    "sha256": "566259d95dd6a9808d1f0f56f4ebdb23db302e1124028f301fe1a5493d5d81e2",
+    "bytes": 1229867,
+    "defined_functions": 2546,
+    "total_declared_locals": 7885,
+    "max_declared_locals_per_function": 66,
+    "development_local_limits_pass": true
+  }
+]

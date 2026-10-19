@@ -1,0 +1,17 @@
+{
+  "jsonrpc": "2.0",
+  "id": -1,
+  "result": {
+    "response": {
+      "code": 0,
+      "log": "",
+      "info": "",
+      "index": "0",
+      "key": null,
+      "value": "CgZhc2dhcmQSFEFPgkZl3uQwzfA256j8S8/yPsfTGhoKCWF2YXgvYXZheBINMzkxNjg3MDg1Mjc3MBoXCgdiY2gvYmNoEgw1MzUyMzc1ODIzNjcaFwoHYnNjL2JuYhIMNDg0NDYxNjE1MDM2GhYKB2J0Yy9idGMSCzUxNjEzMTM5MjExGh0KCWRvZ2UvZG9nZRIQMTIxMjM1MzUwMTI0Njc4MRoXCgdldGgvZXRoEgwyNzA4Mzk4NjMzMzIaRAozZXRoL3VzZGMtMHhhMGI4Njk5MWM2MjE4YjM2YzFkMTlkNGEyZTllYjBjZTM2MDZlYjQ4Eg00Nzk4NTIwMjg3MDcwGhoKCWdhaWEvYXRvbRINMjcwMDI3ODMwMzk2NxoYCgdsdGMvbHRjEg0xMjQxNDI0MjExODM4GhgKBHJ1bmUSEDQ5OTEzODk5MzMyODY5OTUaFgoDdGN5Eg8yMDA4Njc0NzA0ODg0OTcaFAoJdGhvci5scWR5Egc4NjI2MDY4GhkKCXRob3IubmFtaRIMODc1MDMxOTYzNzI4GhkKBngvcnVqaRIPMTEzNDM2NjgwMTM1Njc0",
+      "proofOps": null,
+      "height": "28308739",
+      "codespace": ""
+    }
+  }
+}

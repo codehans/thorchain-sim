@@ -1,0 +1,13 @@
+{
+  "snapshot_height": 28308739,
+  "native_protobuf_sha256": {
+    "queue": "093dc2035c261b7c8303998119eb7934f630531b26f8fc6bda5eb9c89dc31387",
+    "pools": "c4033686f599f8cb6ad08491eff2e9b43aff93a2aa675d39188fc209d9d7d051",
+    "asgard": "80d2ea163225c87c423dbd614d878b0565384cbaa71500fd5166a04d6ba74e64",
+    "halt": "fb8da7eb5b1b399e7321179dac9e9f65773d7331e1e30554e3911e4325e1ef19"
+  },
+  "queue_pools_asgard_unchanged": true,
+  "four_bank_accounts_unchanged": true,
+  "fin_code_id": 196,
+  "new_code_and_actor_absent": true
+}
