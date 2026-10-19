@@ -11,7 +11,7 @@ def warm_ms(runs):
     return round(statistics.median(r["execution_nanos"] for r in warm) / 1e6, 3)
 
 def errors(run):
-    return [job.get("error", "") for job in run["scheduled"]]
+    return [job.get("error", "") for job in run.get("scheduled", [])]
 
 def outcome(run):
     return {key: run.get(key) for key in ("balances", "query_results", "queue_before", "queue_after")}
@@ -38,20 +38,27 @@ def main():
             raise SystemExit(f"{name}: repeat counts differ or are empty")
         status = "identical"
         for left, right in zip(before, after):
+            if any(left.get(key) != right.get(key) for key in ("snapshot_height", "execution_height", "block_time")):
+                raise SystemExit(f"{name}: scenario height or time changed")
             if left.get("queue_before") != right.get("queue_before"):
                 raise SystemExit(f"{name}: input queue changed")
             if outcome(left) != outcome(right) or errors(left) != errors(right):
-                newly_completed = args.allow_newly_completed and any("Wasm engine function execution" in e for e in errors(left)) and not any(errors(right))
+                newly_completed = args.allow_newly_completed and any(job.get("error") and job.get("gas_used", 0) >= 2_000_000 for job in left.get("scheduled", [])) and not any(errors(right))
                 if not newly_completed:
                     raise SystemExit(f"{name}: execution outcomes changed")
                 status = "baseline_exhausted_gas_optimized_completed"
-            if outcome(left) != outcome(before[0]) or outcome(right) != outcome(after[0]):
+            sequence = len({r["snapshot_height"] for r in before}) > 1
+            if not sequence and (outcome(left) != outcome(before[0]) or outcome(right) != outcome(after[0])):
                 raise SystemExit(f"{name}: a repeated snapshot changed its execution outcome")
         a, b = before[0], after[0]
-        rows.append({"scenario": name, "repeats": len(before), "outcome": status,
-                     "before_scheduled_gas": a["scheduled_gas_used"], "after_scheduled_gas": b["scheduled_gas_used"],
-                     "scheduled_gas_reduction_percent": round(100 * (1 - b["scheduled_gas_used"] / a["scheduled_gas_used"]), 3),
-                     "before_warm_endblock_ms": warm_ms(before), "after_warm_endblock_ms": warm_ms(after),
+        before_gas = sum(r["scheduled_gas_used"] for r in before) if sequence else a["scheduled_gas_used"]
+        after_gas = sum(r["scheduled_gas_used"] for r in after) if sequence else b["scheduled_gas_used"]
+        rows.append({"scenario": name, "repeats": 1 if sequence else len(before), "sequence_steps": len(before) if sequence else None, "outcome": status,
+                     "before_scheduled_gas": before_gas, "after_scheduled_gas": after_gas,
+                     "scheduled_gas_reduction_percent": round(100 * (1 - after_gas / before_gas), 3) if before_gas else None,
+                     "before_warm_endblock_ms": None if sequence else warm_ms(before), "after_warm_endblock_ms": None if sequence else warm_ms(after),
+                     "before_sequence_endblock_ms": round(sum(r["execution_nanos"] for r in before)/1e6,3) if sequence else None,
+                     "after_sequence_endblock_ms": round(sum(r["execution_nanos"] for r in after)/1e6,3) if sequence else None,
                      "before_errors": errors(a), "after_errors": errors(b)})
     report = {"profile": "mainnet v3.20.3 b08d81f79275093b0fcb753e0d68ff1c16c51cb8",
               "fixture": "app/simulation_rujira_test.go; synthetic funded native state, actual FIN and arb WASM, actual release scheduler and both swap queues",
