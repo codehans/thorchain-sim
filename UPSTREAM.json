@@ -1,0 +1,22 @@
+{
+  "thornode": {
+    "repository": "https://gitlab.com/thorchain/thornode",
+    "commit": "0cfb286dda9ebe202cae378a51347806cfe2e088",
+    "license": "thornode/LICENSE",
+    "import": "git archive; excludes uncommitted changes"
+  },
+  "wasmd": {
+    "repository": "https://github.com/CosmWasm/wasmd",
+    "version": "v0.54.10",
+    "commit": "e501190b32b433563cfd5b1159b218e35fdb72cf",
+    "module_sum": "h1:oBimGq6b0huSdJJdjSBeKxBaNV/vi3ynUboSAOaD0c8=",
+    "license": "wasmd/LICENSE",
+    "import": "verified Go module cache"
+  },
+  "runtime": {
+    "go": "1.26.0",
+    "toolchain": "go1.26.9",
+    "wasmvm": "v2.2.9",
+    "cosmos_sdk": "v0.53.0"
+  }
+}

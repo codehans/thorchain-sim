@@ -1,0 +1,5 @@
+/bin/
+/data/
+/results/
+*.prof
+.DS_Store
