@@ -1,0 +1,34 @@
+{
+  "gas_limit": 1000000000,
+  "uploads": [
+    {
+      "ref": "fin_candidate",
+      "uploader": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+      "wasm_path": "/private/tmp/rujira-final-settlement-wasm/wasm32-unknown-unknown/wasm/rujira_fin.wasm"
+    }
+  ],
+  "migrations": [
+    {
+      "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "current_code_id": 196,
+      "code_ref": "fin_candidate",
+      "msg": null,
+      "admin": "thor1qqpda2lg2n2x765d4y9ydl0n4dhtaaay7wvn3v"
+    }
+  ],
+  "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+  "msg": {
+    "config": {}
+  },
+  "balances": [
+    "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+    "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g"
+  ],
+  "policy_overrides": [
+    {
+      "mimir": "HaltWasmGlobal",
+      "value": 0,
+      "reason": "Explicit discarded-state governance counterfactual to test a real authorized FIN code upload and migration; no chain changes"
+    }
+  ]
+}

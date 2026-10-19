@@ -1,0 +1,74 @@
+{
+  "profile": "mainnet v3.20.3 b08d81f79275093b0fcb753e0d68ff1c16c51cb8",
+  "snapshot_height": 28308739,
+  "fin_contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+  "source_artifact": "immutable staged callback source /private/tmp/rujira-final-settlement-index",
+  "artifact_sha256": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad",
+  "scope": "Explicit hypothetical unhalt and selected real admin, all state/code/metadata writes discarded; genuine policy/wrong-admin rejections retained.",
+  "files": {
+    "request.json": {
+      "sha256": "b9579a0d8b2039654f3afa8c90d6ca9f6220eb59ce907d5a4771173987410176",
+      "bytes": 978
+    },
+    "halted-stdout.json": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "wrong-admin-request.json": {
+      "sha256": "62ddfdf39beecbcb2904848a9aed3df013f3d252a1268317820da762c2811a63",
+      "bytes": 1040
+    },
+    "builds.log": {
+      "sha256": "5120fb1e81b691d56165d8bc766e7c9cf62cade2b97c5ee3ec85762fe4249e71",
+      "bytes": 1055
+    },
+    "halted-request.json": {
+      "sha256": "86337e8d7b880b663988f2525f82b84d0d3b560a780b8102b45c4097d09eb4cf",
+      "bytes": 743
+    },
+    "result.json": {
+      "sha256": "251eef640dae225afe1667d0f421181a131c856d47dcca53844c48e46c428700",
+      "bytes": 4803
+    },
+    "native-source-parity.log": {
+      "sha256": "d49fad96b4cb166d6cc5aeab64cad4a346e6a74808ad01674f1baa86f0a4d42a",
+      "bytes": 1872
+    },
+    "parent-code199-stdout.json": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "caught-up-app-hash-verification.json": {
+      "sha256": "945be36ae9bf155be6995b35995d70b52ac31ecff153315d7ce16a5e44e09adb",
+      "bytes": 410
+    },
+    "wrong-admin-stdout.json": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "README.md": {
+      "sha256": "000a0c1312fe8e5497e8a69a5c14afe4830123584bc636537de289f03f50e3cd",
+      "bytes": 2281
+    },
+    "halted-stderr.txt": {
+      "sha256": "9229d63fac8cb793cd2e08b40873059a8d64f351d63365b6864c5e6681c8d0a6",
+      "bytes": 127
+    },
+    "simulator-tests.log": {
+      "sha256": "144cf3b73bab21693fa2774453f7aadc562f391ad1584469356433500c8d247a",
+      "bytes": 2142
+    },
+    "parent-code199-stderr.txt": {
+      "sha256": "0d4a990f42c5bad7824f4c7ff80cce7d2cda4b31db0d35f5bbbfb526ab518aad",
+      "bytes": 118
+    },
+    "parent-contract-after.json": {
+      "sha256": "90e70d93b05566360726485ae1cf1ac4678c82b08ca1be1999c68c86d2e6fcd9",
+      "bytes": 349
+    },
+    "wrong-admin-stderr.txt": {
+      "sha256": "7eeae4c754caec2f139bbc758389bf277da2e762c023f53dfe0f5a23ec488ea4",
+      "bytes": 92
+    }
+  }
+}

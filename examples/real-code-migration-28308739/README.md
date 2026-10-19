@@ -1,0 +1,11 @@
+# Real FIN code upload and migration in discarded mainnet state
+
+At retained height 28,308,739, an actual native StoreCode call uploads the paired callback FIN bytecode as code 199, with checksum 36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad. A real native MigrateContract, using the actual stored admin, changes the child BTC/RUNE FIN from code 196 to code 199. No address override or metadata write substitutes for either operation.
+
+The genuine HaltWasmGlobal=1 request rejects StoreCode. Only the separately labeled, discarded-state governance assumption HaltWasmGlobal=0 permits the scenario. A wrong-admin migration still rejects as unauthorized after the real code upload. The setup models selected privileged callers without signed ante or any claim to control their accounts.
+
+Successful preparation uses 4,316,838 SDK gas for upload and 39,612 for migration. Both the FIN and old provider retain every original bank coin balance. FIN keeps its denoms, ordinary provider, fees and book configuration, with the new arb fields defaulting empty. Its actual CW2 metadata is rujira-fin 2.2.2; the candidate's migration permits the equal version and only rewrites that unchanged version record. The existing order state is not reinitialized or funded artificially.
+
+A same-height parent query after all scenarios still returns FIN code 196, and querying code 199 returns no such code. The synthetic regression additionally uses an independent real reflect contract to query ordinary WASM ContractInfo and CodeInfo inside the successful child, verifying the actual migrated code ID and SHA-256. It asserts all parent KV stores remain unchanged for success, genuine halt, wrong admin, missing/duplicate reference and ambiguous code-ID/reference failures.
+
+Use uploads[].ref with migrations[].code_ref; result.code_refs returns genuine uploaded IDs. Copy request.json, substitute a local artifact path matching the checksum, and run scripts/request.py with --height 28308739. The example intentionally has no market executions or balance transfers. Actual source permissions and contract migration logic remain mandatory. This demonstrates metadata-correct preparation for future checksum-attested fact-job tests; it does not establish their execution coverage.

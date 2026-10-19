@@ -1,0 +1,187 @@
+{
+  "code_refs": {
+    "fin_candidate": 199
+  },
+  "native_queries": [
+    {
+      "path": "/types.Query/OraclePrice",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 1,
+      "gas_used": 2090,
+      "request_bytes": 9,
+      "response_bytes": 14
+    },
+    {
+      "path": "/types.Query/OraclePrice",
+      "caller": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "depth": 1,
+      "gas_used": 2102,
+      "request_bytes": 8,
+      "response_bytes": 19
+    }
+  ],
+  "policy_overrides": [
+    {
+      "mimir": "HaltWasmGlobal",
+      "value": 0,
+      "reason": "Explicit discarded-state governance counterfactual to test a real authorized FIN code upload and migration; no chain changes",
+      "original_value": 1
+    }
+  ],
+  "wasm_calls": [
+    {
+      "kind": "query",
+      "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "msg": {
+        "config": {}
+      },
+      "depth": 0,
+      "gas_used": 14131
+    }
+  ],
+  "preparation_gas_used": 7274850,
+  "preparation_events": [
+    {
+      "type": "store_code",
+      "attributes": [
+        {
+          "key": "code_checksum",
+          "value": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad",
+          "index": false
+        },
+        {
+          "key": "code_id",
+          "value": "199",
+          "index": false
+        }
+      ]
+    },
+    {
+      "type": "pin_code",
+      "attributes": [
+        {
+          "key": "code_id",
+          "value": "199",
+          "index": false
+        }
+      ]
+    },
+    {
+      "type": "migrate",
+      "attributes": [
+        {
+          "key": "code_id",
+          "value": "199",
+          "index": false
+        },
+        {
+          "key": "_contract_address",
+          "value": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+          "index": false
+        }
+      ]
+    }
+  ],
+  "preparations": [
+    {
+      "ref": "fin_candidate",
+      "from": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+      "path": "/private/tmp/rujira-final-settlement-wasm/wasm32-unknown-unknown/wasm/rujira_fin.wasm",
+      "checksum": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad",
+      "kind": "store_code",
+      "contract": "",
+      "code_id": 199,
+      "gas_used": 4316838
+    },
+    {
+      "ref": "fin_candidate",
+      "checksum": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad",
+      "kind": "migrate",
+      "contract": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+      "admin": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+      "current_code_id": 196,
+      "code_id": 199,
+      "gas_used": 39612
+    }
+  ],
+  "native_gas_used": 14131,
+  "scheduled_gas_used": 0,
+  "diagnostics": "3:05PM DBG storing new contract capabilities=cosmwasm_1_1,cosmwasm_1_2,cosmwasm_1_3,cosmwasm_1_4,cosmwasm_2_0,iterator code_id=199 module=x/wasm\n",
+  "snapshot_height": 28308739,
+  "execution_height": 28308739,
+  "block_time": "2026-10-19T12:09:19.876121853Z",
+  "overrides": [],
+  "data": {
+    "denoms": [
+      "rune",
+      "btc-btc"
+    ],
+    "oracles": [
+      "RUNE",
+      "BTC"
+    ],
+    "market_makers": [
+      "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g"
+    ],
+    "arb_market_makers": [],
+    "commits": [],
+    "arb_commits": [],
+    "tick": 6,
+    "range_delta": "0.001",
+    "range_min": "1000",
+    "fee_taker": "0.0015",
+    "fee_maker": "0.00075",
+    "fee_range": "0.00025",
+    "fee_address": "thor1gm8q2gr25nzzsxzdp2mpja4hyvyhjlr4s6krcsgv2y953uu0js3qhwpus7"
+  },
+  "events": [],
+  "balances": {
+    "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g": [
+      {
+        "denom": "bsc-bnb",
+        "amount": "3816"
+      },
+      {
+        "denom": "bsc-usdc-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "amount": "187101"
+      },
+      {
+        "denom": "bsc-usdt-0x55d398326f99059ff775485246999027b3197955",
+        "amount": "116954"
+      },
+      {
+        "denom": "doge-doge",
+        "amount": "27167223361"
+      },
+      {
+        "denom": "eth-usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "amount": "21383740600"
+      },
+      {
+        "denom": "eth-usdt-0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "amount": "1876761200"
+      },
+      {
+        "denom": "rune",
+        "amount": "400"
+      },
+      {
+        "denom": "xrp-xrp",
+        "amount": "481813461"
+      }
+    ],
+    "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl": [
+      {
+        "denom": "btc-btc",
+        "amount": "11620705"
+      },
+      {
+        "denom": "rune",
+        "amount": "863900637420"
+      }
+    ]
+  },
+  "gas_used": 14131,
+  "prepare_nanos": 270855917,
+  "execution_nanos": 2176708
+}

@@ -1,0 +1,40 @@
+python3 scripts/public-tss-metadata.py --check
+Public TSS metadata matches pinned source.
+python3 scripts/public-tss-metadata.py --profile mainnet --check
+Public TSS metadata matches pinned source.
+shasum -a 256 -c NATIVE_SOURCES.sha256
+thornode/x/scheduler/keeper/store.go: OK
+thornode/x/scheduler/types/keys.go: OK
+thornode/x/thorchain/module.go: OK
+thornode/x/thorchain/managers.go: OK
+thornode/x/thorchain/manager_adv_swap_queue_current.go: OK
+thornode/x/thorchain/manager_swap_queue_current.go: OK
+thornode/x/thorchain/manager_swap_queue.go: OK
+thornode/x/thorchain/swap_current.go: OK
+thornode/x/thorchain/handler_swap.go: OK
+thornode/x/thorchain/handler_deposit.go: OK
+thornode/x/thorchain/handler_secured_asset_deposit.go: OK
+thornode/x/thorchain/manager_secured_asset_current.go: OK
+thornode/x/thorchain/manager_trade_account_current.go: OK
+thornode/x/thorchain/keeper/v1/keeper_adv_swap_queue.go: OK
+thornode/x/thorchain/querier_quotes.go: OK
+thornode/x/thorchain/helpers.go: OK
+thornode/constants/constants_v1.go: OK
+cd mainnet && shasum -a 256 -c NATIVE_SOURCES.sha256
+thornode/x/scheduler/keeper/store.go: OK
+thornode/x/scheduler/types/keys.go: OK
+thornode/x/thorchain/module.go: OK
+thornode/x/thorchain/managers.go: OK
+thornode/x/thorchain/manager_adv_swap_queue_current.go: OK
+thornode/x/thorchain/manager_swap_queue_current.go: OK
+thornode/x/thorchain/manager_swap_queue.go: OK
+thornode/x/thorchain/swap_current.go: OK
+thornode/x/thorchain/handler_swap.go: OK
+thornode/x/thorchain/handler_deposit.go: OK
+thornode/x/thorchain/handler_secured_asset_deposit.go: OK
+thornode/x/thorchain/manager_secured_asset_current.go: OK
+thornode/x/thorchain/manager_trade_account_current.go: OK
+thornode/x/thorchain/keeper/v1/keeper_adv_swap_queue.go: OK
+thornode/x/thorchain/querier_quotes.go: OK
+thornode/x/thorchain/helpers.go: OK
+thornode/constants/constants_v1.go: OK
