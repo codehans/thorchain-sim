@@ -17,6 +17,10 @@
     },
     "earlier_continuation_arb": {
       "sha256": "19cb32943b9de103354e6ccf1c667d502893b791c3f06a28773caf58d9f739a0"
+    },
+    "reserve_cap_fin": {
+      "source_commit": "a94875e6",
+      "sha256": "d48fe0dddbb0dc65c4a0c7318fba609d3fd46b9636cb2f4b3fdfde2ef1601eae"
     }
   },
   "native_state_parent_recheck": {
@@ -51,8 +55,8 @@
       "bytes": 3763
     },
     "README.md": {
-      "sha256": "edccbba604697d762af864d22fd08e0b57cd72e860c0e8fd54cd9fa710ff6df0",
-      "bytes": 4380
+      "sha256": "3bf5b09ddb4b1356ac0a9b78a75f0ab7ad749c67fe7793b2346ef6898f5d4852",
+      "bytes": 5000
     },
     "raw/btc-source-after.json": {
       "sha256": "5379e87b755c215ab9588e4d334d7079fe710a5b919282b43fe7cb4e72f8f6e2",
@@ -189,6 +193,18 @@
     "raw/pool-probe-result.json": {
       "sha256": "db826e6cd2e441db7f56f145ed4df6be009e8f6b1bbcf5b91a643226a30cdca3",
       "bytes": 10592
+    },
+    "raw/reserve-cap-a94875e6/repeated.json.gz": {
+      "sha256": "2e34ac860c83fc38c2ddb33c30d381845abcb18b49eb7c4dbd57370cefe565b8",
+      "bytes": 19192
+    },
+    "raw/reserve-cap-a94875e6/request.json": {
+      "sha256": "32e701b4ee6f77dc444f6974f472dbf3e379d7c2741bda277d37ee60f3820356",
+      "bytes": 3300
+    },
+    "raw/reserve-cap-a94875e6/result.json.gz": {
+      "sha256": "7cb15c392287fdc5fb88cd034a74ff5d638857da84de33de9054a85c655f160a",
+      "bytes": 19191
     },
     "raw/rune-source-after.json": {
       "sha256": "4c7ee903ec2abcb759ae9105e3609aabb18c4e819bcd8542ca71823cd4798137",
