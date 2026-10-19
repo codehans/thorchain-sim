@@ -74,7 +74,7 @@ func capture() error {
 		{"asgard", "/types.Query/BalanceModule", &types.QueryBalanceModuleRequest{Name: "asgard"}, &types.QueryBalanceModuleResponse{}},
 		{"queue", "/types.Query/SwapQueue", &types.QuerySwapQueueRequest{}, &types.QuerySwapQueueResponse{}},
 	}
-	for _, key := range []string{"MinSwapsPerBlock", "MaxSwapsPerBlock", "AdvSwapQueueRapidSwapMax", "EnableAdvSwapQueue", "StreamingLimitSwapMaxAge"} {
+	for _, key := range []string{"MinSwapsPerBlock", "MaxSwapsPerBlock", "AdvSwapQueueRapidSwapMax", "EnableAdvSwapQueue", "StreamingLimitSwapMaxAge", "HaltWasmGlobal", "WasmPermissionless"} {
 		queries = append(queries, struct {
 			name, path        string
 			request, response proto.Message
