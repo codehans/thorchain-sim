@@ -1,0 +1,29 @@
+[
+  {
+    "path": "/private/tmp/rujira-fin-preuser-wasm/wasm32-unknown-unknown/wasm/rujira_fin.wasm",
+    "sha256": "c44c6b8cd072c7d60e8af70db328e562adf28f5a39c8609878b39e1b9574e609",
+    "bytes": 1544990,
+    "defined_functions": 3218,
+    "total_declared_locals": 10391,
+    "max_declared_locals_per_function": 80,
+    "development_local_limits_pass": false
+  },
+  {
+    "path": "/private/tmp/rujira-fin-preuser-floor-oz.wasm",
+    "sha256": "0938a30425b358e889badc19f6c11a129b396e88931e248bece8bc69d383fc23",
+    "bytes": 927282,
+    "defined_functions": 1510,
+    "total_declared_locals": 6966,
+    "max_declared_locals_per_function": 95,
+    "development_local_limits_pass": true
+  },
+  {
+    "path": "/private/tmp/rujira-certified-pools-wasm/wasm32-unknown-unknown/wasm/rujira_thorchain_arb.wasm",
+    "sha256": "566259d95dd6a9808d1f0f56f4ebdb23db302e1124028f301fe1a5493d5d81e2",
+    "bytes": 1229867,
+    "defined_functions": 2546,
+    "total_declared_locals": 7885,
+    "max_declared_locals_per_function": 66,
+    "development_local_limits_pass": true
+  }
+]

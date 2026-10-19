@@ -26,7 +26,19 @@ The tests execute real WASM and native queue handlers. They cover two contracts 
 
 The actual FIN and arbitrage actor corpus accepts `RUJIRA_FIN_WASM` and `RUJIRA_ARB_WASM` paths; it skips that optional corpus when neither is supplied. [benchmarks/README.md](benchmarks/README.md) documents measured gas, exact artifacts, backed native settlement, overlapping routes, native-budget rejection and legacy-queue rejection.
 
-The development VM preserves its upstream limit of 100 locals per function. Rust 1.81 with release optimization level `3` produces FIN functions above that limit; Binaryen 123 `-Oz` does not resolve it. Build the contracts with the repository's `wasm` profile (`opt-level = "s"`), which passes static validation in both profiles and runs the actual native replay corpus. VM limits are unchanged. `scripts/optimize-wasm.sh INPUT NEW_OUTPUT` is an optional Binaryen 123 optimization step; it never overwrites the input and is not a substitute for VM validation. Its official ARM macOS archive has SHA-256 `74428be348c1a09863e7b642a1fa948cabf8ec9561052233d8288e941951725b`.
+The development VM preserves its upstream limits of **100 locals per function and 10,000 declared locals in total**. Earlier Rust optimization-level `3` FIN builds exceed the per-function limit. Build the contracts with Rust1.81 and the repository's `wasm` profile (`opt-level = "s"`), then optimize the final FIN with **Binaryen123 `-Oz`**. The final guarded FIN raw build has 10,391 total locals (maximum80 per function), so that raw file fails the development total limit. The optimized FIN has 6,966 total /95 maximum and passes both actual native VMs. The unoptimized final actor has 7,885 total /66 maximum and also passes both. VM limits are unchanged.
+
+```sh
+# In the contracts repository; preserve separate raw and optimized files.
+rustup run 1.81.0 cargo build --profile wasm --target wasm32-unknown-unknown \
+  --lib -p rujira-fin -p rujira-thorchain-arb --locked
+# Back in this simulator repository:
+scripts/optimize-wasm.sh /absolute/raw/rujira_fin.wasm /absolute/final-fin.wasm
+python3 scripts/wasm-locals.py --check-development \
+  /absolute/final-fin.wasm /absolute/raw/rujira_thorchain_arb.wasm
+```
+
+`scripts/optimize-wasm.sh` requires the exact `wasm-opt version123 (version_123)`, preserves the input, and accepts an explicit `WASM_OPT` binary path. The official ARM macOS Binaryen123 archive SHA-256 is `74428be348c1a09863e7b642a1fa948cabf8ec9561052233d8288e941951725b`. The locals inspector is a packaging diagnostic; real native upload and replay remain authoritative. The [final validation record](examples/wasm-validation-2026-10-19.json) records exact checksums and counts, and the [prepared-public native tests](examples/prepared-public-2026-10-19/README.md) verify the final pair under both VMs. Configure checksum attestation from the **optimized uploaded FIN's checksum**, since its code bytes differ from the raw build.
 
 ## Prepare and sync a dedicated mainnet node
 
