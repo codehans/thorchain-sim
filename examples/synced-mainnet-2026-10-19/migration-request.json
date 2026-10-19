@@ -1,0 +1,50 @@
+{
+  "gas_limit": 100000000,
+  "overrides": [
+    "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g:/private/tmp/rujira-arb-prepared.wasm"
+  ],
+  "migrations": [
+    {
+      "contract": "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g",
+      "current_code_id": 198,
+      "admin": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+      "msg": {
+        "markets": [
+          "thor1tnd06uswj8033d0kzd5d7zre73u3uc44r2vvez26z5m4kr68vtusf2snva"
+        ],
+        "denoms": [
+          "rune",
+          "eth-eth",
+          "eth-usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+        ],
+        "max_queue": 128,
+        "max_offer_bps": 1000,
+        "reserve_fee": "0.01",
+        "fee": [
+          "0.01",
+          "thor1gm8q2gr25nzzsxzdp2mpja4hyvyhjlr4s6krcsgv2y953uu0js3qhwpus7"
+        ],
+        "chain_defaults": {
+          "EnableAdvSwapQueue": 0,
+          "PoolCycle": 43200,
+          "AdvSwapQueueRapidSwapMax": 1,
+          "MinSwapsPerBlock": 10,
+          "MaxSwapsPerBlock": 100,
+          "SecuredAssetSlipMinBps": 5,
+          "L1SlipMinBps": 0,
+          "StableSlipMinBps": 0,
+          "WasmArbSlipMinBps": 10,
+          "StreamingSwapPause": 0
+        }
+      }
+    }
+  ],
+  "after_queries": [
+    {
+      "contract": "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g",
+      "msg": {
+        "config": {}
+      }
+    }
+  ]
+}

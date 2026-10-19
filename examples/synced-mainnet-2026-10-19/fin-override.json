@@ -1,0 +1,43 @@
+{
+  "preparation_gas_used": 2913212,
+  "native_gas_used": 14535,
+  "scheduled_gas_used": 0,
+  "snapshot_height": 28305659,
+  "execution_height": 28305659,
+  "block_time": "2026-10-19T06:54:21.634103442Z",
+  "overrides": [
+    {
+      "address": "thor1tnd06uswj8033d0kzd5d7zre73u3uc44r2vvez26z5m4kr68vtusf2snva",
+      "path": "/private/tmp/rujira-fin-search.wasm",
+      "checksum": "ff16912b99d6482d8391684aff49f9e35f726886f2745079ba8cf18777a1b508",
+      "compile_gas": 566325480000
+    }
+  ],
+  "data": {
+    "denoms": [
+      "eth-eth",
+      "eth-usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+    ],
+    "oracles": [
+      "ETH",
+      "USDC"
+    ],
+    "market_makers": [
+      "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g"
+    ],
+    "arb_market_makers": [],
+    "commits": [],
+    "arb_commits": [],
+    "tick": 6,
+    "range_delta": "0.001",
+    "range_min": "100000",
+    "fee_taker": "0.0015",
+    "fee_maker": "0.00075",
+    "fee_range": "0.00025",
+    "fee_address": "thor1gm8q2gr25nzzsxzdp2mpja4hyvyhjlr4s6krcsgv2y953uu0js3qhwpus7"
+  },
+  "events": [],
+  "gas_used": 14535,
+  "prepare_nanos": 105616125,
+  "execution_nanos": 4708083
+}

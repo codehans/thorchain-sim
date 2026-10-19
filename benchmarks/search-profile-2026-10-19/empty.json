@@ -1,0 +1,1393 @@
+[
+  {
+    "wasm_calls": [
+      {
+        "kind": "query",
+        "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+        "msg": {
+          "arb_quotes": {
+            "fin": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "denoms": [
+              "btc-btc",
+              "rune"
+            ],
+            "max_offer": [
+              "1000000000",
+              "0"
+            ],
+            "probes": [
+              {
+                "direction": "base",
+                "amount": {
+                  "fraction_bps": 10000
+                }
+              },
+              {
+                "direction": "base",
+                "amount": {
+                  "fraction_bps": 5000
+                }
+              },
+              {
+                "direction": "base",
+                "amount": {
+                  "fraction_bps": 2500
+                }
+              },
+              {
+                "direction": "quote",
+                "amount": {
+                  "fraction_bps": 10000
+                }
+              },
+              {
+                "direction": "quote",
+                "amount": {
+                  "fraction_bps": 5000
+                }
+              },
+              {
+                "direction": "quote",
+                "amount": {
+                  "fraction_bps": 2500
+                }
+              }
+            ]
+          }
+        },
+        "depth": 1,
+        "gas_used": 183485
+      },
+      {
+        "kind": "query",
+        "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+        "msg": {
+          "arb_quotes": {
+            "fin": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "denoms": [
+              "btc-btc",
+              "rune"
+            ],
+            "max_offer": [
+              "1000000000",
+              "0"
+            ],
+            "probes": [
+              {
+                "direction": "base",
+                "amount": {
+                  "exact": "625000000"
+                }
+              },
+              {
+                "direction": "base",
+                "amount": {
+                  "exact": "750000000"
+                }
+              },
+              {
+                "direction": "base",
+                "amount": {
+                  "exact": "875000000"
+                }
+              },
+              {
+                "direction": "base",
+                "amount": {
+                  "exact": "1000000000"
+                }
+              },
+              {
+                "direction": "base",
+                "amount": {
+                  "exact": "1000000000"
+                }
+              },
+              {
+                "direction": "base",
+                "amount": {
+                  "exact": "1000000000"
+                }
+              }
+            ]
+          }
+        },
+        "depth": 1,
+        "gas_used": 187062
+      },
+      {
+        "kind": "reply",
+        "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+        "depth": 2,
+        "gas_used": 132329
+      },
+      {
+        "kind": "execute",
+        "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+        "msg": {
+          "arb_swap": {
+            "plan": "eyJoZWlnaHQiOjEwMSwiZmluIjoidGhvcjE0aGoydGF2cThmcGVzZHd4eGN1NDRydHkzaGg5MHZodWpydmNtc3RsNHpyM3R4bWZ2dzlzM3Aybnp5Iiwib2ZmZXIiOnsiZGVub20iOiJidGMtYnRjIiwiYW1vdW50IjoiNjI1MDAwMDAwIn0sImFzayI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjA5ODI5ODY4In0sImZlZSI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjM0NTIwMiJ9LCJuYXRpdmVfbWluX3JldHVybiI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjIyMTc1MDcwIn0sInBvb2xzIjpbIkJUQy5CVEMiXSwic25hcHNob3RfaGFzaCI6IlpUbWtDdjBHZnEzRDhZTXdHUkQrWnpUZlFPL2lwTGFoSjVLaUp0bjRIUlE9In0="
+          }
+        },
+        "depth": 1,
+        "gas_used": 525049
+      },
+      {
+        "kind": "execute",
+        "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+        "msg": {
+          "complete_market": {}
+        },
+        "depth": 1,
+        "gas_used": 180525
+      },
+      {
+        "kind": "execute",
+        "contract": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+        "msg": {
+          "arb": {}
+        },
+        "depth": 0,
+        "gas_used": 1235639
+      },
+      {
+        "kind": "query",
+        "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+        "msg": {
+          "status": {}
+        },
+        "depth": 0,
+        "gas_used": 71552
+      }
+    ],
+    "preparation_gas_used": 7646,
+    "native_gas_used": 647550,
+    "scheduled_gas_used": 1235639,
+    "scheduled": [
+      {
+        "sender": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+        "msg": "eyJhcmIiOnt9fQ==",
+        "gas_used": 1235639
+      }
+    ],
+    "diagnostics": "1:30PM WRN cannot get tx contracts from context module=x/wasm\n1:30PM WRN cannot get tx contracts from context module=x/wasm\n1:30PM WRN cannot get tx contracts from context module=x/wasm\n1:30PM INF receive MsgExecuteContract from=thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy\n1:30PM WRN cannot get tx contracts from context module=x/wasm\n1:30PM INF receive MsgSend coins=[{\"denom\":\"rune\",\"amount\":\"1209829868\"}] from=thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz to=thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy\n1:30PM INF receive MsgSend coins=[{\"denom\":\"rune\",\"amount\":\"12345202\"}] from=thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz to=thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy\n1:30PM INF receive MsgSend coins=[{\"amount\":\"375000000\",\"denom\":\"btc-btc\"},{\"denom\":\"rune\",\"amount\":\"209829868\"}] from=thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy to=thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy\n1:30PM INF receive MsgExecuteContract from=thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy\n1:30PM WRN cannot get tx contracts from context module=x/wasm\n1:30PM DBG End Block height=101\n1:30PM INF receive MsgSwap count=0 deposit=625000000 height=101 in=0 index=0 interval=1 last_height=0 out=0 quantity=1 request tx hash=797C8DF5353F00A7C60514B4488D8098384A3739C8E276136FDCF967618C3E92 signer=thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz source=\"625000000 BTC-BTC\" stream interval=1 stream quantity=1 swap type=market target asset=THOR.RUNE trade target=1222175070 ttl=0\n1:30PM INF swapping coins=\"625000000 BTC-BTC\" from=thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz height=101 target=THOR.RUNE to=thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz\n1:30PM INF pre swap asset=100000000000 height=101 lp units=100000000000 pool=BTC.BTC rune=200000000000 synth units=0\n1:30PM INF post swap asset=100625000000 emit asset=1234520273 height=101 lp units=100000000000 pool=BTC.BTC rune=198757763976 synth units=0\n1:30PM DBG receive MsgOutboundTx height=101 request outbound tx hash=0000000000000000000000000000000000000000000000000000000000000000\n1:30PM INF advanced swap iterations completed count=1 height=101\n1:30PM INF incentive pendulum available_pools_rune=198757763976 block_reward=3171 bond_rewards=6174366 dev_fund_reward=385946 effective_security_bond=100000000000 height=101 income_burn=772 marketing_fund_reward=385946 pendulum_assets_basis_points=10000 pol_reserve_reward=0 pool_rewards=0 system_income=6174366 tcy_stake_reward=771892 total_effective_bond=100000000000 total_liquidity_fees=7715751 total_pendulum_rewards=6174366 use_effective_security=false use_vault_assets=false vaults_liquidity_rune=0\n1:30PM WRN cannot get tx contracts from context module=x/wasm\n",
+    "snapshot_height": 100,
+    "execution_height": 101,
+    "block_time": "2026-10-19T12:00:06Z",
+    "overrides": [
+      {
+        "address": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+        "path": "/private/tmp/rujira-arb-prepared.wasm",
+        "checksum": "19e4a5f833d9f4d45cf2d3ea523698422fb6ead1f0b1aea6d86fe45d3110b3d9",
+        "compile_gas": 418622400000
+      },
+      {
+        "address": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+        "path": "/private/tmp/rujira-fin-search.wasm",
+        "checksum": "ff16912b99d6482d8391684aff49f9e35f726886f2745079ba8cf18777a1b508",
+        "compile_gas": 566325480000
+      }
+    ],
+    "query_results": [
+      {
+        "height": 101,
+        "claimed_pools": [
+          "BTC.BTC"
+        ],
+        "pending_hedges": 1,
+        "paused": false
+      }
+    ],
+    "events": [
+      {
+        "type": "schedule_add",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "after",
+            "value": "0",
+            "index": false
+          },
+          {
+            "key": "height",
+            "value": "101",
+            "index": false
+          },
+          {
+            "key": "msg",
+            "value": "{\"arb\":{}}",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "schedule_start",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "msg",
+            "value": "{\"arb\":{}}",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "execute",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "wasm-rujira-fin/trade",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "rate",
+            "value": "1",
+            "index": false
+          },
+          {
+            "key": "offer",
+            "value": "1000000000",
+            "index": false
+          },
+          {
+            "key": "bid",
+            "value": "1000000000",
+            "index": false
+          },
+          {
+            "key": "price",
+            "value": "fixed:1",
+            "index": false
+          },
+          {
+            "key": "side",
+            "value": "base",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "wasm-rujira-fin/arb_lot",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "provider",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "offer",
+            "value": "625000000btc-btc",
+            "index": false
+          },
+          {
+            "key": "ask",
+            "value": "1209829868rune",
+            "index": false
+          },
+          {
+            "key": "fin_surplus_value",
+            "value": "959829868",
+            "index": false
+          },
+          {
+            "key": "total_surplus_value",
+            "value": "984520273",
+            "index": false
+          },
+          {
+            "key": "valuation",
+            "value": "2",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          },
+          {
+            "key": "spender",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          },
+          {
+            "key": "receiver",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          },
+          {
+            "key": "recipient",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "execute",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "action",
+            "value": "arb_swap",
+            "index": false
+          },
+          {
+            "key": "fin",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "height",
+            "value": "101",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "reply",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "wasm",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "native_index",
+            "value": "0",
+            "index": false
+          },
+          {
+            "key": "native_tx_id",
+            "value": "797C8DF5353F00A7C60514B4488D8098384A3739C8E276136FDCF967618C3E92",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "1209829868rune",
+            "index": false
+          },
+          {
+            "key": "spender",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "1209829868rune",
+            "index": false
+          },
+          {
+            "key": "receiver",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "1209829868rune",
+            "index": false
+          },
+          {
+            "key": "recipient",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "12345202rune",
+            "index": false
+          },
+          {
+            "key": "spender",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "12345202rune",
+            "index": false
+          },
+          {
+            "key": "receiver",
+            "value": "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "12345202rune",
+            "index": false
+          },
+          {
+            "key": "recipient",
+            "value": "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "375000000btc-btc,209829868rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "375000000btc-btc,209829868rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "375000000btc-btc,209829868rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "execute",
+        "attributes": [
+          {
+            "key": "_contract_address",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "schedule_end"
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "burn",
+        "attributes": [
+          {
+            "key": "burner",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "625000000btc-btc",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "secured_asset_withdraw",
+        "attributes": [
+          {
+            "key": "amount",
+            "value": "625000000",
+            "index": false
+          },
+          {
+            "key": "asset",
+            "value": "BTC-BTC",
+            "index": false
+          },
+          {
+            "key": "rune_address",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "asset_address",
+            "value": "",
+            "index": false
+          },
+          {
+            "key": "tx_id",
+            "value": "797C8DF5353F00A7C60514B4488D8098384A3739C8E276136FDCF967618C3E92",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "7715751rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "7715751rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "7715751rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "swap",
+        "attributes": [
+          {
+            "key": "pool",
+            "value": "BTC.BTC",
+            "index": false
+          },
+          {
+            "key": "swap_target",
+            "value": "1222175070",
+            "index": false
+          },
+          {
+            "key": "swap_slip",
+            "value": "62",
+            "index": false
+          },
+          {
+            "key": "liquidity_fee",
+            "value": "7715751",
+            "index": false
+          },
+          {
+            "key": "liquidity_fee_in_rune",
+            "value": "7715751",
+            "index": false
+          },
+          {
+            "key": "emit_asset",
+            "value": "1234520273 THOR.RUNE",
+            "index": false
+          },
+          {
+            "key": "streaming_swap_quantity",
+            "value": "1",
+            "index": false
+          },
+          {
+            "key": "streaming_swap_count",
+            "value": "1",
+            "index": false
+          },
+          {
+            "key": "pool_slip",
+            "value": "62",
+            "index": false
+          },
+          {
+            "key": "stable_reserve",
+            "value": "false",
+            "index": false
+          },
+          {
+            "key": "id",
+            "value": "797C8DF5353F00A7C60514B4488D8098384A3739C8E276136FDCF967618C3E92",
+            "index": false
+          },
+          {
+            "key": "chain",
+            "value": "THOR",
+            "index": false
+          },
+          {
+            "key": "from",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "to",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          },
+          {
+            "key": "coin",
+            "value": "625000000 BTC-BTC",
+            "index": false
+          },
+          {
+            "key": "memo",
+            "value": "=:THOR.RUNE:thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:1222175070/1/1",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "1234520273rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "1234520273rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "1234520273rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "outbound",
+        "attributes": [
+          {
+            "key": "in_tx_id",
+            "value": "797C8DF5353F00A7C60514B4488D8098384A3739C8E276136FDCF967618C3E92",
+            "index": false
+          },
+          {
+            "key": "id",
+            "value": "0000000000000000000000000000000000000000000000000000000000000000",
+            "index": false
+          },
+          {
+            "key": "chain",
+            "value": "THOR",
+            "index": false
+          },
+          {
+            "key": "from",
+            "value": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+            "index": false
+          },
+          {
+            "key": "to",
+            "value": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+            "index": false
+          },
+          {
+            "key": "coin",
+            "value": "1234520273 THOR.RUNE",
+            "index": false
+          },
+          {
+            "key": "memo",
+            "value": "OUT:797C8DF5353F00A7C60514B4488D8098384A3739C8E276136FDCF967618C3E92",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "385946rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor1sgnuptp32y2fht3258vlx68mq8wsk2uz4wrshu",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "385946rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor1sgnuptp32y2fht3258vlx68mq8wsk2uz4wrshu",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "385946rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "385946rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor1usj8cqjmjea32csxn5fma96ffeulln40gyrahn",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "385946rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor1usj8cqjmjea32csxn5fma96ffeulln40gyrahn",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "385946rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "772rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "772rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "772rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "772rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "burn",
+        "attributes": [
+          {
+            "key": "burner",
+            "value": "thor1v8ppstuf6e3x0r4glqc68d5jqcs2tf38cg2q6y",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "772rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "mint_burn",
+        "attributes": [
+          {
+            "key": "supply",
+            "value": "burn",
+            "index": false
+          },
+          {
+            "key": "denom",
+            "value": "rune",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "772",
+            "index": false
+          },
+          {
+            "key": "reason",
+            "value": "burn_system_income",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "771892rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor128a8hqnkaxyqv7qwajpggmfyudh64jl3c32vyv",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "771892rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor128a8hqnkaxyqv7qwajpggmfyudh64jl3c32vyv",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "771892rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_spent",
+        "attributes": [
+          {
+            "key": "spender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "6174366rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "coin_received",
+        "attributes": [
+          {
+            "key": "receiver",
+            "value": "thor17gw75axcnr8747pkanye45pnrwk7p9c3cqncsv",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "6174366rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "transfer",
+        "attributes": [
+          {
+            "key": "recipient",
+            "value": "thor17gw75axcnr8747pkanye45pnrwk7p9c3cqncsv",
+            "index": false
+          },
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          },
+          {
+            "key": "amount",
+            "value": "6174366rune",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "message",
+        "attributes": [
+          {
+            "key": "sender",
+            "value": "thor1dheycdevq39qlkxs2a6wuuzyn4aqxhve4qxtxt",
+            "index": false
+          }
+        ]
+      },
+      {
+        "type": "rewards",
+        "attributes": [
+          {
+            "key": "bond_reward",
+            "value": "6174366",
+            "index": false
+          },
+          {
+            "key": "dev_fund_reward",
+            "value": "385946",
+            "index": false
+          },
+          {
+            "key": "income_burn",
+            "value": "772",
+            "index": false
+          },
+          {
+            "key": "tcy_stake_reward",
+            "value": "771892",
+            "index": false
+          },
+          {
+            "key": "marketing_fund_reward",
+            "value": "385946",
+            "index": false
+          },
+          {
+            "key": "pol_reserve_reward",
+            "value": "0",
+            "index": false
+          }
+        ]
+      }
+    ],
+    "balances": {
+      "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+        {
+          "denom": "rune",
+          "amount": "1000000000"
+        }
+      ],
+      "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+        {
+          "denom": "btc-btc",
+          "amount": "375000000"
+        },
+        {
+          "denom": "rune",
+          "amount": "222175070"
+        }
+      ],
+      "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+        {
+          "denom": "btc-btc",
+          "amount": "10000000000"
+        },
+        {
+          "denom": "rune",
+          "amount": "10012345203"
+        }
+      ]
+    },
+    "gas_used": 1883189,
+    "prepare_nanos": 220057625,
+    "execution_nanos": 28215542
+  }
+]

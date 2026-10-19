@@ -1,0 +1,14 @@
+{
+  "gas_limit": 100000000,
+  "balances": [
+    "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g"
+  ],
+  "after_queries": [
+    {
+      "contract": "thor1tnd06uswj8033d0kzd5d7zre73u3uc44r2vvez26z5m4kr68vtusf2snva",
+      "msg": {
+        "config": {}
+      }
+    }
+  ]
+}

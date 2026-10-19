@@ -26,7 +26,7 @@ The tests execute real WASM and native queue handlers. They cover two contracts 
 
 The actual FIN and arbitrage actor corpus accepts `RUJIRA_FIN_WASM` and `RUJIRA_ARB_WASM` paths; it skips that optional corpus when neither is supplied. [benchmarks/README.md](benchmarks/README.md) documents measured gas, exact artifacts, backed native settlement, overlapping routes, native-budget rejection and legacy-queue rejection.
 
-Raw Rust 1.81 FIN output is accepted by the release VM but exceeds the development VM's unchanged limit of 100 locals per function. Optimize both candidate files with pinned Binaryen version 123 before development replay. `scripts/optimize-wasm.sh INPUT NEW_OUTPUT` runs `wasm-opt -Oz` without overwriting the input; set `WASM_OPT` to that version's binary. The official macOS ARM archive is [binaryen-version_123-arm64-macos.tar.gz](https://github.com/WebAssembly/binaryen/releases/download/version_123/binaryen-version_123-arm64-macos.tar.gz), with its [published checksum](https://github.com/WebAssembly/binaryen/releases/download/version_123/binaryen-version_123-arm64-macos.tar.gz.sha256) (`74428be348c1a09863e7b642a1fa948cabf8ec9561052233d8288e941951725b`). This is a contract build step; VM validation limits are preserved.
+The development VM preserves its upstream limit of 100 locals per function. Rust 1.81 with release optimization level `3` produces FIN functions above that limit; Binaryen 123 `-Oz` does not resolve it. Build the contracts with the repository's `wasm` profile (`opt-level = "s"`), which passes static validation in both profiles and runs the actual native replay corpus. VM limits are unchanged. `scripts/optimize-wasm.sh INPUT NEW_OUTPUT` is an optional Binaryen 123 optimization step; it never overwrites the input and is not a substitute for VM validation. Its official ARM macOS archive has SHA-256 `74428be348c1a09863e7b642a1fa948cabf8ec9561052233d8288e941951725b`.
 
 ## Prepare and sync a dedicated mainnet node
 
@@ -44,6 +44,8 @@ Use the exact snapshot path printed by `fetch-snapshot.py`. Downloads resume by 
 Bootstrap retrieves chunked genesis over HTTPS from the Liquify RPC named in upstream configuration, checks `thorchain-1`, records its SHA-256, and retains a public header at snapshot height plus one. Peer configuration comes from the pinned upstream state-sync peer. It refuses to prepare the node if the public release has changed from `3.20.3`; update the profile before syncing a later release.
 
 The October 19, 2026 snapshot at height `28,305,603` is 32,437,655,579 bytes compressed. Allow space for the archive, temporary ranges and extracted databases. Network transfer can take substantial time.
+
+[Recorded local mainnet evidence](examples/synced-mainnet-2026-10-19/README.md) includes a matching committed application hash, actual FIN bytecode override, deterministic live-queue EndBlock repetitions and a discarded hypothetical sudo. The node was still catching up when those examples were captured.
 
 Once RPC is ready, verify the local committed application hash against the public header for the following block:
 
@@ -89,7 +91,9 @@ scripts/endblock.sh request.json --height 28305603 --repeat 10 > results/repeate
 
 Create `results/` before redirecting output. `--repeat` prints one JSON object per run and pins all repetitions to the first selected committed snapshot height. Use the same height, block time and WASM checksums when comparing variants.
 
-The response contains the before/after native queues, emitted events, requested bank balances and after-queries, per-job scheduler gas and failures, total SDK gas, preparation time and execution time. Scheduled failures that upstream logs and swallows are visible in `scheduled[].error`; bounded native diagnostics are also returned. Compilation/preparation time is reported separately from execution. Scheduler gas is added explicitly because each job has its own upstream meter. The native scheduler's per-job ceiling and per-height message limit still apply.
+`wasm_calls` records each real smart query, execution and reply with its JSON payload, nesting depth, inclusive SDK gas and error/panic. Nested costs overlap their parent; do not add a reply to the enclosing execution. The tracer is scoped to the disposable simulation context and preserves original panics for the native scheduler to handle.
+
+The response contains the before/after native queues, emitted events, requested bank balances and after-queries, per-job scheduler gas and failures, total SDK gas, preparation time and execution time. Scheduled failures that upstream logs and swallows are visible in `scheduled[].error`; bounded native diagnostics are also returned. Compilation/preparation time is reported separately from execution. `preparations`, `preparation_events` and `preparation_gas_used` separately report hypothetical migration and sudo setup. Scheduler gas is added explicitly because each job has its own upstream meter. The native scheduler's per-job ceiling and per-height message limit still apply.
 
 The replay retains the snapshot's real queue. It creates fresh native managers and runs the application module manager's actual EndBlock ordering, including the scheduler, regular queue, advanced queue and later native managers. It never invokes THORChain quote simulation, clears the queue, resets pool depths or sets `CtxSimulationMode`.
 
@@ -97,11 +101,29 @@ Request fields:
 
 - `execution_height`: defaults to committed height plus one. It cannot precede the snapshot height.
 - `block_time`: optional RFC3339 time. Otherwise, the scenario assumes six seconds per advanced height.
+- `migrations`: optional hypothetical upgrades, run before sudo and executions. Each supplies `contract` and `msg`; `admin` defaults to the actual stored admin, `code_id` defaults to the current stored code ID, and optional `current_code_id` asserts that observed version. The real keeper enforces admin and code permissions; an address override selects candidate migration bytecode. Candidate migration logic still enforces its own debt, pending queue and settlement prerequisites.
+- `sudos`: optional hypothetical governance calls, with `contract` and `msg`, run after migrations. They accept no sender or funds. These deliberately model privileged setup only inside discarded simulation state; they confer no production authority.
 - `executions`: optional contract calls before EndBlock with explicit `contract`, `sender`, `msg` and `funds`. These model selected contract executions, without signed transaction decoding, ante validation or mempool ordering. They run at the selected execution height with transaction context.
 - `schedules`: optional jobs added through the real scheduler keeper. In mainnet, `schedule_height` defaults to the snapshot height, so `After=0` is due the following height. The development profile schedules at the execution height, matching its same-block rule. Existing jobs are preserved and full slots fail normally. The native scheduler fixes the execution sender; omit `sender` and `funds` here.
 - `after_queries` and `balances`: observations of discarded final state.
 - `gas_limit`: defaults to 100 million SDK gas, maximum one billion. At most 16 override specs and a 1 MiB request body are accepted.
 
+An overridden arbitrage actor does not acquire a configuration merely by replacing an old swap contract's bytecode. A live migration scenario must provide its actual migration message and satisfy its legacy debt/queue/settlement checks, then optionally unpause it and configure FIN's providers using `sudos`. If those prerequisites fail, the entire scenario fails without retaining any preparations. The tool never injects raw configuration storage or fake loan balances.
+
+The Go API `SimulateSequenceOnContext` can replay up to 100 consecutive scenarios in an outer discarded cache. Each successful step feeds the next step's state while the original parent stores remain unchanged; the native corpus uses this to verify a fill, maturity reconciliation and a fresh later-height FIN arb. The public single-request endpoint retains its one-EndBlock shape.
+
 This is a deterministic EndBlock scenario against a committed snapshot, not a reconstruction of an entire historical block. It does not run BeginBlock, replay signed transactions, predict future mempool entries or reproduce future validator decisions. Results establish what the pinned native handlers do for the supplied state and injected actions. Production execution guarantees need their own state coverage and protocol argument.
 
 For development-profile scenarios, set `RUJIRA_SIM_PROFILE=develop` and point `RUJIRA_SIM_HOME` at an independently prepared development home. Never share a running node's database between profiles. `scripts/import-pinned.sh` can export a separate pristine development baseline for reviewing local fork changes.
+
+## Capture height-pinned native query inputs
+
+`examples/native-28308739/` preserves eight raw protobuf responses at one explicit committed height, decoded queue presence fields and a public following-block header. The 47 queue entries all have native version `1` and a state object. The REST queue formatter intentionally omits those fields; their absence in REST is not evidence of legacy queue entries.
+
+```sh
+cd mainnet/thornode
+GOTOOLCHAIN=go1.26.9 go run ../../scripts/capture-native-state.go \
+  -height 28308739 -out /absolute/new/capture-directory
+```
+
+The capture rejects mismatched response heights and records checksums and provenance. These public inputs support coverage analysis; a collection of query responses is not a full application snapshot for EndBlock replay.

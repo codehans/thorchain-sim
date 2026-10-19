@@ -15,7 +15,7 @@ Each variant ran nine scenarios three times from unchanged parent KV stores. Eig
 | Legacy regular swap present | 265,473; no quote | 265,472; no quote |
 | 49 supported swaps, observed native budget | 2,000,000; exhausted | 1,823,546; completed |
 
-The synthetic legacy entry deliberately has the format observed in all 68 entries of the public queue sample. Both actors reject the unsupported snapshot, while the native regular queue still executes that entry. This establishes fail-closed behavior and documents the current coverage limit; it does not establish that arbitrary live queues are supported.
+The synthetic legacy entry explicitly sets native version `0` with no advanced state. Both actors reject it while the regular queue executes it. The separately fetched REST sample omits native version/state through its JSON formatter, so it cannot classify those 68 entries. A later [height-pinned raw protobuf capture](../examples/native-28308739/PROVENANCE.json) contains 47 entries, all native version `1` with advanced state. Most use streaming or trade routes outside the initial supported actor model. The synthetic legacy test establishes one fail-closed case; it does not establish arbitrary live queue coverage.
 
 Run the corpus with explicit contract files:
 
@@ -40,3 +40,5 @@ scripts/compare-corpus.py results/before results/after \
 The comparison fails on changed input queues, changed successful outcomes, regressions or inconsistent repeated-snapshot outcomes. `--allow-newly-completed` only admits a baseline WASM gas exhaustion followed by a successful optimized execution. The Go replay tests separately require backed native settlement and surplus whenever an arb executes, one shared route claim, unchanged provider funds for unexecuted arbs, and unchanged parent KV digests.
 
 Wall-clock figures include the actual native EndBlock and vary by machine/cache state. Preparation and override compilation are separate; scheduled SDK gas is the useful deterministic comparison. These measurements do not prove global optimality or a production execution guarantee.
+
+[search-profile-2026-10-19/REPORT.json](search-profile-2026-10-19/REPORT.json) preserves accepted and gas-exhausted raw responses for the subsequent multi-size search. The traced 49-entry case spends 299,752 SDK gas on coarse quotes, 309,419 on refinement and 1,107,030 on hedge admission including its 309,589-gas reply. Final completion then reaches the scheduler ceiling and the job rolls back. These observations expose a performance regression to resolve; the full new-search corpus is not marked successful.

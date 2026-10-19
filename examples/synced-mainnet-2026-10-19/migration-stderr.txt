@@ -1,0 +1,22 @@
+Usage:
+  thornode-sim-mainnet sim endblock REQUEST.json|- [flags]
+
+Flags:
+      --gas-limit uint         SDK gas ceiling (default 100 million)
+      --grpc-addr string       the gRPC endpoint to use for this chain
+      --grpc-insecure          allow gRPC over insecure channels, if not the server must use TLS
+      --height int             Use a specific height to query state at (this can error if the node is pruning state)
+  -h, --help                   help for endblock
+      --node string            <host>:<port> to CometBFT RPC interface for this chain (default "tcp://localhost:26657")
+  -o, --output string          Output format (text|json) (default "text")
+      --override stringArray   Address:/absolute/file.wasm override (repeatable)
+      --repeat int             Repeat against the first selected snapshot height (default 1)
+
+Global Flags:
+      --home string         directory for config and data (default "/home/user/.thornode")
+      --log_format string   The logging format (json|plain) (default "plain")
+      --log_level string    The logging level (trace|debug|info|warn|error|fatal|panic|disabled or '*:<level>,<key>:<level>') (default "info")
+      --log_no_color        Disable colored logs
+      --trace               print out full stack trace on errors
+
+1:34PM ERR failure when running app err="rpc error: code = Unknown desc = migration 0 (thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g): Generic error: repay legacy debt before arb migration: migrate wasm contract failed"

@@ -1,0 +1,363 @@
+{
+  "profile": "mainnet v3.20.3 b08d81f79275093b0fcb753e0d68ff1c16c51cb8",
+  "actual_artifacts": {
+    "arb": {
+      "sha256": "19e4a5f833d9f4d45cf2d3ea523698422fb6ead1f0b1aea6d86fe45d3110b3d9",
+      "bytes": 996720
+    },
+    "fin": {
+      "sha256": "ff16912b99d6482d8391684aff49f9e35f726886f2745079ba8cf18777a1b508",
+      "bytes": 1348394
+    }
+  },
+  "scope": "Actual native scheduler2m cap; synthetic funded queue state; inclusive SDK gas traces overlap nested parents. These are raw failed/accepted observations, not a claim of full corpus success.",
+  "results": [
+    {
+      "scenario": "empty",
+      "scheduled_gas_used": 1235639,
+      "scheduled": [
+        {
+          "sender": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+          "msg": "eyJhcmIiOnt9fQ==",
+          "gas_used": 1235639
+        }
+      ],
+      "wasm_calls": [
+        {
+          "kind": "query",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "arb_quotes": {
+              "fin": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+              "denoms": [
+                "btc-btc",
+                "rune"
+              ],
+              "max_offer": [
+                "1000000000",
+                "0"
+              ],
+              "probes": [
+                {
+                  "direction": "base",
+                  "amount": {
+                    "fraction_bps": 10000
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "fraction_bps": 5000
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "fraction_bps": 2500
+                  }
+                },
+                {
+                  "direction": "quote",
+                  "amount": {
+                    "fraction_bps": 10000
+                  }
+                },
+                {
+                  "direction": "quote",
+                  "amount": {
+                    "fraction_bps": 5000
+                  }
+                },
+                {
+                  "direction": "quote",
+                  "amount": {
+                    "fraction_bps": 2500
+                  }
+                }
+              ]
+            }
+          },
+          "depth": 1,
+          "gas_used": 183485
+        },
+        {
+          "kind": "query",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "arb_quotes": {
+              "fin": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+              "denoms": [
+                "btc-btc",
+                "rune"
+              ],
+              "max_offer": [
+                "1000000000",
+                "0"
+              ],
+              "probes": [
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "625000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "750000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "875000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "1000000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "1000000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "1000000000"
+                  }
+                }
+              ]
+            }
+          },
+          "depth": 1,
+          "gas_used": 187062
+        },
+        {
+          "kind": "reply",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "depth": 2,
+          "gas_used": 132329
+        },
+        {
+          "kind": "execute",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "arb_swap": {
+              "plan": "eyJoZWlnaHQiOjEwMSwiZmluIjoidGhvcjE0aGoydGF2cThmcGVzZHd4eGN1NDRydHkzaGg5MHZodWpydmNtc3RsNHpyM3R4bWZ2dzlzM3Aybnp5Iiwib2ZmZXIiOnsiZGVub20iOiJidGMtYnRjIiwiYW1vdW50IjoiNjI1MDAwMDAwIn0sImFzayI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjA5ODI5ODY4In0sImZlZSI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjM0NTIwMiJ9LCJuYXRpdmVfbWluX3JldHVybiI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjIyMTc1MDcwIn0sInBvb2xzIjpbIkJUQy5CVEMiXSwic25hcHNob3RfaGFzaCI6IlpUbWtDdjBHZnEzRDhZTXdHUkQrWnpUZlFPL2lwTGFoSjVLaUp0bjRIUlE9In0="
+            }
+          },
+          "depth": 1,
+          "gas_used": 525049
+        },
+        {
+          "kind": "execute",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "complete_market": {}
+          },
+          "depth": 1,
+          "gas_used": 180525
+        },
+        {
+          "kind": "execute",
+          "contract": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+          "msg": {
+            "arb": {}
+          },
+          "depth": 0,
+          "gas_used": 1235639
+        },
+        {
+          "kind": "query",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "status": {}
+          },
+          "depth": 0,
+          "gas_used": 71552
+        }
+      ],
+      "raw_response_sha256": "b1c85d254db63da78a3e51253f4473cc7ab13e3972aab69c20fdd5334c54b610"
+    },
+    {
+      "scenario": "live-queued49",
+      "scheduled_gas_used": 2000042,
+      "scheduled": [
+        {
+          "sender": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+          "msg": "eyJhcmIiOnt9fQ==",
+          "error": "scheduled execution panic: {wasm contract}",
+          "gas_used": 2000042
+        }
+      ],
+      "wasm_calls": [
+        {
+          "kind": "query",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "arb_quotes": {
+              "fin": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+              "denoms": [
+                "btc-btc",
+                "rune"
+              ],
+              "max_offer": [
+                "1000000000",
+                "0"
+              ],
+              "probes": [
+                {
+                  "direction": "base",
+                  "amount": {
+                    "fraction_bps": 10000
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "fraction_bps": 5000
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "fraction_bps": 2500
+                  }
+                },
+                {
+                  "direction": "quote",
+                  "amount": {
+                    "fraction_bps": 10000
+                  }
+                },
+                {
+                  "direction": "quote",
+                  "amount": {
+                    "fraction_bps": 5000
+                  }
+                },
+                {
+                  "direction": "quote",
+                  "amount": {
+                    "fraction_bps": 2500
+                  }
+                }
+              ]
+            }
+          },
+          "depth": 1,
+          "gas_used": 299752
+        },
+        {
+          "kind": "query",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "arb_quotes": {
+              "fin": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+              "denoms": [
+                "btc-btc",
+                "rune"
+              ],
+              "max_offer": [
+                "1000000000",
+                "0"
+              ],
+              "probes": [
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "625000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "750000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "875000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "1000000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "1000000000"
+                  }
+                },
+                {
+                  "direction": "base",
+                  "amount": {
+                    "exact": "1000000000"
+                  }
+                }
+              ]
+            }
+          },
+          "depth": 1,
+          "gas_used": 309419
+        },
+        {
+          "kind": "reply",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "depth": 2,
+          "gas_used": 309589
+        },
+        {
+          "kind": "execute",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "arb_swap": {
+              "plan": "eyJoZWlnaHQiOjEwMSwiZmluIjoidGhvcjE0aGoydGF2cThmcGVzZHd4eGN1NDRydHkzaGg5MHZodWpydmNtc3RsNHpyM3R4bWZ2dzlzM3Aybnp5Iiwib2ZmZXIiOnsiZGVub20iOiJidGMtYnRjIiwiYW1vdW50IjoiNjI1MDAwMDAwIn0sImFzayI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjA5ODI5ODY4In0sImZlZSI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjM0NTIwMiJ9LCJuYXRpdmVfbWluX3JldHVybiI6eyJkZW5vbSI6InJ1bmUiLCJhbW91bnQiOiIxMjIyMTc1MDcwIn0sInBvb2xzIjpbIkJUQy5CVEMiXSwic25hcHNob3RfaGFzaCI6IllYWWp6REUwQ0lUd0NHY3BnZk95RzJhdWh4bHdOcnlEd2gySjQ1ZWQ4Ujg9In0="
+            }
+          },
+          "depth": 1,
+          "gas_used": 1107030
+        },
+        {
+          "kind": "execute",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "complete_market": {}
+          },
+          "depth": 1,
+          "gas_used": 124323,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "contract": "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy",
+          "msg": {
+            "arb": {}
+          },
+          "depth": 0,
+          "gas_used": 2000042,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "contract": "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz",
+          "msg": {
+            "status": {}
+          },
+          "depth": 0,
+          "gas_used": 70879
+        }
+      ],
+      "raw_response_sha256": "720ca7eb2547c406fb82e7e49ec8feee5a595102ab80cdc0bbc810f1e03cadbd"
+    }
+  ]
+}

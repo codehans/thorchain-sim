@@ -1,0 +1,62 @@
+{
+  "name": "asgard",
+  "address": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+  "coins": [
+    {
+      "denom": "avax/avax",
+      "amount": "3916870852770"
+    },
+    {
+      "denom": "bch/bch",
+      "amount": "535237582367"
+    },
+    {
+      "denom": "bsc/bnb",
+      "amount": "484461615036"
+    },
+    {
+      "denom": "btc/btc",
+      "amount": "51613139211"
+    },
+    {
+      "denom": "doge/doge",
+      "amount": "1212353501246781"
+    },
+    {
+      "denom": "eth/eth",
+      "amount": "270839863332"
+    },
+    {
+      "denom": "eth/usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "amount": "4798520287070"
+    },
+    {
+      "denom": "gaia/atom",
+      "amount": "2700278303967"
+    },
+    {
+      "denom": "ltc/ltc",
+      "amount": "1241424211838"
+    },
+    {
+      "denom": "rune",
+      "amount": "4991389933286995"
+    },
+    {
+      "denom": "tcy",
+      "amount": "200867470488497"
+    },
+    {
+      "denom": "thor.lqdy",
+      "amount": "8626068"
+    },
+    {
+      "denom": "thor.nami",
+      "amount": "875031963728"
+    },
+    {
+      "denom": "x/ruji",
+      "amount": "113436680135674"
+    }
+  ]
+}

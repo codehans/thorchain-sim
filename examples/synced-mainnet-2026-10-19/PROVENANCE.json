@@ -1,0 +1,73 @@
+{
+  "profile": "mainnet v3.20.3 b08d81f79275093b0fcb753e0d68ff1c16c51cb8",
+  "chain_id": "thorchain-1",
+  "snapshot": {
+    "height": 28305603,
+    "source": "https://snapshot-api.liquify.com/files/by-network/thorchain?type=mainnet-pruned",
+    "archive_sha256": "cd35197ebbed8126b8d9c1a981248bff4b87851b2d5e1232df812881a5d40de0"
+  },
+  "fin_contract": "thor1tnd06uswj8033d0kzd5d7zre73u3uc44r2vvez26z5m4kr68vtusf2snva",
+  "fin_code_id": 196,
+  "local_override_sha256": "ff16912b99d6482d8391684aff49f9e35f726886f2745079ba8cf18777a1b508",
+  "query_height": 28305659,
+  "native_endblock_snapshot_height": 28305875,
+  "sudo_snapshot_height": 28306209,
+  "catching_up": true,
+  "scope": "Actual dedicated release node committed mainnet state; simulation requests discard caches and broadcast nothing. Queries are separately height-pinned; these three heights are not claimed to be one atomic scenario. EndBlock repetitions at H28305875 are identical except durations. Runtime continues syncing after this evidence capture.",
+  "files": {
+    "arb-predecessor-metadata.json": {
+      "sha256": "f108126796dbf071e31caf891fc3123be9892de2453cd60524391b6aa8881c47",
+      "bytes": 350
+    },
+    "app-hash-verification.json": {
+      "sha256": "567843a96c91d11bc8fa73f6f4365a3689bc69e7a11fd3331418fff3c925724c",
+      "bytes": 380
+    },
+    "migration-request.json": {
+      "sha256": "20fc6b126fff04827fce42d80f32377482f0cb03ec7801c07e546ee8c9265abd",
+      "bytes": 1396
+    },
+    "sudo-result.json": {
+      "sha256": "e3f19b49397a751a654004768d8d13f81694c5995c8d954123762bed1d47fa93",
+      "bytes": 486697
+    },
+    "endblock-repeated.json": {
+      "sha256": "ef709688e7c4b33698cce8339787c051797aa77d353b78dce21bdeaf733ea601",
+      "bytes": 957537
+    },
+    "sudo-parent-config.json": {
+      "sha256": "3f9ddfea82a3b2634e4fcb82b635c686e4e42d899764f9dc8c628c34f436cd59",
+      "bytes": 1171
+    },
+    "README.md": {
+      "sha256": "692d6eb6233d4c14cb9fcf0aa63b75c6e4506135e62100a2ecc9ea7e567b5c9f",
+      "bytes": 1883
+    },
+    "migration-stderr.txt": {
+      "sha256": "870779c74eb7563c66f21b53eac005de2f68a523bab654ee8402b3192ec128ec",
+      "bytes": 1525
+    },
+    "fin-override.json": {
+      "sha256": "299c98212c3424f696c728de79df5cb369d75a25620a92b2f796c182f5de7cf3",
+      "bytes": 1172
+    },
+    "endblock-request.json": {
+      "sha256": "b985a571d38b1f794eedddfa5892da997d13da003cabc685f20ea1522923ce2a",
+      "bytes": 287
+    },
+    "migration-height.json": {
+      "sha256": "e8780d342bb1546a91591e5c4b2ee0592ddfa41d6e8935f9886226164eab4c9e",
+      "bytes": 52
+    },
+    "sudo-request.json": {
+      "sha256": "10413cadb11e341110374e8b2e123dc7b9c27fce1d0b2a8008e522273039e010",
+      "bytes": 695
+    },
+    "fin-original.json": {
+      "sha256": "447c35db36af0688de8278c1944239887d4c70d0042a4bef2ce5990ae97733f9",
+      "bytes": 849
+    }
+  },
+  "migration_snapshot_height": 28306743,
+  "migration_result": "Rejected by actual candidate migration: repay legacy debt before arb migration"
+}
