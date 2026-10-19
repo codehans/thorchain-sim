@@ -1,0 +1,29 @@
+{
+  "note": "Public REST samples were fetched separately; they are not an atomic or height-pinned state snapshot. They document observed rejection coverage and are not sufficient for exact native replay.",
+  "files": [
+    {
+      "file": "mimir.json",
+      "source": "https://gateway.liquify.com/chain/thorchain_api/thorchain/mimir",
+      "fetched_near_utc": "2026-10-19T11:46:05.758353+00:00",
+      "sha256": "8a5b077e5bcc907487878471fef9cbd268c2d0b0ef061e77111261241960a344"
+    },
+    {
+      "file": "constants.json",
+      "source": "https://gateway.liquify.com/chain/thorchain_api/thorchain/constants",
+      "fetched_near_utc": "2026-10-19T11:46:22.424631+00:00",
+      "sha256": "dbf4498655fc6be2cc4d77e2322da47c75b7d367b10d6f2924b4bebf389772ba"
+    },
+    {
+      "file": "queue-swap.json",
+      "source": "https://gateway.liquify.com/chain/thorchain_api/thorchain/queue/swap",
+      "fetched_near_utc": "2026-10-19T11:46:10.533971+00:00",
+      "sha256": "819cd05cd9932873fd7809490893beae5fe58b0774922fe93a0f471fe31c8875"
+    },
+    {
+      "file": "version.json",
+      "source": "https://gateway.liquify.com/chain/thorchain_api/thorchain/version",
+      "fetched_near_utc": "2026-10-19T11:46:19.493241+00:00",
+      "sha256": "1f3caf7cf74bcea1e92d7f6c2b4c95e7ac10f466242a659d08bf7104c3282e22"
+    }
+  ]
+}

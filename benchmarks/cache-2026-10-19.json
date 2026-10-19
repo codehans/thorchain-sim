@@ -1,0 +1,167 @@
+{
+  "profile": "mainnet v3.20.3 b08d81f79275093b0fcb753e0d68ff1c16c51cb8",
+  "fixture": "app/simulation_rujira_test.go; synthetic funded native state, actual FIN and arb WASM, actual release scheduler and both swap queues",
+  "timing": "Median excluding the first request. Execution includes native EndBlock; preparation/override compilation is separately measured. Timings are machine-dependent; SDK gas is deterministic.",
+  "artifacts": {
+    "before_arb": {
+      "sha256": "e7c542a766a86f1108bd8f6621b2ef942dc8c0d0a773b46b26534356b517f397",
+      "bytes": 909432
+    },
+    "after_arb": {
+      "sha256": "82439c4b98e30b5b81aefe7016a435cf4bd9174be403f0cc300c6b50a359015d",
+      "bytes": 909098
+    },
+    "fin": {
+      "sha256": "a74442884b31b9c9a2c9cfb52da0609de353de2f6f868cae178cce18556659ed",
+      "bytes": 1386855
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "budget-rejected",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 461905,
+      "after_scheduled_gas": 440429,
+      "scheduled_gas_reduction_percent": 4.649,
+      "before_warm_endblock_ms": 34.142,
+      "after_warm_endblock_ms": 34.416,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "empty",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 1119174,
+      "after_scheduled_gas": 1007812,
+      "scheduled_gas_reduction_percent": 9.95,
+      "before_warm_endblock_ms": 19.103,
+      "after_warm_endblock_ms": 18.302,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "legacy-rejected",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 265473,
+      "after_scheduled_gas": 265472,
+      "scheduled_gas_reduction_percent": 0.0,
+      "before_warm_endblock_ms": 11.141,
+      "after_warm_endblock_ms": 10.915,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "live-budget-rejected",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 890462,
+      "after_scheduled_gas": 815039,
+      "scheduled_gas_reduction_percent": 8.47,
+      "before_warm_endblock_ms": 98.774,
+      "after_warm_endblock_ms": 91.91,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "live-empty",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 1119174,
+      "after_scheduled_gas": 1007812,
+      "scheduled_gas_reduction_percent": 9.95,
+      "before_warm_endblock_ms": 18.975,
+      "after_warm_endblock_ms": 18.342,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "live-queued49",
+      "repeats": 3,
+      "outcome": "baseline_exhausted_gas_optimized_completed",
+      "before_scheduled_gas": 2000000,
+      "after_scheduled_gas": 1823546,
+      "scheduled_gas_reduction_percent": 8.823,
+      "before_warm_endblock_ms": 68.247,
+      "after_warm_endblock_ms": 62.007,
+      "before_errors": [
+        "scheduled execution panic: {Wasm engine function execution}"
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "queued-nine",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 1302542,
+      "after_scheduled_gas": 1162028,
+      "scheduled_gas_reduction_percent": 10.788,
+      "before_warm_endblock_ms": 28.853,
+      "after_warm_endblock_ms": 28.355,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "queued-one",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 1143577,
+      "after_scheduled_gas": 1029517,
+      "scheduled_gas_reduction_percent": 9.974,
+      "before_warm_endblock_ms": 21.543,
+      "after_warm_endblock_ms": 18.836,
+      "before_errors": [
+        ""
+      ],
+      "after_errors": [
+        ""
+      ]
+    },
+    {
+      "scenario": "shared-pool",
+      "repeats": 3,
+      "outcome": "identical",
+      "before_scheduled_gas": 1461682,
+      "after_scheduled_gas": 1342394,
+      "scheduled_gas_reduction_percent": 8.161,
+      "before_warm_endblock_ms": 21.524,
+      "after_warm_endblock_ms": 22.17,
+      "before_errors": [
+        "",
+        ""
+      ],
+      "after_errors": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

@@ -24,6 +24,10 @@ GOTOOLCHAIN=go1.26.9 make test-mainnet test check-upstream
 
 The tests execute real WASM and native queue handlers. They cover two contracts sharing a code ID, address-specific substitution, immutable file contents within a request, missing/invalid files, nested queries, replies, discarded bank/storage changes, a pre-existing swap queue, scheduler failure reporting, actual secured-asset payout and parity with direct native queue execution. Digests of every application KV store must remain unchanged after replay. `make check-upstream` also verifies that the pinned scheduler store, queue engines, swap math, deposit/secured handlers and other critical native sources retain their upstream bytes.
 
+The actual FIN and arbitrage actor corpus accepts `RUJIRA_FIN_WASM` and `RUJIRA_ARB_WASM` paths; it skips that optional corpus when neither is supplied. [benchmarks/README.md](benchmarks/README.md) documents measured gas, exact artifacts, backed native settlement, overlapping routes, native-budget rejection and legacy-queue rejection.
+
+Raw Rust 1.81 FIN output is accepted by the release VM but exceeds the development VM's unchanged limit of 100 locals per function. Optimize both candidate files with pinned Binaryen version 123 before development replay. `scripts/optimize-wasm.sh INPUT NEW_OUTPUT` runs `wasm-opt -Oz` without overwriting the input; set `WASM_OPT` to that version's binary. The official macOS ARM archive is [binaryen-version_123-arm64-macos.tar.gz](https://github.com/WebAssembly/binaryen/releases/download/version_123/binaryen-version_123-arm64-macos.tar.gz), with its [published checksum](https://github.com/WebAssembly/binaryen/releases/download/version_123/binaryen-version_123-arm64-macos.tar.gz.sha256) (`74428be348c1a09863e7b642a1fa948cabf8ec9561052233d8288e941951725b`). This is a contract build step; VM validation limits are preserved.
+
 ## Prepare and sync a dedicated mainnet node
 
 These scripts default to `.data/mainnet/node`; they never change `HOME` or restore validator/signing keys. The fresh node identity is not a network validator. REST, gRPC and eBifrost listeners are disabled, and simulation RPC binds to loopback.
