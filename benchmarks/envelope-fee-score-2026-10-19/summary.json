@@ -1,0 +1,1433 @@
+{
+  "contracts_source_commit": "eb6294aa",
+  "actor_source_commit": "ad0e6c5c",
+  "artifacts": {
+    "fin": {
+      "sha256": "35ff42e1e3f381fb413283bbc44023eb315d718afd2d7355b0615fde77dff758",
+      "bytes": 929572
+    },
+    "arb": {
+      "sha256": "566259d95dd6a9808d1f0f56f4ebdb23db302e1124028f301fe1a5493d5d81e2",
+      "bytes": 1229867
+    }
+  },
+  "native_profile": {
+    "version": "3.20.3",
+    "commit": "b08d81f79275093b0fcb753e0d68ff1c16c51cb8"
+  },
+  "fixture": "mainnet/thornode/app/simulation_envelope_test.go",
+  "baseline_report": "../envelope-certified-2026-10-19/REPORT.md",
+  "strict_test": "13 scenarios x 3 repeats passed",
+  "fee_range": 0,
+  "scenarios": [
+    {
+      "scenario": "expired-limits",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 668584,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1523447,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 668584,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1523447,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 668584,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1523447,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/expired-limits.json.gz",
+        "sha256": "1a2ee345dedb65b1f1b8d6b8210a114923ffa1e689478d28724c3551f1c39164",
+        "gzip_sha256": "1fa8c3cec021ab9a1e4862abcb37a84834081876e2ab35586af25ca8ac42960e",
+        "bytes": 857394,
+        "gzip_bytes": 79737
+      },
+      "sequences": {
+        "path": "sequences/expired-limits.json.gz",
+        "sha256": "c88b261dfa6c339ceecdde8953f22bb0b9f2d2d5f08d7a10bbeb9fb66424cad3",
+        "gzip_sha256": "a703d708eaec135ceaca5a98368475343334f852c009f9b3ddbf4baeb3611f8f",
+        "bytes": 1390699,
+        "gzip_bytes": 120791
+      }
+    },
+    {
+      "scenario": "forced-trade-funded",
+      "status": "clean_refusal",
+      "repeats": 3,
+      "fills": 0,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 248198,
+            "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 146761,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 248198,
+            "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 146761,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 248198,
+            "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 146761,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 1,
+        "/types.Query/MimirWithKey": 1
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/forced-trade-funded.json.gz",
+        "sha256": "5e7fc2f285d5ad7ca5d630f7dc7529b530b6fd699590d9ada36aa5545de3d79d",
+        "gzip_sha256": "3348f1ab77b17c14d1e720aaf4cb101964ef4fd50dd5691c23ae9e360c9399b7",
+        "bytes": 626878,
+        "gzip_bytes": 51070
+      },
+      "sequences": {
+        "path": "sequences/forced-trade-funded.json.gz",
+        "sha256": "7255142490e00940192863077b244cd8762bac70d8495c76b77c93f6e6fd1a3f",
+        "gzip_sha256": "658632f76e9b3a6e73dacc6a98188e09cd906bfc4dc6e33fb4baa766839cef31",
+        "bytes": 1306669,
+        "gzip_bytes": 98853
+      }
+    },
+    {
+      "scenario": "forced-trade-unfunded",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 678826,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1553954,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 678826,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1553954,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 678826,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1553954,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/forced-trade-unfunded.json.gz",
+        "sha256": "d2bf8deef25216c61c8ed23c66b9990336e998f2b841b0ab5e75ede871bb3663",
+        "gzip_sha256": "7e91c379956ade98b4c435dfda8767ccf03753f08825f6e3875bfb5b56118675",
+        "bytes": 797133,
+        "gzip_bytes": 87766
+      },
+      "sequences": {
+        "path": "sequences/forced-trade-unfunded.json.gz",
+        "sha256": "30d7aaebb13dccf16bca50f16f0c2c7826199b237afc7ed156700310b5a762ec",
+        "gzip_sha256": "de89ecf2eeab1ed8546674b622369c252ff9bcf0b19f59e40a01c537163e217e",
+        "bytes": 1327791,
+        "gzip_bytes": 129778
+      }
+    },
+    {
+      "scenario": "insufficient-escrow",
+      "status": "clean_refusal",
+      "repeats": 3,
+      "fills": 0,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 675650,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 381671,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 675650,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 381671,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 675650,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 381671,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 2,
+        "/types.Query/MimirWithKey": 22,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 1
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/insufficient-escrow.json.gz",
+        "sha256": "1162cd995876c96a1a4aafad9a109344b39167a605505c6f7f7cf1282c15e7da",
+        "gzip_sha256": "8a04eb4a39e770947bde5921ba9895127684d067e069e7a08029be780a6cc616",
+        "bytes": 504009,
+        "gzip_bytes": 43032
+      },
+      "sequences": {
+        "path": "sequences/insufficient-escrow.json.gz",
+        "sha256": "495dcfba3af4d2e542af48d36d7364d28d8e93e0b23255caf33f6827d16971c8",
+        "gzip_sha256": "c1b92514148e1033221982a26dde2492eced89c6d9f4b35eeb5f8cd7c68bee3f",
+        "bytes": 1001901,
+        "gzip_bytes": 82036
+      }
+    },
+    {
+      "scenario": "insufficient-native-capacity",
+      "status": "clean_refusal",
+      "repeats": 3,
+      "fills": 0,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 678179,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 583741,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 678179,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 583741,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 678179,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 583741,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 2,
+        "/types.Query/MimirWithKey": 22,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 1
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/insufficient-native-capacity.json.gz",
+        "sha256": "0ab9fdaa69f930cc6a67ad5ebe62db47a399b19d5dacb1a44d01fc0ceb69dc0f",
+        "gzip_sha256": "9f974877946c51fa89a12c90be4d3098f451c3ce20f1ffe4c5e7d02016ce0ff0",
+        "bytes": 652131,
+        "gzip_bytes": 78483
+      },
+      "sequences": {
+        "path": "sequences/insufficient-native-capacity.json.gz",
+        "sha256": "442387362b50fb26fa3bc7b34ad1caa9b5ce2f2053ae486b47f57817991cb66d",
+        "gzip_sha256": "5a54b84a7eb307e0396aff8691403f3b5f3ad54497ca2b95e9c9d847576dab44",
+        "bytes": 1171242,
+        "gzip_bytes": 120532
+      }
+    },
+    {
+      "scenario": "intersecting-stable",
+      "status": "clean_refusal",
+      "repeats": 3,
+      "fills": 0,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 679674,
+            "error": null
+          },
+          {
+            "gas_used": 577544,
+            "error": null
+          },
+          {
+            "gas_used": 592882,
+            "error": null
+          },
+          {
+            "gas_used": 222125,
+            "error": null
+          },
+          {
+            "gas_used": 584617,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 679674,
+            "error": null
+          },
+          {
+            "gas_used": 577544,
+            "error": null
+          },
+          {
+            "gas_used": 592882,
+            "error": null
+          },
+          {
+            "gas_used": 222125,
+            "error": null
+          },
+          {
+            "gas_used": 584617,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 679674,
+            "error": null
+          },
+          {
+            "gas_used": 577544,
+            "error": null
+          },
+          {
+            "gas_used": 592882,
+            "error": null
+          },
+          {
+            "gas_used": 222125,
+            "error": null
+          },
+          {
+            "gas_used": 584617,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 2,
+        "/types.Query/MimirWithKey": 22,
+        "/types.Query/Pool": 9,
+        "/types.Query/SecuredAsset": 1
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/intersecting-stable.json.gz",
+        "sha256": "aaa3ea54ba289a8ebbb6d0f434b4795e16cfa5eceb6e7d0d9c45df85089df904",
+        "gzip_sha256": "95dbf28a6b4d899d35d863deb6314debad082dee57d49d68b0690fc681fdc7a9",
+        "bytes": 654903,
+        "gzip_bytes": 79241
+      },
+      "sequences": {
+        "path": "sequences/intersecting-stable.json.gz",
+        "sha256": "063bb4bef887684ac2ca4ca2525a3b93ac9e47c26a67951d27b20775c767aea9",
+        "gzip_sha256": "9589d8fe3e6b8442fa326db0d065130eb05bde40c86766bc2dfdf432967d5760",
+        "bytes": 1175034,
+        "gzip_bytes": 121484
+      }
+    },
+    {
+      "scenario": "l1-limit-rejected",
+      "status": "clean_refusal",
+      "repeats": 3,
+      "fills": 0,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 252449,
+            "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 146761,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 252449,
+            "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 146761,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 252449,
+            "error": "Generic error: opaque limit has unsafe discovery settlement: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 142344,
+            "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+          },
+          {
+            "gas_used": 146761,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 1,
+        "/types.Query/MimirWithKey": 1
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/l1-limit-rejected.json.gz",
+        "sha256": "bc6f635a39f5ac7a74639145c384dbaa2281a0fd3b49c36c3bd508027c615509",
+        "gzip_sha256": "5592aa7808e8c4a181299a0dbca1d285e4713193bc7138351b322affe59b7148",
+        "bytes": 503088,
+        "gzip_bytes": 44559
+      },
+      "sequences": {
+        "path": "sequences/l1-limit-rejected.json.gz",
+        "sha256": "6505a51f23e384f8923efaa13f1020d7b5e01ad1f8796ff4b8f4fe45cb1e33f7",
+        "gzip_sha256": "d0f28075701861e9f05330e9974ad70df9eb500b1914218ddf496a524faee3b2",
+        "bytes": 1019583,
+        "gzip_bytes": 85382
+      }
+    },
+    {
+      "scenario": "raw-funded",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 673518,
+            "error": null
+          },
+          {
+            "gas_used": 574521,
+            "error": null
+          },
+          {
+            "gas_used": 592803,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1537755,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 673518,
+            "error": null
+          },
+          {
+            "gas_used": 574521,
+            "error": null
+          },
+          {
+            "gas_used": 592803,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1537755,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 673518,
+            "error": null
+          },
+          {
+            "gas_used": 574521,
+            "error": null
+          },
+          {
+            "gas_used": 592803,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1537755,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/raw-funded.json.gz",
+        "sha256": "0666a9fbbf0b24948f0b093fb5e8381e7c18afef4f1d798ea60cfdbb58851ec1",
+        "gzip_sha256": "929b51d563f01ff9f0d20b01ca3a75bc9ccc41ad5500cf67b2ed2ae642750340",
+        "bytes": 756498,
+        "gzip_bytes": 84233
+      },
+      "sequences": {
+        "path": "sequences/raw-funded.json.gz",
+        "sha256": "0c681ef3a7c8fb82074a36a64e84c758e86d41896293d0afd9733f87df27cb40",
+        "gzip_sha256": "1b0d2d9bdf095eb2eb1e63fad15fd96aec0d031c101d9f42d13c7d49f2e48da7",
+        "bytes": 1352520,
+        "gzip_bytes": 129323
+      }
+    },
+    {
+      "scenario": "raw-unfunded",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 678179,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1551930,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 678179,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1551930,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 678179,
+            "error": null
+          },
+          {
+            "gas_used": 571813,
+            "error": null
+          },
+          {
+            "gas_used": 590113,
+            "error": null
+          },
+          {
+            "gas_used": 347531,
+            "error": null
+          },
+          {
+            "gas_used": 1551930,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/raw-unfunded.json.gz",
+        "sha256": "f4f0154be98da7e941a63aac69eec2ac30e16e6b200568b1406bd3374ac2f1d1",
+        "gzip_sha256": "ced636fed7e4d28c1af9fe7909f73522afd86324a27f6a8445c736ec1c2e01e5",
+        "bytes": 785529,
+        "gzip_bytes": 86868
+      },
+      "sequences": {
+        "path": "sequences/raw-unfunded.json.gz",
+        "sha256": "98e43343440b6d475c85a19579388c7637602c76d8b0db293f07a8f22c2a5ff8",
+        "gzip_sha256": "e5b872afd205333d09141e26b3f65739240c684bb4cea53e41daa2fa63cb12ec",
+        "bytes": 1311318,
+        "gzip_bytes": 128767
+      }
+    },
+    {
+      "scenario": "staged-opaque-refunds",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 610054,
+            "error": null
+          },
+          {
+            "gas_used": 528121,
+            "error": null
+          },
+          {
+            "gas_used": 524471,
+            "error": null
+          },
+          {
+            "gas_used": 324850,
+            "error": null
+          },
+          {
+            "gas_used": 1542419,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 610054,
+            "error": null
+          },
+          {
+            "gas_used": 528121,
+            "error": null
+          },
+          {
+            "gas_used": 524471,
+            "error": null
+          },
+          {
+            "gas_used": 324850,
+            "error": null
+          },
+          {
+            "gas_used": 1542419,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 610054,
+            "error": null
+          },
+          {
+            "gas_used": 528121,
+            "error": null
+          },
+          {
+            "gas_used": 524471,
+            "error": null
+          },
+          {
+            "gas_used": 324850,
+            "error": null
+          },
+          {
+            "gas_used": 1542419,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/staged-opaque-refunds.json.gz",
+        "sha256": "2c181a222b671acbfcb1ac3e446d5663a155cde4c07ca4366dae1f573ebf19c8",
+        "gzip_sha256": "7676694f40958b7d9fa8b1836934e95cb99df7408039e22a906f5a243877f44a",
+        "bytes": 845211,
+        "gzip_bytes": 76912
+      },
+      "sequences": {
+        "path": "sequences/staged-opaque-refunds.json.gz",
+        "sha256": "4e29ff306b1dd0bc2e429db31b704cf079dc48fdef2ad6a569f351b8013b6239",
+        "gzip_sha256": "f260cd5457e9467039223f96b0d55de721e12c75cf9615734dd353fae7418cd1",
+        "bytes": 1352676,
+        "gzip_bytes": 114237
+      }
+    },
+    {
+      "scenario": "streams-canonical",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 671582,
+            "error": null
+          },
+          {
+            "gas_used": 577236,
+            "error": null
+          },
+          {
+            "gas_used": 598220,
+            "error": null
+          },
+          {
+            "gas_used": 350189,
+            "error": null
+          },
+          {
+            "gas_used": 1525674,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 671582,
+            "error": null
+          },
+          {
+            "gas_used": 577236,
+            "error": null
+          },
+          {
+            "gas_used": 598220,
+            "error": null
+          },
+          {
+            "gas_used": 350189,
+            "error": null
+          },
+          {
+            "gas_used": 1525674,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 671582,
+            "error": null
+          },
+          {
+            "gas_used": 577236,
+            "error": null
+          },
+          {
+            "gas_used": 598220,
+            "error": null
+          },
+          {
+            "gas_used": 350189,
+            "error": null
+          },
+          {
+            "gas_used": 1525674,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 10,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/streams-canonical.json.gz",
+        "sha256": "0c44b79170dc345fe3ea97a434abd3d737eaccd777c24b6f925c99567c4adc6d",
+        "gzip_sha256": "1ea060eeeedff973cd193ca6787cce456e91beca242809c3ba625806091acd86",
+        "bytes": 903606,
+        "gzip_bytes": 85609
+      },
+      "sequences": {
+        "path": "sequences/streams-canonical.json.gz",
+        "sha256": "a2a35c65ea37fcca87a352328c3e06d4f9e265669663054b57a1667585e305f1",
+        "gzip_sha256": "b9f94c24a11adc8633d222b055ff5ac543e17f18130ffc613811eccfd2a15fec",
+        "bytes": 1690275,
+        "gzip_bytes": 136197
+      }
+    },
+    {
+      "scenario": "streams-ready-canonical",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 667586,
+            "error": null
+          },
+          {
+            "gas_used": 575338,
+            "error": null
+          },
+          {
+            "gas_used": 582248,
+            "error": null
+          },
+          {
+            "gas_used": 610923,
+            "error": null
+          },
+          {
+            "gas_used": 1514501,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 667586,
+            "error": null
+          },
+          {
+            "gas_used": 575338,
+            "error": null
+          },
+          {
+            "gas_used": 582248,
+            "error": null
+          },
+          {
+            "gas_used": 610923,
+            "error": null
+          },
+          {
+            "gas_used": 1514501,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 667586,
+            "error": null
+          },
+          {
+            "gas_used": 575338,
+            "error": null
+          },
+          {
+            "gas_used": 582248,
+            "error": null
+          },
+          {
+            "gas_used": 610923,
+            "error": null
+          },
+          {
+            "gas_used": 1514501,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 12,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/streams-ready-canonical.json.gz",
+        "sha256": "16dbf6103abb57ecc30e6af2a7581b35f1f27a99a00a95aad434d3b850e22ff3",
+        "gzip_sha256": "ff83ef4ca8ebf4667119578288892b149b6608981a7469cab540aac33ab5b004",
+        "bytes": 1023234,
+        "gzip_bytes": 94204
+      },
+      "sequences": {
+        "path": "sequences/streams-ready-canonical.json.gz",
+        "sha256": "0ed8469fb61ada3d7a3967e671fbb23f9ff1fae85f0623582d73f1c2599dac97",
+        "gzip_sha256": "399c664a885e3b7611a9d7b3fb0932348d7005f2566643037f7429492fec3200",
+        "bytes": 1788879,
+        "gzip_bytes": 142971
+      }
+    },
+    {
+      "scenario": "streams-ready",
+      "status": "fill",
+      "repeats": 3,
+      "fills": 3,
+      "parity": {
+        "balances": true,
+        "queue_after": true,
+        "query_results": true,
+        "selected_lots_and_scores": true
+      },
+      "jobs": [
+        [
+          {
+            "gas_used": 669288,
+            "error": null
+          },
+          {
+            "gas_used": 572619,
+            "error": null
+          },
+          {
+            "gas_used": 582248,
+            "error": null
+          },
+          {
+            "gas_used": 602841,
+            "error": null
+          },
+          {
+            "gas_used": 1527457,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 669288,
+            "error": null
+          },
+          {
+            "gas_used": 572619,
+            "error": null
+          },
+          {
+            "gas_used": 582248,
+            "error": null
+          },
+          {
+            "gas_used": 602841,
+            "error": null
+          },
+          {
+            "gas_used": 1527457,
+            "error": null
+          }
+        ],
+        [
+          {
+            "gas_used": 669288,
+            "error": null
+          },
+          {
+            "gas_used": 572619,
+            "error": null
+          },
+          {
+            "gas_used": 582248,
+            "error": null
+          },
+          {
+            "gas_used": 602841,
+            "error": null
+          },
+          {
+            "gas_used": 1527457,
+            "error": null
+          }
+        ]
+      ],
+      "selected_lots": [
+        {
+          "offer": "625000000btc-btc",
+          "ask": "1209829868rune",
+          "protocol_range_fee_value": "0",
+          "fin_surplus_value": "959829868",
+          "total_surplus_value": "984520273",
+          "arb_objective": "total_rujira_surplus",
+          "valuation": "2"
+        }
+      ],
+      "native_query_counts": {
+        "/types.Query/SwapQueue": 3,
+        "/types.Query/MimirWithKey": 43,
+        "/types.Query/Pool": 12,
+        "/types.Query/SecuredAsset": 2
+      },
+      "public_request_native_queries": 0,
+      "raw": {
+        "path": "raw/streams-ready.json.gz",
+        "sha256": "9cc919cdf3be867cfa65d7bfe3c9e7541e89555074f0e642e336e9cc5fe9c87b",
+        "gzip_sha256": "ae5a7c69f36118284ec854dfa17c83c77f7130e733fb02d962466907423aa4a0",
+        "bytes": 864378,
+        "gzip_bytes": 90826
+      },
+      "sequences": {
+        "path": "sequences/streams-ready.json.gz",
+        "sha256": "a509b024ad83e7976955a0ebbce3ac4f3b1375da1f4ade345608f882a73ee341",
+        "gzip_sha256": "41f82374ee66b5800bdc6516b52c5efbf355a34188a07c0b5d735bfedf3cdbd9",
+        "bytes": 1394797,
+        "gzip_bytes": 131892
+      }
+    }
+  ],
+  "runs": 39,
+  "fills": 24,
+  "bounded_refusals": 15,
+  "max_supported_fin_gas": 1553954,
+  "max_fact_gas": 679674,
+  "strict_log_sha256": "f929db22dc6b662ede73f17b5ab803b200d464a67a2fb3acdb6f4bfc8165c02a",
+  "parent_kv_unchanged_verified_by_native_test": true
+}
