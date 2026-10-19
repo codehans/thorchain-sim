@@ -1,0 +1,2248 @@
+{
+  "status": "PERFORMANCE_BLOCKED",
+  "profile": "mainnet v3.20.3 b08d81f79275093b0fcb753e0d68ff1c16c51cb8",
+  "contracts_source_snapshot": "/private/tmp/rujira-final-settlement-index",
+  "fixture": "mainnet/thornode/app/simulation_envelope_test.go",
+  "scope": "SYNTHETIC imported raw queue/pool/Asgard observations, fabricated contracts/book/secured/trade/native supporting state. Not atomic full-live-state replay.",
+  "captured_height": 28308739,
+  "queue_protobuf_sha256": "093dc2035c261b7c8303998119eb7934f630531b26f8fc6bda5eb9c89dc31387",
+  "scheduler_gas_limit": 2000000,
+  "artifacts": {
+    "arb": {
+      "path": "/private/tmp/rujira-final-settlement-wasm/wasm32-unknown-unknown/wasm/rujira_thorchain_arb.wasm",
+      "sha256": "74b07f60633a6678f5723a582ad8e9f572f4d1094c918bf9f5fa7da699cd2516",
+      "bytes": 1114716
+    },
+    "fin": {
+      "path": "/private/tmp/rujira-final-settlement-wasm/wasm32-unknown-unknown/wasm/rujira_fin.wasm",
+      "sha256": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad",
+      "bytes": 1433782
+    }
+  },
+  "strict_test_exit_code": 1,
+  "strict_failed_supported_subcases": 9,
+  "strict_passed_negative_subcases": 4,
+  "strict_runs": 21,
+  "strict_scenarios": [
+    {
+      "scenario": "expired-limits",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000962
+      ],
+      "native_endblock_gas": [
+        3337509
+      ],
+      "native_swap_events": [
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0
+      ],
+      "remaining_queue_entries": [
+        10
+      ],
+      "economic_fingerprint_sha256": "6ffb1dcfdcbe78054c3d2557cba071d398ada07f681aeb96acc6624f74cfce89",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681435,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95621,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000962,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/expired-limits.json.gz",
+      "uncompressed_sha256": "c10918144b86fe40769a5d23a946ef4fcd8cc61bbe67fe9aab254412dd9af781",
+      "gzip_sha256": "b9a68cc9094a4bd0eb52b60ab6f8a706ad49e2b695a3543da051d7e742296996"
+    },
+    {
+      "scenario": "forced-trade-funded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000871
+      ],
+      "native_endblock_gas": [
+        6827135
+      ],
+      "native_swap_events": [
+        8
+      ],
+      "native_trade_withdrawal_events": [
+        4
+      ],
+      "remaining_queue_entries": [
+        46
+      ],
+      "economic_fingerprint_sha256": "f560ccb63bf8e45b3a320f97787471a02cc3a6ce99cce85b9a7bda924e821db0",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681385,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95620,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526664,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777832,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062061,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000871,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/forced-trade-funded.json.gz",
+      "uncompressed_sha256": "0dbea822b5f45d8f8a3e24413d02bf8d1592066555f86a1ddd0732884495b180",
+      "gzip_sha256": "ee81b47678d0abe76b12c780b0b779b15997b6974fa4443db1bf8932b7911313"
+    },
+    {
+      "scenario": "forced-trade-unfunded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000871
+      ],
+      "native_endblock_gas": [
+        3032187
+      ],
+      "native_swap_events": [
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0
+      ],
+      "remaining_queue_entries": [
+        47
+      ],
+      "economic_fingerprint_sha256": "2c343c2307b5082835cf8fa6cb76e8467eb76158b0421259f0e6fea408bb66a8",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681385,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95620,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526664,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777832,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062061,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000871,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/forced-trade-unfunded.json.gz",
+      "uncompressed_sha256": "66b30404d7fbc48d0ec9bd5c0d2d97ca7d6de0f7e6931c7704711b189453fc87",
+      "gzip_sha256": "cf1c16148db2b10e804ee6fad157642d135713a5b3a9e7844d65c7f379e5965b"
+    },
+    {
+      "scenario": "insufficient-escrow",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        751650,
+        751650,
+        751650
+      ],
+      "native_endblock_gas": [
+        2037986,
+        2037986,
+        2037986
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "35d8bd11b4b84f3eb2a8f2e8f6ed9e6170c6ff43fd9fedfe94e55c8b0ef54025",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 591079,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76821,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 751650,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/insufficient-escrow.json.gz",
+      "uncompressed_sha256": "b2b50e12ca4df9bb23e3749fb2e539cffa6b2fb9c40da998db0fe22b5cd732b8",
+      "gzip_sha256": "684adec61f0d30d9ea025cc49091be513901b34924d6a5ed084dbfd6eb20b1a4"
+    },
+    {
+      "scenario": "insufficient-native-capacity",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        944448,
+        944448,
+        944448
+      ],
+      "native_endblock_gas": [
+        2810513,
+        2810513,
+        2810513
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "38b8a14cccdcf0f041f126e484fa3114237c4e7ca85ee4e8d04d4efde90fd920",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 672869,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 83250,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76821,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 944448,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/insufficient-native-capacity.json.gz",
+      "uncompressed_sha256": "d8328ec44d6dd8ed082d321103a2433196be7fe8d2f3dd84a6a1162e83b4e029",
+      "gzip_sha256": "89b8eff204329084d72c810f94b4bbd7d19e68a0fd06d84833cdcfcf3f4846d1"
+    },
+    {
+      "scenario": "intersecting-stable",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        948423,
+        948423,
+        948423
+      ],
+      "native_endblock_gas": [
+        2810705,
+        2810705,
+        2810705
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "aff8c2fedb08d89ebdb321cb56aee6bdab10f9f767e981f0898f36b359ba8989",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 676630,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 82950,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76956,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 948423,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71228,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/intersecting-stable.json.gz",
+      "uncompressed_sha256": "6cce1d3c1a63f6c4cc1be36a222270c8ac1c45e47a1332532d3c487819b67c23",
+      "gzip_sha256": "8aacfe117c92a46ce591dd4f86c5f6fde24bc9e40bf2ff100f7464df851fc199"
+    },
+    {
+      "scenario": "l1-limit-rejected",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        365522,
+        365522,
+        365522
+      ],
+      "native_endblock_gas": [
+        2810507,
+        2810507,
+        2810507
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "1dcc05d610d5d03f31b99ff5243ac3a6b94a1e25ece30c5ad0b8c4081437a81a",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 204951,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76821,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 365522,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/l1-limit-rejected.json.gz",
+      "uncompressed_sha256": "10c9d1992073359cb9cbd65ae96c05fc519476ace764ebc52f492ed810660816",
+      "gzip_sha256": "4cb5cd038f890378248085caf9788e32b866dd71712856ec3b9021509e1776f3"
+    },
+    {
+      "scenario": "raw-funded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000962
+      ],
+      "native_endblock_gas": [
+        5070467
+      ],
+      "native_swap_events": [
+        2
+      ],
+      "native_trade_withdrawal_events": [
+        1
+      ],
+      "remaining_queue_entries": [
+        46
+      ],
+      "economic_fingerprint_sha256": "1a338ff3df8a1c106f29a12429a5c1b3659d3ce5faa67aea2695ded0a4da9c1d",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681435,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95621,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000962,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/raw-funded.json.gz",
+      "uncompressed_sha256": "f8e5a9cee98582c816c14d99525f4ecba737415b483870590bbff54f668017ce",
+      "gzip_sha256": "7e97058ff1b62581c3673b12f18a66fe3a4530dcca19a9ffd11c5c4737724b32"
+    },
+    {
+      "scenario": "raw-unfunded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000962
+      ],
+      "native_endblock_gas": [
+        2810513
+      ],
+      "native_swap_events": [
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0
+      ],
+      "remaining_queue_entries": [
+        47
+      ],
+      "economic_fingerprint_sha256": "880af61fa32da577cf14ef450a1aa8268dca1501970d10a377fd4ca1ac248530",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681435,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95621,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000962,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/raw-unfunded.json.gz",
+      "uncompressed_sha256": "3b7545b61c27d656a1e790e087d954bd44ed3ba3814bd00221f7d52b360fa6d3",
+      "gzip_sha256": "1222c0f64d89d0fde084ecfa038530ce4ad938d0ccf4af74932123023146ef71"
+    },
+    {
+      "scenario": "staged-opaque-refunds",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000942
+      ],
+      "native_endblock_gas": [
+        2398842
+      ],
+      "native_swap_events": [
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0
+      ],
+      "remaining_queue_entries": [
+        10
+      ],
+      "economic_fingerprint_sha256": "4d506e4cc9080b7d4ba7a8aa9713355521f52920b1c6b16b34297c667a10217e",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681427,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95613,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000942,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/staged-opaque-refunds.json.gz",
+      "uncompressed_sha256": "5e6852e134d446940198a92132034815f8aa2c3a33c1df541fa6620299b659cc",
+      "gzip_sha256": "0404078f9bad4d5091e54a6c9864c18b03851fbe754dbcbc2f0b0ace7bbaade7"
+    },
+    {
+      "scenario": "streams-canonical",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000138
+      ],
+      "native_endblock_gas": [
+        5564384
+      ],
+      "native_swap_events": [
+        20
+      ],
+      "native_trade_withdrawal_events": [
+        1
+      ],
+      "remaining_queue_entries": [
+        46
+      ],
+      "economic_fingerprint_sha256": "c098102e5393917a4f5784e16e1b3766fa190463854be610fc6f77709a3adb4f",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 680945,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95610,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526447,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777615,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1061844,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000138,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/streams-canonical.json.gz",
+      "uncompressed_sha256": "166f247e4319075aefa29fab44ca64a6d6cc774af148d5e8fe590faea364db52",
+      "gzip_sha256": "9b5830c663ad37cc12b5bc3dc997d7767c75c77668817c98e426fe546c9b9def"
+    },
+    {
+      "scenario": "streams-ready-canonical",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308800,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000732
+      ],
+      "native_endblock_gas": [
+        6784967
+      ],
+      "native_swap_events": [
+        28
+      ],
+      "native_trade_withdrawal_events": [
+        0
+      ],
+      "remaining_queue_entries": [
+        44
+      ],
+      "economic_fingerprint_sha256": "cbe8335154c255d8b8599d90fac1b533d50e13bce81d630ddb53c284d9da546c",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681080,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95572,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526922,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 778090,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062319,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000732,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/streams-ready-canonical.json.gz",
+      "uncompressed_sha256": "c1987418ad656e29a91a9e97715b717a0ca097ae3e8237ee2751682610adb5bf",
+      "gzip_sha256": "80e2fcd6ffa25d259d357fb263bae1e8c6c8f399f058c48a910372c88caac3ef"
+    },
+    {
+      "scenario": "streams-ready",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 1,
+      "execution_height": 28308800,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000644
+      ],
+      "native_endblock_gas": [
+        6265223
+      ],
+      "native_swap_events": [
+        10
+      ],
+      "native_trade_withdrawal_events": [
+        0
+      ],
+      "remaining_queue_entries": [
+        44
+      ],
+      "economic_fingerprint_sha256": "0e4658ee39320876c0af84c884acfcf24bedeaeaa581cc4028cff74eb81bdc68",
+      "parent_kv_unchanged_verified": false,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681594,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95580,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526239,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777407,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1061636,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000644,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "strict-raw/streams-ready.json.gz",
+      "uncompressed_sha256": "62edabd668ce6e012031deec6c199a9c902967b24406357b144276c1d69cc4d1",
+      "gzip_sha256": "902cc9da95b287ca3b7f0f69ed32be36d47c7e9d377b0efce3b9df23296b8a8a"
+    }
+  ],
+  "safety_test_exit_code": 0,
+  "runs": 39,
+  "fin_fills": 0,
+  "supported_gas_failures": 27,
+  "clean_rejections": 12,
+  "parent_kv_unchanged_verified": true,
+  "scenarios": [
+    {
+      "scenario": "expired-limits",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000962,
+        2000962,
+        2000962
+      ],
+      "native_endblock_gas": [
+        3337509,
+        3337509,
+        3337509
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        10,
+        10,
+        10
+      ],
+      "economic_fingerprint_sha256": "6ffb1dcfdcbe78054c3d2557cba071d398ada07f681aeb96acc6624f74cfce89",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681435,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95621,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000962,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/expired-limits.json.gz",
+      "uncompressed_sha256": "f7af554ed9ae21a8a61d4d66bfb853483f77490ccd4a25aeaebf86a5d003f060",
+      "gzip_sha256": "8247d9fe088bc13750866044daf6f9c7750aebf09362888b2b2e5b6175c5f494"
+    },
+    {
+      "scenario": "forced-trade-funded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000871,
+        2000871,
+        2000871
+      ],
+      "native_endblock_gas": [
+        6827135,
+        6827135,
+        6827135
+      ],
+      "native_swap_events": [
+        8,
+        8,
+        8
+      ],
+      "native_trade_withdrawal_events": [
+        4,
+        4,
+        4
+      ],
+      "remaining_queue_entries": [
+        46,
+        46,
+        46
+      ],
+      "economic_fingerprint_sha256": "f560ccb63bf8e45b3a320f97787471a02cc3a6ce99cce85b9a7bda924e821db0",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681385,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95620,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526664,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777832,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062061,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000871,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/forced-trade-funded.json.gz",
+      "uncompressed_sha256": "8a061cc3e7488305accf6461834f88c1b38eed1c22eae179226138488eef17db",
+      "gzip_sha256": "18c2f942628c5470d47a3bd9c5f3d6107348f4cdef04ff9bdca369cdfe1582e6"
+    },
+    {
+      "scenario": "forced-trade-unfunded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000871,
+        2000871,
+        2000871
+      ],
+      "native_endblock_gas": [
+        3032187,
+        3032187,
+        3032187
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "2c343c2307b5082835cf8fa6cb76e8467eb76158b0421259f0e6fea408bb66a8",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681385,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95620,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526664,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777832,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062061,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000871,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/forced-trade-unfunded.json.gz",
+      "uncompressed_sha256": "1df3b2563647a2ac91b8cf60b99725a0f3b391c446e6f0b3fb02a29bc8fac043",
+      "gzip_sha256": "83e26576ad8f158c28f6b56468c051cd0ae6781462d51adec581726870031d56"
+    },
+    {
+      "scenario": "insufficient-escrow",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        751650,
+        751650,
+        751650
+      ],
+      "native_endblock_gas": [
+        2037986,
+        2037986,
+        2037986
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "35d8bd11b4b84f3eb2a8f2e8f6ed9e6170c6ff43fd9fedfe94e55c8b0ef54025",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 591079,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76821,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 751650,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/insufficient-escrow.json.gz",
+      "uncompressed_sha256": "e718919053cea885e79d2e4dce356f9986f8aa4adcdc2bae2bb825cc2b86c492",
+      "gzip_sha256": "b34d1898156f02bd016cf78dcb1458ede1cd3e52d4fbd1827106606417bb71f0"
+    },
+    {
+      "scenario": "insufficient-native-capacity",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        944448,
+        944448,
+        944448
+      ],
+      "native_endblock_gas": [
+        2810513,
+        2810513,
+        2810513
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "38b8a14cccdcf0f041f126e484fa3114237c4e7ca85ee4e8d04d4efde90fd920",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 672869,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 83250,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76821,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 944448,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/insufficient-native-capacity.json.gz",
+      "uncompressed_sha256": "de360e3dbb152c11d23213349e693e37b7ed630203fd7cb1be22d37f280f49e8",
+      "gzip_sha256": "4958d52aef88f01f690bce4ce107cd4b187871a1c09f7acd778a54d85250f874"
+    },
+    {
+      "scenario": "intersecting-stable",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        948423,
+        948423,
+        948423
+      ],
+      "native_endblock_gas": [
+        2810705,
+        2810705,
+        2810705
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "aff8c2fedb08d89ebdb321cb56aee6bdab10f9f767e981f0898f36b359ba8989",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 676630,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 82950,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76956,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 948423,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71228,
+          "error": null
+        }
+      ],
+      "trace": "raw/intersecting-stable.json.gz",
+      "uncompressed_sha256": "f528f9d5e4f7b0664e8853041ef6666889ff36d2b7364f22e4a86713e5c9e1d5",
+      "gzip_sha256": "f1ae30cb1444ebdb63023043f28785d96a8f71c97c921ac27ce7f79040daa591"
+    },
+    {
+      "scenario": "l1-limit-rejected",
+      "status": "clean_rejection",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        365522,
+        365522,
+        365522
+      ],
+      "native_endblock_gas": [
+        2810507,
+        2810507,
+        2810507
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "1dcc05d610d5d03f31b99ff5243ac3a6b94a1e25ece30c5ad0b8c4081437a81a",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 204951,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "complete_market",
+          "depth": 1,
+          "gas_used": 76821,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 365522,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/l1-limit-rejected.json.gz",
+      "uncompressed_sha256": "a12d57dd9d7717c93b438a7156b3034ed1f433e2624eb0c092cb02adb8b43356",
+      "gzip_sha256": "c8e34c72cc2a6308289465009b48d065f0731c0e5ab46c9aff6df870e3a8f851"
+    },
+    {
+      "scenario": "raw-funded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000962,
+        2000962,
+        2000962
+      ],
+      "native_endblock_gas": [
+        5070467,
+        5070467,
+        5070467
+      ],
+      "native_swap_events": [
+        2,
+        2,
+        2
+      ],
+      "native_trade_withdrawal_events": [
+        1,
+        1,
+        1
+      ],
+      "remaining_queue_entries": [
+        46,
+        46,
+        46
+      ],
+      "economic_fingerprint_sha256": "1a338ff3df8a1c106f29a12429a5c1b3659d3ce5faa67aea2695ded0a4da9c1d",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681435,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95621,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000962,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/raw-funded.json.gz",
+      "uncompressed_sha256": "cfdfa04864fd5e4c9c739750ff7225d1bdbe288c78a6393d7dbbbd70654fdd20",
+      "gzip_sha256": "51a9c8296fe68ddcf3519dee50d0f878c4da2a63fdb2ce86a206a8020f291a0a"
+    },
+    {
+      "scenario": "raw-unfunded",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000962,
+        2000962,
+        2000962
+      ],
+      "native_endblock_gas": [
+        2810513,
+        2810513,
+        2810513
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        47,
+        47,
+        47
+      ],
+      "economic_fingerprint_sha256": "880af61fa32da577cf14ef450a1aa8268dca1501970d10a377fd4ca1ac248530",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681435,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95621,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000962,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/raw-unfunded.json.gz",
+      "uncompressed_sha256": "1230c3393116fe3cf6ddc24241e540496e311bcba8c3d5b7f4ce07994942b8e6",
+      "gzip_sha256": "00c6746a097b5e6b2d848cac543e59dfcdde41644906d3464f76d9587247063a"
+    },
+    {
+      "scenario": "staged-opaque-refunds",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000942,
+        2000942,
+        2000942
+      ],
+      "native_endblock_gas": [
+        2398842,
+        2398842,
+        2398842
+      ],
+      "native_swap_events": [
+        0,
+        0,
+        0
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        10,
+        10,
+        10
+      ],
+      "economic_fingerprint_sha256": "4d506e4cc9080b7d4ba7a8aa9713355521f52920b1c6b16b34297c667a10217e",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681427,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95613,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526695,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777863,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062092,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000942,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/staged-opaque-refunds.json.gz",
+      "uncompressed_sha256": "eb027734dbf1e477bf29cb2a8a67b9508a72fa8e118eea668a9e17af1a1b0320",
+      "gzip_sha256": "5a07a4e82d6687b6298a503f135c01cd71a4bdc0a08e633a15c6e1fcb67e9630"
+    },
+    {
+      "scenario": "streams-canonical",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308740,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000138,
+        2000138,
+        2000138
+      ],
+      "native_endblock_gas": [
+        5564384,
+        5564384,
+        5564384
+      ],
+      "native_swap_events": [
+        20,
+        20,
+        20
+      ],
+      "native_trade_withdrawal_events": [
+        1,
+        1,
+        1
+      ],
+      "remaining_queue_entries": [
+        46,
+        46,
+        46
+      ],
+      "economic_fingerprint_sha256": "c098102e5393917a4f5784e16e1b3766fa190463854be610fc6f77709a3adb4f",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 680945,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95610,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526447,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777615,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1061844,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000138,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/streams-canonical.json.gz",
+      "uncompressed_sha256": "efb528caef2e0254dd422b4acf2f73defd9ceb2f851a71627eabfb5f3e573fd4",
+      "gzip_sha256": "908932e8faff664e745a0e9d5afb2ebd0cb4e6de8aef5d85adda5f50ac45ed9b"
+    },
+    {
+      "scenario": "streams-ready-canonical",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308800,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000732,
+        2000732,
+        2000732
+      ],
+      "native_endblock_gas": [
+        6784967,
+        6784967,
+        6784967
+      ],
+      "native_swap_events": [
+        28,
+        28,
+        28
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        44,
+        44,
+        44
+      ],
+      "economic_fingerprint_sha256": "cbe8335154c255d8b8599d90fac1b533d50e13bce81d630ddb53c284d9da546c",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681080,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95572,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526922,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 778090,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1062319,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000732,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/streams-ready-canonical.json.gz",
+      "uncompressed_sha256": "aba454d7173ac02efb8a7eff8f6336b8d1359d5830fd89e9e15e7f12a94c76bf",
+      "gzip_sha256": "42994e73d8bf6c9565be6a07c20d10b93530aed1cd2ad04cc8ce08fbb22d5d61"
+    },
+    {
+      "scenario": "streams-ready",
+      "status": "scheduler_gas_exhausted_atomic_rollback",
+      "repeats": 3,
+      "execution_height": 28308800,
+      "fin_fills": 0,
+      "scheduled_gas": [
+        2000644,
+        2000644,
+        2000644
+      ],
+      "native_endblock_gas": [
+        6265223,
+        6265223,
+        6265223
+      ],
+      "native_swap_events": [
+        10,
+        10,
+        10
+      ],
+      "native_trade_withdrawal_events": [
+        0,
+        0,
+        0
+      ],
+      "remaining_queue_entries": [
+        44,
+        44,
+        44
+      ],
+      "economic_fingerprint_sha256": "0e4658ee39320876c0af84c884acfcf24bedeaeaa581cc4028cff74eb81bdc68",
+      "parent_kv_unchanged_verified": true,
+      "provider_and_fee_rollback_verified": true,
+      "first_run_wasm_stages": [
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 681594,
+          "error": null
+        },
+        {
+          "kind": "query",
+          "message": "arb_quotes",
+          "depth": 1,
+          "gas_used": 95580,
+          "error": null
+        },
+        {
+          "kind": "execute",
+          "message": "settle_arb",
+          "depth": 2,
+          "gas_used": 117704,
+          "error": null
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 3,
+          "gas_used": 526239,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "reply",
+          "message": null,
+          "depth": 2,
+          "gas_used": 777407,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb_swap",
+          "depth": 1,
+          "gas_used": 1061636,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "execute",
+          "message": "arb",
+          "depth": 0,
+          "gas_used": 2000644,
+          "error": "panic: {wasm contract}"
+        },
+        {
+          "kind": "query",
+          "message": "status",
+          "depth": 0,
+          "gas_used": 71085,
+          "error": null
+        }
+      ],
+      "trace": "raw/streams-ready.json.gz",
+      "uncompressed_sha256": "1a90abc86e757482956d6df3aefd3aac23835cede74f25f8f5b52651a617a6d3",
+      "gzip_sha256": "e8e315597ac4eb5f7549d9148adb92133e1aebb72766bcb1ca975cb8884668e2"
+    }
+  ],
+  "strict_log_raw_sha256": "969181f01cd267f5d79fce35c2f2269e387c02ac0b49caca2a4649677fa1af21",
+  "strict_log_raw_gzip": "strict-run.log.gz"
+}

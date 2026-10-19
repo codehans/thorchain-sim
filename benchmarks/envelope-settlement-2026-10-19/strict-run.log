@@ -1,0 +1,145 @@
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000962}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000962}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000962}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000962}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000871}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000871}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000871}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000871}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000962}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000962}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000644}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000644}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000138}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000138}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000732}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000732}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:948423}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 intersecting-stable repeat0 gas=3759128 scheduled=948423 native=2810705 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:948423}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 intersecting-stable repeat1 gas=3759128 scheduled=948423 native=2810705 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:948423}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 intersecting-stable repeat2 gas=3759128 scheduled=948423 native=2810705 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:751650}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-escrow repeat0 gas=2789636 scheduled=751650 native=2037986 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:751650}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-escrow repeat1 gas=2789636 scheduled=751650 native=2037986 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:751650}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-escrow repeat2 gas=2789636 scheduled=751650 native=2037986 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:944448}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-native-capacity repeat0 gas=3754961 scheduled=944448 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:944448}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-native-capacity repeat1 gas=3754961 scheduled=944448 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:944448}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 insufficient-native-capacity repeat2 gas=3754961 scheduled=944448 native=2810513 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000942}]
+    simulation_envelope_test.go:276: PERFORMANCE LIMIT: supported shape did not fill under2m; jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error:scheduled execution panic: {wasm contract} GasUsed:2000942}]
+    simulation_envelope_test.go:314:
+            Error Trace:    /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:314
+                                        /workspace/sim/mainnet/thornode/app/simulation_envelope_test.go:39
+            Error:          Not equal:
+                            expected: 1
+                            actual  : 0
+            Test:           TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds
+            Messages:       supported state must fill; unset strict gate only to record atomic OOG behavior
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:365522}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 l1-limit-rejected repeat0 gas=3176029 scheduled=365522 native=2810507 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:365522}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 l1-limit-rejected repeat1 gas=3176029 scheduled=365522 native=2810507 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+    simulation_envelope_test.go:243: native result: scheduled=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:365522}]
+    simulation_envelope_test.go:317: SYNTHETIC imported47 l1-limit-rejected repeat2 gas=3176029 scheduled=365522 native=2810507 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+--- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue (14.37s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded (0.70s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded (0.56s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded (0.70s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded (0.79s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits (0.91s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready (1.37s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical (0.88s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical (0.98s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable (1.55s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow (1.98s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity (1.68s)
+    --- FAIL: TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds (0.79s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected (1.48s)
+FAIL
+FAIL    gitlab.com/thorchain/thornode/v3/app    16.079s
+FAIL
