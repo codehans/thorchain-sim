@@ -64,6 +64,7 @@ type simulationEngine struct {
 	types.WasmEngine
 	original types.WasmEngine
 	loaded   map[string]bool
+	created  map[string][]byte
 }
 
 func (e *simulationEngine) ensure(checksum wasmvm.Checksum) error {

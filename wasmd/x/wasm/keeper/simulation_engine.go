@@ -127,6 +127,10 @@ func (e *simulationEngine) StoreCode(code wasmvm.WasmCode, limit uint64) (wasmvm
 	checksum, gas, err := e.WasmEngine.StoreCode(code, limit)
 	if err == nil {
 		e.loaded[string(checksum)] = true
+		if e.created == nil {
+			e.created = map[string][]byte{}
+		}
+		e.created[string(checksum)] = append([]byte(nil), code...)
 	}
 	return checksum, gas, err
 }
@@ -134,6 +138,10 @@ func (e *simulationEngine) StoreCodeUnchecked(code wasmvm.WasmCode) (wasmvm.Chec
 	checksum, err := e.WasmEngine.StoreCodeUnchecked(code)
 	if err == nil {
 		e.loaded[string(checksum)] = true
+		if e.created == nil {
+			e.created = map[string][]byte{}
+		}
+		e.created[string(checksum)] = append([]byte(nil), code...)
 	}
 	return checksum, err
 }

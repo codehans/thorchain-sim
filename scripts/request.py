@@ -12,13 +12,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('request', type=Path)
     parser.add_argument('--height', type=int, required=True)
-    parser.add_argument('--endblock', action='store_true')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--endblock', action='store_true')
+    modes.add_argument('--sequence', action='store_true')
     parser.add_argument('--rpc', default='http://127.0.0.1:26657')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--timeout', type=int, default=180)
     args = parser.parse_args()
     request = json.loads(args.request.read_text())
-    endpoint = '/rujira.sim/v1/endblock' if args.endblock else '/rujira.sim/v1/query'
+    endpoint = '/rujira.sim/v1/sequence' if args.sequence else ('/rujira.sim/v1/endblock' if args.endblock else '/rujira.sim/v1/query')
     params = urllib.parse.urlencode({'path': json.dumps(endpoint),
                                     'data': '0x' + json.dumps(request, separators=(',', ':')).encode().hex(),
                                     'height': str(args.height)})
