@@ -1,5 +1,103 @@
 # Rujira simulation node
 
-A self-contained local fork for read-only simulations against a synced THORChain state. Upstream versions and licenses are recorded in [UPSTREAM.json](UPSTREAM.json). The original checkouts are not used at runtime.
+This independent repository contains two pinned THORNode forks and their matching `x/wasm` sources. It runs local WASM against a contract's existing address and storage, and replays the actual scheduler and native EndBlock queues inside discarded state. Nothing is broadcast by a simulation query.
 
-Local WASM substitution and disposable EndBlock replay are opt-in developer query capabilities; normal consensus execution retains upstream behavior.
+| Profile | Node source | wasmd / wasmvm | Purpose |
+| --- | --- | --- | --- |
+| `mainnet` | `mainnet/thornode`, release `v3.20.3`, `b08d81f7` | `mainnet/wasmd`, `v0.54.0` / `v2.2.1` | Sync current `thorchain-1` and query its state |
+| `develop` | `thornode`, `0cfb286d` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
+
+Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json) and [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json). Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not used. Runtime data, caches and binaries are ignored by Git.
+
+The development source has different consensus behavior from the mainnet release. In particular, a zero-delay schedule is due at `H+1` on mainnet and `H` in the development profile. Their advanced queue and secured-asset implementations also differ. Never run the development binary as a mainnet sync node or treat its forecasts as current-mainnet execution proofs.
+
+## Build and checks
+
+A Go 1.26 toolchain, C toolchain, Python 3.12+, curl and the platform's wasmvm support are required.
+
+```sh
+GOTOOLCHAIN=go1.26.9 make build
+GOTOOLCHAIN=go1.26.9 make test-mainnet test check-upstream
+```
+
+`make build-mainnet` and `make build-develop` build individual profiles. With a populated Go dependency cache, add `GOPROXY=off` to run without module downloads. The node binaries do not need the private THORChain signing library: the unchanged public TSS round constants, threshold helper and public-key conversion helper are copied from each pinned source into `common/tssmeta`. `scripts/public-tss-metadata.py --check [--profile mainnet]` verifies exact source equality. No signer is built or run.
+
+The tests execute real WASM and native queue handlers. They cover two contracts sharing a code ID, address-specific substitution, immutable file contents within a request, missing/invalid files, nested queries, replies, discarded bank/storage changes, a pre-existing swap queue, scheduler failure reporting, actual secured-asset payout and parity with direct native queue execution. Digests of every application KV store must remain unchanged after replay. `make check-upstream` also verifies that the pinned scheduler store, queue engines, swap math, deposit/secured handlers and other critical native sources retain their upstream bytes.
+
+## Prepare and sync a dedicated mainnet node
+
+These scripts default to `.data/mainnet/node`; they never change `HOME` or restore validator/signing keys. The fresh node identity is not a network validator. REST, gRPC and eBifrost listeners are disabled, and simulation RPC binds to loopback.
+
+```sh
+python3 scripts/bootstrap-mainnet.py
+python3 scripts/fetch-snapshot.py --workers 16
+python3 scripts/bootstrap-mainnet.py --snapshot .data/snapshots/HEIGHT_thorchain-1_pruned.tar.gz
+scripts/run-node.sh
+```
+
+Use the exact snapshot path printed by `fetch-snapshot.py`. Downloads resume by verified byte ranges. The downloader selects the latest pruned mainnet snapshot with a published SHA-256 from Liquify, the provider used by the pinned upstream `scripts/test-sync.sh`; it verifies both size and SHA-256 before creating the `.verified` marker. The snapshot listing and checksum are saved alongside the archive. The installer only accepts regular files/directories under `data/` and `wasm/`, rejects traversal and links, skips consensus signing state/WAL, and refuses to overwrite an existing application database. Keep the archive unchanged after verification.
+
+Bootstrap retrieves chunked genesis over HTTPS from the Liquify RPC named in upstream configuration, checks `thorchain-1`, records its SHA-256, and retains a public header at snapshot height plus one. Peer configuration comes from the pinned upstream state-sync peer. It refuses to prepare the node if the public release has changed from `3.20.3`; update the profile before syncing a later release.
+
+The October 19, 2026 snapshot at height `28,305,603` is 32,437,655,579 bytes compressed. Allow space for the archive, temporary ranges and extracted databases. Network transfer can take substantial time.
+
+Once RPC is ready, verify the local committed application hash against the public header for the following block:
+
+```sh
+python3 scripts/verify-node.py --output .data/mainnet/verification.json
+curl -fsS http://127.0.0.1:26657/status
+```
+
+`catching_up: false` means the node has caught up; a successful hash check establishes the checked committed height even while it is catching up. Both commands are read-only. Keep the RPC private: simulation requests deliberately allow selecting local files and injecting arbitrary senders into discarded state.
+
+To stop, interrupt the node process. To choose a different dedicated home, pass `bootstrap-mainnet.py --home /absolute/path` and set `RUJIRA_SIM_HOME` for `run-node.sh`. The wrapper accepts additional native start flags. It does not run the upstream `render-config` command, whose paths target `~/.thornode`.
+
+## Query a local WASM file
+
+```sh
+scripts/query.sh 'thor1CONTRACT:/absolute/path/contract.wasm' '{"config":{}}'
+scripts/query.sh thor1CONTRACT '{"config":{}}' --override 'thor1OTHER:/absolute/path/other.wasm'
+scripts/query.sh 'thor1CONTRACT:%2Fabsolute%2Fpath%2Fcontract.wasm' '{"config":{}}' --height 28305603
+```
+
+Replace the example addresses with existing contracts. A path is optional and may be URL encoded; it must resolve to an absolute local file. Overrides are selected by contract address, so other instances of the same code ID retain their original code. Multiple overrides work across nested smart queries, execution, native submessages, sudo and replies. Existing storage and contract/code metadata are preserved; replacement code must understand that storage schema. Each request reads and validates every override once, then uses an immutable content checksum even if the file changes during execution. The response includes the selected addresses, paths, checksums and compilation gas.
+
+Overrides only exist in the opt-in `/rujira.sim/v1/query` and `/rujira.sim/v1/endblock` ABCI endpoints. A new isolated VM is created per request; its disk cache is separate from the consensus VM. Original code is copied lazily into that VM. Ordinary queries, transaction execution, code-ID lookup, consensus pinning and stored state use the unchanged upstream path. Endpoints reject requests unless the node starts with `--sim-enable`.
+
+## Replay a real EndBlock scenario
+
+Start from [examples/endblock.json](examples/endblock.json). A useful request has this shape:
+
+```json
+{
+  "overrides": ["thor1FIN:/absolute/path/rujira_fin.wasm", "thor1PROVIDER:/absolute/path/rujira_thorchain_arb.wasm"],
+  "schedules": [{"contract":"thor1FIN", "msg":{"arb":{}}}],
+  "after_queries": [{"contract":"thor1PROVIDER", "msg":{"config":{}}}],
+  "balances": ["thor1PROVIDER"],
+  "gas_limit": 100000000
+}
+```
+
+```sh
+scripts/endblock.sh request.json --height 28305603
+scripts/endblock.sh request.json --height 28305603 --repeat 10 > results/repeated.json
+```
+
+Create `results/` before redirecting output. `--repeat` prints one JSON object per run and pins all repetitions to the first selected committed snapshot height. Use the same height, block time and WASM checksums when comparing variants.
+
+The response contains the before/after native queues, emitted events, requested bank balances and after-queries, per-job scheduler gas and failures, total SDK gas, preparation time and execution time. Scheduled failures that upstream logs and swallows are visible in `scheduled[].error`; bounded native diagnostics are also returned. Compilation/preparation time is reported separately from execution. Scheduler gas is added explicitly because each job has its own upstream meter. The native scheduler's per-job ceiling and per-height message limit still apply.
+
+The replay retains the snapshot's real queue. It creates fresh native managers and runs the application module manager's actual EndBlock ordering, including the scheduler, regular queue, advanced queue and later native managers. It never invokes THORChain quote simulation, clears the queue, resets pool depths or sets `CtxSimulationMode`.
+
+Request fields:
+
+- `execution_height`: defaults to committed height plus one. It cannot precede the snapshot height.
+- `block_time`: optional RFC3339 time. Otherwise, the scenario assumes six seconds per advanced height.
+- `executions`: optional contract calls before EndBlock with explicit `contract`, `sender`, `msg` and `funds`. These model selected contract executions, without signed transaction decoding, ante validation or mempool ordering. They run at the selected execution height with transaction context.
+- `schedules`: optional jobs added through the real scheduler keeper. In mainnet, `schedule_height` defaults to the snapshot height, so `After=0` is due the following height. The development profile schedules at the execution height, matching its same-block rule. Existing jobs are preserved and full slots fail normally. The native scheduler fixes the execution sender; omit `sender` and `funds` here.
+- `after_queries` and `balances`: observations of discarded final state.
+- `gas_limit`: defaults to 100 million SDK gas, maximum one billion. At most 16 override specs and a 1 MiB request body are accepted.
+
+This is a deterministic EndBlock scenario against a committed snapshot, not a reconstruction of an entire historical block. It does not run BeginBlock, replay signed transactions, predict future mempool entries or reproduce future validator decisions. Results establish what the pinned native handlers do for the supplied state and injected actions. Production execution guarantees need their own state coverage and protocol argument.
+
+For development-profile scenarios, set `RUJIRA_SIM_PROFILE=develop` and point `RUJIRA_SIM_HOME` at an independently prepared development home. Never share a running node's database between profiles. `scripts/import-pinned.sh` can export a separate pristine development baseline for reviewing local fork changes.
