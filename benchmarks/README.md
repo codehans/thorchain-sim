@@ -1,6 +1,6 @@
 # Actual WASM replay measurements
 
-The latest matched 15-scenario core report is [owned-admission-2026-10-19](owned-admission-2026-10-19/README.md), with both pinned native profiles, exact artifact hashes and complete compressed responses. The preceding [continuation](continuation-2026-10-19/README.md) and [receipt](receipt-2026-10-19/README.md) reports preserve their own comparisons.
+The latest paired-callback 15-scenario core report is [final-settlement-2026-10-19](final-settlement-2026-10-19/README.md), compared strictly against [reserve-cap](reserve-cap-2026-10-19/README.md). The preceding [owned-admission report](owned-admission-2026-10-19/README.md) remains recorded, with both pinned native profiles, exact artifact hashes and complete compressed responses. The preceding [continuation](continuation-2026-10-19/README.md) and [receipt](receipt-2026-10-19/README.md) reports preserve their own comparisons.
 
 Broader coverage remains constrained: the [13-case raw 47 synthetic live-shaped envelope](envelope-2026-10-19/REPORT.md) records zero fills and gas exhaustion in 27 supported-shape repetitions, with 12 clean rejection controls. The [actual full-state live-book report](../examples/live-book-28308739/README.md) separately records the genuine WASM halt, explicitly hypothetical setup, real-book scheduler exhaustion and expensive native queries. Passing the small funded corpus does not establish production feasibility.
 

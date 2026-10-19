@@ -1,0 +1,15 @@
+{
+  "balances": [
+    {
+      "denom": "btc-btc",
+      "amount": "11620705"
+    },
+    {
+      "denom": "rune",
+      "amount": "863900637420"
+    }
+  ],
+  "pagination": {
+    "total": "2"
+  }
+}

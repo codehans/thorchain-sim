@@ -1,0 +1,3767 @@
+{
+  "scope": "Paired settlement callbacks from immutable staged source /private/tmp/rujira-final-settlement-index; native core synthetic fixture only. Both profiles;15 cases,2 repeats except3-height lifecycle. Strict accepted-outcome parity versus reserve-cap FIN +6b9 actor. Real native policy/cost failures remain explicit.",
+  "profiles": {
+    "mainnet": {
+      "artifacts": {
+        "before_arb": {
+          "sha256": "95ddfbbb856e878d79bf282d918d5a727ff9121d78e7b9412596dcb71237ba29",
+          "bytes": 1106390
+        },
+        "after_arb": {
+          "sha256": "74b07f60633a6678f5723a582ad8e9f572f4d1094c918bf9f5fa7da699cd2516",
+          "bytes": 1114716
+        },
+        "before_fin": {
+          "sha256": "d48fe0dddbb0dc65c4a0c7318fba609d3fd46b9636cb2f4b3fdfde2ef1601eae",
+          "bytes": 1362608
+        },
+        "after_fin": {
+          "sha256": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad",
+          "bytes": 1433782
+        }
+      },
+      "scenarios": [
+        {
+          "scenario": "budget-rejected",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.budget-rejected.json.gz",
+          "before_scheduled_gas": 1148018,
+          "after_scheduled_gas": 1073938,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1073938,
+                  "headroom_to_2000000": 926062,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1073938,
+                  "headroom_to_2000000": 926062,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "disjoint-budget",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.disjoint-budget.json.gz",
+          "before_scheduled_gas": 2505815,
+          "after_scheduled_gas": 2286390,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1075168,
+                  "headroom_to_2000000": 924832,
+                  "error": ""
+                },
+                {
+                  "gas": 1211222,
+                  "headroom_to_2000000": 788778,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1075168,
+                  "headroom_to_2000000": 924832,
+                  "error": ""
+                },
+                {
+                  "gas": 1211222,
+                  "headroom_to_2000000": 788778,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "disjoint",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.disjoint.json.gz",
+          "before_scheduled_gas": 2302301,
+          "after_scheduled_gas": 2117012,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 988741,
+                  "headroom_to_2000000": 1011259,
+                  "error": ""
+                },
+                {
+                  "gas": 1128271,
+                  "headroom_to_2000000": 871729,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 988741,
+                  "headroom_to_2000000": 1011259,
+                  "error": ""
+                },
+                {
+                  "gas": 1128271,
+                  "headroom_to_2000000": 871729,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "empty",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.empty.json.gz",
+          "before_scheduled_gas": 1034628,
+          "after_scheduled_gas": 979203,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 979203,
+                  "headroom_to_2000000": 1020797,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 979203,
+                  "headroom_to_2000000": 1020797,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "failing-tail",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.failing-tail.json.gz",
+          "before_scheduled_gas": 1153319,
+          "after_scheduled_gas": 1077982,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1077982,
+                  "headroom_to_2000000": 922018,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1077982,
+                  "headroom_to_2000000": 922018,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "legacy-rejected",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.legacy-rejected.json.gz",
+          "before_scheduled_gas": 267093,
+          "after_scheduled_gas": 268239,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 268239,
+                  "headroom_to_2000000": 1731761,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 268239,
+                  "headroom_to_2000000": 1731761,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "lifecycle",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.lifecycle.json.gz",
+          "before_scheduled_gas": 2098595,
+          "after_scheduled_gas": 1985279,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 979203,
+                  "headroom_to_2000000": 1020797,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 101,
+              "execution_height": 102,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 102,
+                  "claimed_pools": [],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 102,
+              "execution_height": 103,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1006076,
+                  "headroom_to_2000000": 993924,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1900000001"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "875000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "290270399"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10022123944"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 103,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "live-budget-rejected",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.live-budget-rejected.json.gz",
+          "before_scheduled_gas": 1591017,
+          "after_scheduled_gas": 1441246,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 50,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1441246,
+                  "headroom_to_2000000": 558754,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 50,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1441246,
+                  "headroom_to_2000000": 558754,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "live-empty",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.live-empty.json.gz",
+          "before_scheduled_gas": 1034628,
+          "after_scheduled_gas": 979203,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 979203,
+                  "headroom_to_2000000": 1020797,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 979203,
+                  "headroom_to_2000000": 1020797,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "live-queued49",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.live-queued49.json.gz",
+          "before_scheduled_gas": 1580023,
+          "after_scheduled_gas": 1431937,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 49,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1431937,
+                  "headroom_to_2000000": 568063,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 49,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1431937,
+                  "headroom_to_2000000": 568063,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "prior-after-budget",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.prior-after-budget.json.gz",
+          "before_scheduled_gas": 1866265,
+          "after_scheduled_gas": 1789242,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1127294,
+                  "headroom_to_2000000": 872706,
+                  "error": ""
+                },
+                {
+                  "gas": 661948,
+                  "headroom_to_2000000": 1338052,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "437500000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "8176489685"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10092691816"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1127294,
+                  "headroom_to_2000000": 872706,
+                  "error": ""
+                },
+                {
+                  "gas": 661948,
+                  "headroom_to_2000000": 1338052,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "437500000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "8176489685"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10092691816"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "priority-after-budget",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.priority-after-budget.json.gz",
+          "before_scheduled_gas": 458608,
+          "after_scheduled_gas": 459753,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 459753,
+                  "headroom_to_2000000": 1540247,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 459753,
+                  "headroom_to_2000000": 1540247,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "queued-nine",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.queued-nine.json.gz",
+          "before_scheduled_gas": 1137110,
+          "after_scheduled_gas": 1064907,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1064907,
+                  "headroom_to_2000000": 935093,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1064907,
+                  "headroom_to_2000000": 935093,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "queued-one",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.queued-one.json.gz",
+          "before_scheduled_gas": 1048565,
+          "after_scheduled_gas": 991549,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 991549,
+                  "headroom_to_2000000": 1008451,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 991549,
+                  "headroom_to_2000000": 1008451,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "shared-pool",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/mainnet.shared-pool.json.gz",
+          "before_scheduled_gas": 1371463,
+          "after_scheduled_gas": 1316980,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 980081,
+                  "headroom_to_2000000": 1019919,
+                  "error": ""
+                },
+                {
+                  "gas": 336899,
+                  "headroom_to_2000000": 1663101,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 980081,
+                  "headroom_to_2000000": 1019919,
+                  "error": ""
+                },
+                {
+                  "gas": 336899,
+                  "headroom_to_2000000": 1663101,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "develop": {
+      "artifacts": {
+        "before_arb": {
+          "sha256": "95ddfbbb856e878d79bf282d918d5a727ff9121d78e7b9412596dcb71237ba29",
+          "bytes": 1106390
+        },
+        "after_arb": {
+          "sha256": "74b07f60633a6678f5723a582ad8e9f572f4d1094c918bf9f5fa7da699cd2516",
+          "bytes": 1114716
+        },
+        "before_fin": {
+          "sha256": "d48fe0dddbb0dc65c4a0c7318fba609d3fd46b9636cb2f4b3fdfde2ef1601eae",
+          "bytes": 1362608
+        },
+        "after_fin": {
+          "sha256": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad",
+          "bytes": 1433782
+        }
+      },
+      "scenarios": [
+        {
+          "scenario": "budget-rejected",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.budget-rejected.json.gz",
+          "before_scheduled_gas": 1151497,
+          "after_scheduled_gas": 1076360,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1076360,
+                  "headroom_to_2000000": 923640,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1076360,
+                  "headroom_to_2000000": 923640,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "disjoint-budget",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.disjoint-budget.json.gz",
+          "before_scheduled_gas": 2512802,
+          "after_scheduled_gas": 2291252,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1077593,
+                  "headroom_to_2000000": 922407,
+                  "error": ""
+                },
+                {
+                  "gas": 1213659,
+                  "headroom_to_2000000": 786341,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1077593,
+                  "headroom_to_2000000": 922407,
+                  "error": ""
+                },
+                {
+                  "gas": 1213659,
+                  "headroom_to_2000000": 786341,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "disjoint",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.disjoint.json.gz",
+          "before_scheduled_gas": 2309147,
+          "after_scheduled_gas": 2121773,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 991114,
+                  "headroom_to_2000000": 1008886,
+                  "error": ""
+                },
+                {
+                  "gas": 1130659,
+                  "headroom_to_2000000": 869341,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 991114,
+                  "headroom_to_2000000": 1008886,
+                  "error": ""
+                },
+                {
+                  "gas": 1130659,
+                  "headroom_to_2000000": 869341,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 2,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "451976799"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10024767443"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC",
+                    "ETH.ETH"
+                  ],
+                  "pending_hedges": 2,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "empty",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.empty.json.gz",
+          "before_scheduled_gas": 1038028,
+          "after_scheduled_gas": 981568,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 981568,
+                  "headroom_to_2000000": 1018432,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 981568,
+                  "headroom_to_2000000": 1018432,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "failing-tail",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.failing-tail.json.gz",
+          "before_scheduled_gas": 1156800,
+          "after_scheduled_gas": 1080404,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1080404,
+                  "headroom_to_2000000": 919596,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1080404,
+                  "headroom_to_2000000": 919596,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "legacy-rejected",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.legacy-rejected.json.gz",
+          "before_scheduled_gas": 267197,
+          "after_scheduled_gas": 268344,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 268344,
+                  "headroom_to_2000000": 1731656,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 268344,
+                  "headroom_to_2000000": 1731656,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "lifecycle",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.lifecycle.json.gz",
+          "before_scheduled_gas": 2105459,
+          "after_scheduled_gas": 1990074,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 981568,
+                  "headroom_to_2000000": 1018432,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 101,
+              "execution_height": 102,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1008506,
+                  "headroom_to_2000000": 991494,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1900000001"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "875000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "290270399"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10022123944"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 102,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 102,
+              "execution_height": 103,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1900000001"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "875000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "290270399"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10022123944"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 103,
+                  "claimed_pools": [],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "live-budget-rejected",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.live-budget-rejected.json.gz",
+          "before_scheduled_gas": 1594809,
+          "after_scheduled_gas": 1443891,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 50,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1443891,
+                  "headroom_to_2000000": 556109,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 50,
+              "native_queue_after": 1,
+              "scheduled_jobs": [
+                {
+                  "gas": 1443891,
+                  "headroom_to_2000000": 556109,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "live-empty",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.live-empty.json.gz",
+          "before_scheduled_gas": 1038028,
+          "after_scheduled_gas": 981568,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 981568,
+                  "headroom_to_2000000": 1018432,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 981568,
+                  "headroom_to_2000000": 1018432,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "live-queued49",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.live-queued49.json.gz",
+          "before_scheduled_gas": 1583806,
+          "after_scheduled_gas": 1434577,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 49,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1434577,
+                  "headroom_to_2000000": 565423,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 49,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1434577,
+                  "headroom_to_2000000": 565423,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "prior-after-budget",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.prior-after-budget.json.gz",
+          "before_scheduled_gas": 1870021,
+          "after_scheduled_gas": 1791942,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1129721,
+                  "headroom_to_2000000": 870279,
+                  "error": ""
+                },
+                {
+                  "gas": 662221,
+                  "headroom_to_2000000": 1337779,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "437500000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "8176489685"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10092691816"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1129721,
+                  "headroom_to_2000000": 870279,
+                  "error": ""
+                },
+                {
+                  "gas": 662221,
+                  "headroom_to_2000000": 1337779,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "437500000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "8176489685"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "eth-eth",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10092691816"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "priority-after-budget",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.priority-after-budget.json.gz",
+          "before_scheduled_gas": 458796,
+          "after_scheduled_gas": 459943,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 459943,
+                  "headroom_to_2000000": 1540057,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 10,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 459943,
+                  "headroom_to_2000000": 1540057,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 0,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10000000000"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [],
+                  "pending_hedges": 0,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "queued-nine",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.queued-nine.json.gz",
+          "before_scheduled_gas": 1140582,
+          "after_scheduled_gas": 1067324,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1067324,
+                  "headroom_to_2000000": 932676,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 9,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 1067324,
+                  "headroom_to_2000000": 932676,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "queued-one",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.queued-one.json.gz",
+          "before_scheduled_gas": 1051974,
+          "after_scheduled_gas": 993921,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 993921,
+                  "headroom_to_2000000": 1006079,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 1,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 993921,
+                  "headroom_to_2000000": 1006079,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "scenario": "shared-pool",
+          "matched_outcome": "identical",
+          "before_raw": "../reserve-cap-2026-10-19/raw/develop.shared-pool.json.gz",
+          "before_scheduled_gas": 1374981,
+          "after_scheduled_gas": 1319465,
+          "runs": [
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 982446,
+                  "headroom_to_2000000": 1017554,
+                  "error": ""
+                },
+                {
+                  "gas": 337019,
+                  "headroom_to_2000000": 1662981,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            },
+            {
+              "snapshot_height": 100,
+              "execution_height": 101,
+              "native_queue_before": 0,
+              "native_queue_after": 0,
+              "scheduled_jobs": [
+                {
+                  "gas": 982446,
+                  "headroom_to_2000000": 1017554,
+                  "error": ""
+                },
+                {
+                  "gas": 337019,
+                  "headroom_to_2000000": 1662981,
+                  "error": ""
+                }
+              ],
+              "arb_fills": 1,
+              "balances": {
+                "thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy": [
+                  {
+                    "denom": "rune",
+                    "amount": "1000000000"
+                  }
+                ],
+                "thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "375000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "222175070"
+                  }
+                ],
+                "thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq": [
+                  {
+                    "denom": "btc-btc",
+                    "amount": "10000000000"
+                  },
+                  {
+                    "denom": "rune",
+                    "amount": "10012345203"
+                  }
+                ]
+              },
+              "actor_status": [
+                {
+                  "height": 101,
+                  "claimed_pools": [
+                    "BTC.BTC"
+                  ],
+                  "pending_hedges": 1,
+                  "paused": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "source_files": {
+    "mainnet/thornode/app/simulation_rujira_test.go": "cac97d88fcb6d5d0bb8675dc8796fb411c0bb60da25065cf01655054b64c015c",
+    "thornode/app/simulation_rujira_test.go": "9ec88a57bf9c5ac00ebb8b4221a0ab7b2fc332d2fcfca892968ce0ea2402e863"
+  },
+  "files": {
+    "raw/mainnet.budget-rejected.json.gz": {
+      "sha256": "8908f65cb6867efac51140245ebe9f81dba6bba34e1ef4f8a48d882398cb9fb5",
+      "raw_sha256": "c58888f50c614aea6cae77e70c064dca3810f1a2cc009b8602d79e1467b354d6",
+      "raw_bytes": 290346
+    },
+    "raw/mainnet.disjoint-budget.json.gz": {
+      "sha256": "47eb2ed75ea9db6b39c2764efeb319a74ca7cb287a0bc52cc17ebd31ef505e6e",
+      "raw_sha256": "c0a1e5cf636cbebbc433b9e6576fc1d83e035680a27c29ae98d3739e37a70883",
+      "raw_bytes": 366793
+    },
+    "raw/mainnet.disjoint.json.gz": {
+      "sha256": "e14c449dbf3dc3738b85a8420809400e27c6ff6b3b1e6d26be064d5a48b59a9c",
+      "raw_sha256": "3ccb57e713ad614fc56d0ea81b2ed892ccdc13420523a4581575dae597f17040",
+      "raw_bytes": 191839
+    },
+    "raw/mainnet.empty.json.gz": {
+      "sha256": "b61933d927fb080cc86ffcd8d0a2207a2cd0e5d4a86d8449f54000f234beebf6",
+      "raw_sha256": "4539acc40493dc96e3181a915c36b4aade4bd6ca46bb85f4530f2ff4b09051f2",
+      "raw_bytes": 104607
+    },
+    "raw/mainnet.failing-tail.json.gz": {
+      "sha256": "b5ab957a9db36504f6c050d8fa7a981c56af489fe5ee978af1f07fc063c7d8e2",
+      "raw_sha256": "2242272ff382216d3a581a4d90eb729f5feabdd63f3409b8dbfaa5405e885714",
+      "raw_bytes": 229133
+    },
+    "raw/mainnet.legacy-rejected.json.gz": {
+      "sha256": "a67ca33fb0f6ed6fd220da82c57de3177b4e103fc7550ec57fd4ec9fbf681a82",
+      "raw_sha256": "c1d3fc533dfa55870681404eee3c95fa2e49d6eadfe266463305864cd2ab914e",
+      "raw_bytes": 45561
+    },
+    "raw/mainnet.lifecycle.json.gz": {
+      "sha256": "3c4f88a62752d20ef27f5d6ee013c925723603fbfef8d630c3ef858bb6176b84",
+      "raw_sha256": "8a6bfc39652b38e0556740a84863ea2f048feb4ca6bca813a788f8f41c2247b0",
+      "raw_bytes": 117927
+    },
+    "raw/mainnet.live-budget-rejected.json.gz": {
+      "sha256": "b2bcc6e8fe9a83665a7ff7d2c6cbfae1c5329e6c51d5fd39d9498a54ab66d9fc",
+      "raw_sha256": "0a8d0d71449b6006e6b389445198932f5eab7970306862c634fe336b6f3a78fa",
+      "raw_bytes": 1091668
+    },
+    "raw/mainnet.live-empty.json.gz": {
+      "sha256": "1f0f006c71b2bc65d03e11df49ed849fb9be35095995e4e064b5b01f38cbf6ad",
+      "raw_sha256": "2f7beca2495b9da2ede22cdcaec2b1e84c0553b172f1c817dbb7408cc9f19dd5",
+      "raw_bytes": 104607
+    },
+    "raw/mainnet.live-queued49.json.gz": {
+      "sha256": "75e41dd1b28c8bfdedae1277eba5309168c05c0f319d5d8f233484fbc1283981",
+      "raw_sha256": "aae302d621f4b41af35005f215a47ffb8fdd051bcde38972d886fdac628649c5",
+      "raw_bytes": 1086295
+    },
+    "raw/mainnet.prior-after-budget.json.gz": {
+      "sha256": "1dbbf932dc979ea0455202d2e093bdbf182aae7cc77b293372ebcd1b94c45748",
+      "raw_sha256": "6f7c46f22af5d7352a1c009cc0084284a96667d6c4f685236717169d8ba9836a",
+      "raw_bytes": 338999
+    },
+    "raw/mainnet.priority-after-budget.json.gz": {
+      "sha256": "0cabae665f57136b11571757f89c0478b429246c7378f48798661f4f155d1c3d",
+      "raw_sha256": "3a94c7450d80c4f3c0a91f7af9e01708c2e95c456d6a40599041c87a46cba0b8",
+      "raw_bytes": 252150
+    },
+    "raw/mainnet.queued-nine.json.gz": {
+      "sha256": "f44e55a6897d83af8bbad1442ecf246535456694cb1006ca5a2b13689724da9d",
+      "raw_sha256": "ef708ddfedd0b46b93d2e5112fcf6916912b90e401e3c2c6b97ac5e6c2e9f8ab",
+      "raw_bytes": 284979
+    },
+    "raw/mainnet.queued-one.json.gz": {
+      "sha256": "5234c464d1826b6a9be12da988ebd49e0e800e6345c9467a7421d8b56661b321",
+      "raw_sha256": "42d0ba9ccfe3be04f79d647d15cb0230d4205f942f31a7e5d28cba14d00adde4",
+      "raw_bytes": 124699
+    },
+    "raw/mainnet.shared-pool.json.gz": {
+      "sha256": "2e4eeb1c86d4373897c028403dd81f7970f11b4d9aed0635125bc32d11e8572d",
+      "raw_sha256": "3e95b8e9b76c8b9033050d5bbbe0691957be800b17c11e6ca9c6db72e1a97c52",
+      "raw_bytes": 124431
+    },
+    "raw/develop.budget-rejected.json.gz": {
+      "sha256": "dce1c1d28a2640b918c00dfd6aafcdfda68dde22a845cae87b3c9dedf8c8d807",
+      "raw_sha256": "5083c55b94e07d0da1d9ad7571a903222a127282984256157a8066b1b4fccde6",
+      "raw_bytes": 292664
+    },
+    "raw/develop.disjoint-budget.json.gz": {
+      "sha256": "9054e503a163296490dc5e0fe62cb7e60347143b3c7b55a3a39a46331fd588cb",
+      "raw_sha256": "4fed84eccced8ef50e7843f4605dbfff68818617d2e5bfe9cfcbfb92370a03f6",
+      "raw_bytes": 369115
+    },
+    "raw/develop.disjoint.json.gz": {
+      "sha256": "5ef4fb5b431a745c1727bf2e31cbc09ee9724959c9983511d9497beebc5b5488",
+      "raw_sha256": "b2c376fce569d45ba24c21369ca0556a05ee6987af8cd799683921d4daad04a9",
+      "raw_bytes": 192401
+    },
+    "raw/develop.empty.json.gz": {
+      "sha256": "b070e9b849a0062286b36c4e384e3e80905f68cb5fa3fa8bc66f98e28e222998",
+      "raw_sha256": "bad378ee91d23657e842680f319fccbc6226c5348444378343e6a91f3e9ef826",
+      "raw_bytes": 104945
+    },
+    "raw/develop.failing-tail.json.gz": {
+      "sha256": "9dc00083ad92b95d1a56d16e8e03a2ec91faf2a93e13c3d2fcc0d1e7f45e0fb3",
+      "raw_sha256": "33b69d6eeb219f85bb910609ea916b9996bbd56545c724f6a576e8a91dbcbf3c",
+      "raw_bytes": 232135
+    },
+    "raw/develop.legacy-rejected.json.gz": {
+      "sha256": "c2e651d86691474a00cd185d8ea620fd2081fc52dfb2119eda7158d48e2642c0",
+      "raw_sha256": "29e156f9cdccdd9a35163eb86f88e9f9a00d1b42b3ce0a057421c5f321fdca88",
+      "raw_bytes": 45857
+    },
+    "raw/develop.lifecycle.json.gz": {
+      "sha256": "5700220d5bfee8397aec9b7cca3b9be8ff4fe88ae3c193b0ffd1c9eda72cc8fa",
+      "raw_sha256": "9d8665f84795f3919c388097a93b0fe0c3362d9c024a84185a86777004718849",
+      "raw_bytes": 118237
+    },
+    "raw/develop.live-budget-rejected.json.gz": {
+      "sha256": "7d2b4af55640cf23efc38b184a1cae7b071359009b4cfbfdc66d17142a1dc086",
+      "raw_sha256": "944b4697af01bfe0fa0a1b62344dcbcd506be292d269807ecf5fe4e383f2cd9c",
+      "raw_bytes": 1102786
+    },
+    "raw/develop.live-empty.json.gz": {
+      "sha256": "ae683dae72764ed46ed4a08cc27aef45fa5353f0d466f9c175c9632b2320d1b4",
+      "raw_sha256": "5411b7a92ad18e8ce2bc12206cc628ef6209cb47f9f7c10424c05c039874dae9",
+      "raw_bytes": 104945
+    },
+    "raw/develop.live-queued49.json.gz": {
+      "sha256": "92592db1f97dab4653dee9015939326a0818d02497730def03de1260a2bba165",
+      "raw_sha256": "b1f6ab51b8060f13690eb4e267ba7766f46ffb1d3d997f4a129ad2563bba4d7a",
+      "raw_bytes": 1097412
+    },
+    "raw/develop.prior-after-budget.json.gz": {
+      "sha256": "506a069a4bf76e17ecf6113b7829a2d0b5e171042ab79963f1f99bdd39065db0",
+      "raw_sha256": "5d5d7feb7102f2eadac355aa22cd123b62477cbd0b071e51c2476d7cfabc5032",
+      "raw_bytes": 341428
+    },
+    "raw/develop.priority-after-budget.json.gz": {
+      "sha256": "a1214176fa63db2db1f6d3c64f07b2e3b3dbf164daf744ea6ee7d9c859f523f6",
+      "raw_sha256": "c11dc0cd1e5a9cdefea16ae79a9c9b8272ec9c157932e815fc2432dbb98b0ab3",
+      "raw_bytes": 254543
+    },
+    "raw/develop.queued-nine.json.gz": {
+      "sha256": "27eaff5245ec7c7e14022798dd6942c1cff03a8a5fa3414c422406bfcd218d0e",
+      "raw_sha256": "a51159420e8a17936fd3977ae90610de121c8460753aabc3689c19a02246a766",
+      "raw_bytes": 287297
+    },
+    "raw/develop.queued-one.json.gz": {
+      "sha256": "c2bdfc2a3b4704c0731cf3b53dd24eb63d1ef1bcb96866c2edaa570123114d20",
+      "raw_sha256": "eeb209e91a0852008d38664ffaf2a1ff5c14e1ac6fb10e4df723b5c86fc2ea52",
+      "raw_bytes": 125258
+    },
+    "raw/develop.shared-pool.json.gz": {
+      "sha256": "1537c5831cc94167bc90961e693c36dd6c7b081711b7a81eed50c805e4383c2f",
+      "raw_sha256": "261fb486112e063ba2671317930d4a1164c8a3280c6923affb24a0a0d08799cd",
+      "raw_bytes": 124769
+    }
+  }
+}

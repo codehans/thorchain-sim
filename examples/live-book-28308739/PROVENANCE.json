@@ -21,6 +21,14 @@
     "reserve_cap_fin": {
       "source_commit": "a94875e6",
       "sha256": "d48fe0dddbb0dc65c4a0c7318fba609d3fd46b9636cb2f4b3fdfde2ef1601eae"
+    },
+    "final_settlement_fin": {
+      "source": "immutable staged tree /private/tmp/rujira-final-settlement-index",
+      "sha256": "36e4b124b9a09dff8b557d67657aca07bc0c340316997b8cd8f60cdefd5f5bad"
+    },
+    "final_settlement_actor": {
+      "source": "same immutable staged tree",
+      "sha256": "74b07f60633a6678f5723a582ad8e9f572f4d1094c918bf9f5fa7da699cd2516"
     }
   },
   "native_state_parent_recheck": {
@@ -55,8 +63,8 @@
       "bytes": 3763
     },
     "README.md": {
-      "sha256": "3bf5b09ddb4b1356ac0a9b78a75f0ab7ad749c67fe7793b2346ef6898f5d4852",
-      "bytes": 5000
+      "sha256": "d2ba067ab08508cfc952cca79e32308f07fe77fd88cf9ec3724e240b2e5aafd7",
+      "bytes": 5802
     },
     "raw/btc-source-after.json": {
       "sha256": "5379e87b755c215ab9588e4d334d7079fe710a5b919282b43fe7cb4e72f8f6e2",
@@ -138,6 +146,70 @@
       "sha256": "31ba40884529f0d92eea20a5cdee01dcc019a4a7c73714f210fe7b18ae134e57",
       "bytes": 196
     },
+    "raw/final-settlement/btc-source-parent-after.json": {
+      "sha256": "5379e87b755c215ab9588e4d334d7079fe710a5b919282b43fe7cb4e72f8f6e2",
+      "bytes": 191
+    },
+    "raw/final-settlement/created-contract-parent-stderr.txt": {
+      "sha256": "563dfbc2846c9c7515860e35a76bc2099259f86b430531dd9b511e81c844e4d7",
+      "bytes": 182
+    },
+    "raw/final-settlement/created-contract-parent-stdout.json": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "raw/final-settlement/fin-config-parent-after.json": {
+      "sha256": "b6717d8c1e6bf3ed206d160800c7fe27732bed4a1ad347c2ac1a19e17757e8e6",
+      "bytes": 356
+    },
+    "raw/final-settlement/fin-config-parent-before.json": {
+      "sha256": "ff18dbc5fb4714d761735dc87c1f65fa6ca047f5b0f2f63947a6c1f6daba6d57",
+      "bytes": 480
+    },
+    "raw/final-settlement/fin-parent-after.json": {
+      "sha256": "31ba40884529f0d92eea20a5cdee01dcc019a4a7c73714f210fe7b18ae134e57",
+      "bytes": 196
+    },
+    "raw/final-settlement/halted-request.json": {
+      "sha256": "3c1cb4f0267ef6477595ae00ae1d3df817a8774044682a7df2bbb013c5e9bc8d",
+      "bytes": 3000
+    },
+    "raw/final-settlement/halted-stderr.txt": {
+      "sha256": "9c2a0c451bd4a014f9a1b7bd77e42d97a2ccca15bfc564bcb7d0e7d81cbd15e2",
+      "bytes": 117
+    },
+    "raw/final-settlement/halted-stdout.json": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "raw/final-settlement/old-provider-parent-after.json": {
+      "sha256": "cc28ab006394038d55e6d6313eaea2b3dc83502b6c8b03c09af696cf5f201e7b",
+      "bytes": 762
+    },
+    "raw/final-settlement/quote-request.json": {
+      "sha256": "3dd61b7d16c0848f7daafe64b5f44564c1b075bb3cd107ddf491c31e72a2fca2",
+      "bytes": 3944
+    },
+    "raw/final-settlement/quote-result.json.gz": {
+      "sha256": "7de2d54bab68d8d954ff704c0830c081c7bd91cd8b2d2e62bff14e3f44b9de5a",
+      "bytes": 13015
+    },
+    "raw/final-settlement/repeated.json.gz": {
+      "sha256": "28a8cbb7f39651b4834efba6a36bbe82e0f7a63e03e0caaa5f085763013db554",
+      "bytes": 19174
+    },
+    "raw/final-settlement/request.json": {
+      "sha256": "381196cf46f3faa9d150208e4ee1c0b1868c2b8410d4aaa89e39ea87076723bd",
+      "bytes": 3303
+    },
+    "raw/final-settlement/result.json.gz": {
+      "sha256": "271fe4e3ad4c8b751612f910dda7a4099f9f083db76bf3e35aa26677d4db284c",
+      "bytes": 19175
+    },
+    "raw/final-settlement/rune-source-parent-after.json": {
+      "sha256": "4c7ee903ec2abcb759ae9105e3609aabb18c4e819bcd8542ca71823cd4798137",
+      "bytes": 130
+    },
     "raw/fresh-6b9a9660/quote-request.json": {
       "sha256": "8044a35fb48eb891d3d297c5c9116dc9905729d4aa35dd93f9652b8c3bc81b49",
       "bytes": 3940
@@ -213,6 +285,38 @@
     "raw/rune-source-before.json": {
       "sha256": "4c7ee903ec2abcb759ae9105e3609aabb18c4e819bcd8542ca71823cd4798137",
       "bytes": 130
+    }
+  },
+  "final_settlement_parent_recheck": {
+    "rune-source": {
+      "unchanged": true
+    },
+    "btc-source": {
+      "unchanged": true
+    },
+    "fin": {
+      "unchanged": true
+    },
+    "old-provider": {
+      "unchanged": true
+    },
+    "fin_config": {
+      "unchanged": true
+    },
+    "queue": {
+      "unchanged": true,
+      "sha256": "093dc2035c261b7c8303998119eb7934f630531b26f8fc6bda5eb9c89dc31387"
+    },
+    "pools": {
+      "unchanged": true,
+      "sha256": "c4033686f599f8cb6ad08491eff2e9b43aff93a2aa675d39188fc209d9d7d051"
+    },
+    "asgard": {
+      "unchanged": true,
+      "sha256": "80d2ea163225c87c423dbd614d878b0565384cbaa71500fd5166a04d6ba74e64"
+    },
+    "new_actor_absent": {
+      "confirmed": true
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "data": {
+    "denoms": [
+      "rune",
+      "btc-btc"
+    ],
+    "oracles": [
+      "RUNE",
+      "BTC"
+    ],
+    "market_makers": [
+      "thor1n5a08r0zvmqca39ka2tgwlkjy9ugalutk7fjpzptfppqcccnat2ska5t4g"
+    ],
+    "commits": [],
+    "tick": 6,
+    "range_delta": "0.001",
+    "range_min": "1000",
+    "fee_taker": "0.0015",
+    "fee_maker": "0.00075",
+    "fee_range": "0.00025",
+    "fee_address": "thor1gm8q2gr25nzzsxzdp2mpja4hyvyhjlr4s6krcsgv2y953uu0js3qhwpus7"
+  }
+}
