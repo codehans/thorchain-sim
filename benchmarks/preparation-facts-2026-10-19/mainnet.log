@@ -1,0 +1,5 @@
+=== RUN   TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges
+    simulation_preparation_facts_test.go:90: prepared available-pool Rune=10000000000; completed=11000000000; unchanged Asgard Rune=11000000000; queue/mimir/supply guards unchanged
+--- PASS: TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges (0.06s)
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/app	1.691s
