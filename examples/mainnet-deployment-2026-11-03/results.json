@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-11-03T12:12:39.417492+00:00",
+  "chain_id": "thorchain-1",
+  "deployment": {
+    "name": "THORChain",
+    "app_name": "thornode",
+    "version": "3.21.0",
+    "git_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+    "build_tags": "mainnet",
+    "go_version": "go version go1.26.9 linux/amd64",
+    "cosmos_sdk_version": "v0.53.0"
+  },
+  "deployment_metadata_source": "https://gateway.liquify.com/chain/thorchain_api/cosmos/base/tendermint/v1beta1/node_info",
+  "source_archive": "https://gitlab.com/api/v4/projects/thorchain%2Fthornode/repository/archive.tar.gz?sha=31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+  "published_tag_commit": "909528f18d62dea894cddd7461d58f1b003371e7",
+  "snapshot": {
+    "block_height": 28499119,
+    "display_name": "28499119_thorchain-1_pruned.tar.gz",
+    "sha256": "55dc3aa1131db4bd4739ed309285400c92318b4c41110401b3c8689fb8041931",
+    "size_bytes": 33788668070,
+    "created_at": "2026-11-02T13:37:15+00:00"
+  },
+  "native_first_block": {
+    "height": 28499120,
+    "all_block_results_equal": true,
+    "transaction_results": 11,
+    "endblock_events": 116,
+    "app_hash_base64": "GW+6IHp43+Azxt9R9WHXR5/v1/OOdyDs8P49zKpaljw="
+  },
+  "sync_observation": {
+    "height": 28499503,
+    "block_time": "2026-11-02T07:45:06.040594873Z",
+    "catching_up": true
+  },
+  "tests": {
+    "tests.log": {
+      "leaf_passes": 68,
+      "failures": 0,
+      "skips": 0
+    },
+    "prepared-tests.log": {
+      "leaf_passes": 13,
+      "failures": 0,
+      "skips": 0,
+      "max_job_gas": 1544514
+    }
+  },
+  "artifacts": {
+    "rujira_thorchain_swap.wasm": "8a9ee7d2cd63222c914b1e40f12ad5976f932b7fdcdb8b062e1795837c73bb67",
+    "rujira_thorchain_arb.wasm": "4b6773158870ab813d019b7fc536cb1cf138d8be597c427f055beaede6a54951",
+    "rujira_fin.wasm": "99acc4940e0dcca80adc5f6c4cbed8b56015fae637a14f1d56e469a90f141f1f"
+  },
+  "limitation": "The restored node is still catching up. Full-state arbitrage replay is pending current committed state. Imported-queue controls have synthetic funding and FIN opportunities."
+}
