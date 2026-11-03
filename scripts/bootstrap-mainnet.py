@@ -54,7 +54,7 @@ def main():
         raise SystemExit("Use a dedicated simulator home; ~/.thornode is never modified")
     binary = ROOT / "bin" / "thornode-sim-mainnet"
     version = read_json(API + "/thorchain/version")
-    if version["current"] != "3.20.3":
+    if version["current"] != "3.21.0":
         raise SystemExit(f"Mainnet is now {version['current']}; update the release profile before syncing")
     if not (home / "config" / "config.toml").exists():
         subprocess.run([str(binary), "init", "rujira-sim", "--chain-id", "thorchain-1", "--home", str(home)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

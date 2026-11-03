@@ -2,33 +2,33 @@
   "profile": "mainnet",
   "thornode": {
     "repository": "https://gitlab.com/thorchain/thornode",
-    "tag": "v3.20.3",
-    "commit": "b08d81f79275093b0fcb753e0d68ff1c16c51cb8",
+    "tag": "v3.21.0",
+    "commit": "4fe4e93ce02737daccd1b36255d36e83f953d74b",
     "license": "thornode/LICENSE",
     "import": "git archive; excludes uncommitted changes"
   },
   "wasmd": {
     "repository": "https://github.com/CosmWasm/wasmd",
-    "version": "v0.54.0",
-    "commit": "04cb6e5408cc54c27247b0b327dfa99769d5103c",
-    "module_sum": "h1:/txsBehV1xnAi46H1xwuuY6D4NySujBy+wa5+ryItS8=",
+    "version": "v0.54.10",
+    "commit": "e501190b32b433563cfd5b1159b218e35fdb72cf",
+    "module_sum": "h1:oBimGq6b0huSdJJdjSBeKxBaNV/vi3ynUboSAOaD0c8=",
     "license": "wasmd/LICENSE",
     "import": "verified Go module cache"
   },
   "runtime": {
     "go": "1.26.0",
     "toolchain": "go1.26.9",
-    "wasmvm": "v2.2.1",
+    "wasmvm": "v2.2.9",
     "cosmos_sdk": "v0.53.0",
     "cometbft": "v0.38.21"
   },
   "network": {
     "chain_id": "thorchain-1",
-    "release_version": "3.20.3",
-    "consensus_upgrade": "3.20.0",
-    "checked_utc": "2026-10-19",
+    "release_version": "3.21.0",
+    "consensus_upgrade": "3.21.0",
+    "checked_utc": "2026-11-03",
     "version_source": "https://gateway.liquify.com/chain/thorchain_api/thorchain/version",
-    "tag_source": "https://gitlab.com/api/v4/projects/thorchain%2Fthornode/repository/tags/v3.20.3"
+    "tag_source": "https://gitlab.com/api/v4/projects/thorchain%2Fthornode/repository/tags/v3.21.0"
   },
   "local_only_changes": [
     "opt-in disposable simulation query endpoints and CLI",

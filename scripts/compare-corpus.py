@@ -62,7 +62,7 @@ def main():
                      "before_sequence_endblock_ms": round(sum(r["execution_nanos"] for r in before)/1e6,3) if sequence else None,
                      "after_sequence_endblock_ms": round(sum(r["execution_nanos"] for r in after)/1e6,3) if sequence else None,
                      "before_errors": errors(a), "after_errors": errors(b)})
-    report = {"profile": "mainnet v3.20.3 b08d81f79275093b0fcb753e0d68ff1c16c51cb8" if args.profile == "mainnet" else "develop 0cfb286dda9ebe202cae378a51347806cfe2e088",
+    report = {"profile": "mainnet v3.21.0 4fe4e93ce02737daccd1b36255d36e83f953d74b" if args.profile == "mainnet" else "develop 0cfb286dda9ebe202cae378a51347806cfe2e088",
               "fixture": "app/simulation_rujira_test.go; synthetic funded native state, actual FIN and arb WASM, actual release scheduler and both swap queues",
               "timing": "Median excluding the first request. Execution includes native EndBlock; preparation/override compilation is separately measured. Timings are machine-dependent; SDK gas is deterministic.",
               "artifacts": {label: {"sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "bytes": path.stat().st_size} for label, path in (("before_arb", args.before_wasm), ("after_arb", args.after_wasm), ("before_fin", args.before_fin_wasm or args.fin_wasm), ("after_fin", args.fin_wasm))},

@@ -93,6 +93,14 @@ func (e *simulationEngine) Pin(checksum wasmvm.Checksum) error {
 	}
 	return e.WasmEngine.Pin(checksum)
 }
+func (e *simulationEngine) SyncPinnedCodes(checksums []wasmvm.Checksum) error {
+	for _, checksum := range checksums {
+		if err := e.ensure(checksum); err != nil {
+			return err
+		}
+	}
+	return e.WasmEngine.SyncPinnedCodes(checksums)
+}
 
 // SimulationCallTrace reports inclusive SDK gas for a real keeper entry point.
 // Nested calls overlap their parents and must not be summed as disjoint costs.
