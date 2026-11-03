@@ -2,6 +2,7 @@ import importlib.util
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location("sync_upgrade", Path(__file__).with_name("sync-mainnet-upgrade.py"))
 sync = importlib.util.module_from_spec(spec)
@@ -9,6 +10,15 @@ spec.loader.exec_module(sync)
 
 
 class UpgradeTests(unittest.TestCase):
+    def test_replacement_requires_actual_mainnet_build_setting(self):
+        for tags in ["mainnet", "mainnet,netgo"]:
+            with patch.object(sync.subprocess, "check_output", return_value="\tbuild\t-tags=" + tags + "\n"):
+                sync.require_mainnet_build(Path("candidate"))
+        for info in ["", "\tbuild\t-tags=mocknet\n", "\tbuild\t-tags=notmainnet\n"]:
+            with patch.object(sync.subprocess, "check_output", return_value=info):
+                with self.assertRaisesRegex(RuntimeError, "lacks mainnet"):
+                    sync.require_mainnet_build(Path("candidate"))
+
     def test_upgrade_requires_exact_marker_and_boundary(self):
         height = 28366100
         marker = {"name": "3.21.0", "height": height}

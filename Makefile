@@ -12,7 +12,7 @@ build-develop:
 	cd thornode && $(GO) build $(GOFLAGS) -trimpath -ldflags '$(DEVELOP_LDFLAGS)' -o ../bin/thornode-sim ./cmd/thornode
 build-mainnet:
 	mkdir -p bin
-	cd mainnet/thornode && $(GO) build $(GOFLAGS) -trimpath -ldflags '$(MAINNET_LDFLAGS)' -o ../../bin/thornode-sim-mainnet ./cmd/thornode
+	cd mainnet/thornode && $(GO) build $(GOFLAGS) -tags mainnet -trimpath -ldflags '$(MAINNET_LDFLAGS)' -o ../../bin/thornode-sim-mainnet ./cmd/thornode
 
 test:
 	python3 scripts/public-tss-metadata.py --check
@@ -20,7 +20,7 @@ test:
 	cd thornode && $(GO) test $(GOFLAGS) -ldflags '$(DEVELOP_LDFLAGS)' github.com/CosmWasm/wasmd/x/wasm/keeper -run '^TestSimulation' -count=1
 test-mainnet:
 	python3 scripts/public-tss-metadata.py --profile mainnet --check
-	cd mainnet/thornode && $(GO) test $(GOFLAGS) -ldflags '$(MAINNET_LDFLAGS)' ./app ./cmd/thornode github.com/CosmWasm/wasmd/x/wasm/keeper -run '^TestSimulation' -count=1
+	cd mainnet/thornode && $(GO) test $(GOFLAGS) -tags mainnet -ldflags '$(MAINNET_LDFLAGS)' ./app ./cmd/thornode github.com/CosmWasm/wasmd/x/wasm/keeper -run '^TestSimulation' -count=1
 
 check-upstream:
 	python3 scripts/public-tss-metadata.py --check

@@ -11,6 +11,13 @@ Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json) and [mainnet
 
 The mainnet 3.21.0 profile uses the release's actual scheduler, queue and secured-asset implementations. A zero-delay schedule is due at `H`, as on the development profile; historical mainnet 3.20.3 used `H+1`. The development fork remains separately pinned and is not the mainnet sync binary.
 
+Mainnet builds and tests require `-tags mainnet`: this selects the release's
+mainnet store migrations and scheduled migrations. A default untagged build
+selects no-op upgrade migrations and cannot sync across the 3.21 boundary,
+even though ordinary simulation fixtures pass. The mainnet Makefile targets
+set this flag explicitly, and the upgrade controller checks the replacement's
+actual embedded Go build settings before stopping the old process.
+
 ## Build and checks
 
 A Go 1.26 toolchain, C toolchain, Python 3.12+, curl and the platform's wasmvm support are required.
@@ -70,11 +77,13 @@ The controller writes `.data/mainnet/upgrade-progress.json`. `ready_for_replay`
 requires the 3.21.0 app, completed sync, and a recent block timestamp.
 `needs_attention` reports an unexpected node exit instead of skipping a height
 or bypassing an upgrade. Logs remain under `.data/mainnet/`.
+After an authorized node repair/restart, `--current-pid PID` resumes monitoring
+the dedicated 3.21 process without replacing or restarting it again.
 
 The release port retains the disposable simulation hooks and unchanged public
 TSS adapters. All critical native source bytes, including upgrade/migration
 handlers, match the tagged release. The 2026-11-03 check passes 55 selected
-native simulation/artifact cases and both upgrade-controller tests with the
+native simulation/artifact cases and all three upgrade-controller tests with the
 final FIN, arb and market-swap artifacts. The restored 13 imported-queue controls
 also pass in both direct and prepared modes. With `RUJIRA_PREPARED_FACTS=1`, the
 3.21 same-height cohort settles all nine supported cases and rejects the other
