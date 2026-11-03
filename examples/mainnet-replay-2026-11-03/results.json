@@ -1,0 +1,300 @@
+{
+  "snapshot_height": 28516840,
+  "ready_observation": {
+    "release": "3.21.0",
+    "catching_up": false,
+    "height": 28516840,
+    "block_time": "2026-11-03T13:32:22.116056679Z",
+    "observed_utc": "2026-11-03T13:32:30.511689+00:00"
+  },
+  "native_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+  "artifacts": {
+    "fin": "99acc4940e0dcca80adc5f6c4cbed8b56015fae637a14f1d56e469a90f141f1f",
+    "thorchain_arb": "4b6773158870ab813d019b7fc536cb1cf138d8be597c427f055beaede6a54951",
+    "thorchain_swap": "8a9ee7d2cd63222c914b1e40f12ad5976f932b7fdcdb8b062e1795837c73bb67"
+  },
+  "current_fin": {
+    "address": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+    "code_id": 196,
+    "creator": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+    "admin": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+    "label": "rujira-fin:rune:btc-btc",
+    "created": {
+      "block_height": 24595050,
+      "tx_index": 5840478
+    }
+  },
+  "current_fin_version": {
+    "contract": "rujira-fin",
+    "version": "2.2.2"
+  },
+  "current_fin_code": {
+    "code_id": 196,
+    "creator": "thor1hmfsqvr4cyh02z6le3wej0v4y7l605zlxjw022",
+    "checksum": "5CC7E1368AEE0E5A7877502CA6A090CA7AA4DFB10CAF3453AADCD035E1F2E071",
+    "instantiate_permission": {
+      "permission": "Everybody"
+    }
+  },
+  "native_queue_entries": 172,
+  "configured_queue_limit": 128,
+  "policy": {
+    "WASMDEPLOYENABLED": 1,
+    "HALTWASMGLOBAL": 0,
+    "WASMPERMISSIONLESS": null,
+    "HALTBTCCHAIN": 1,
+    "HALTBTCTRADING": 1,
+    "ENABLEADVSWAPQUEUE": 1,
+    "ADVSWAPQUEUERAPIDSWAPMAX": 3,
+    "MINSWAPSPERBLOCK": 50,
+    "WASMARBSLIPMINBPS": 0
+  },
+  "policy_overrides": [],
+  "parent_observations_unchanged": true,
+  "parent_response_sha256": {
+    "asgard": "a6487cc6e8be1649cc5bad3e6b8ba8e8db39e8f816d2c8321e0be9eccbb5342b",
+    "balance_0": "270643e376792d9d468e88bcb8601b2951a00d342352f4e12544c19e6b448247",
+    "balance_1": "534d73b19f2ea412d181b6d898cdc312d7b164bc381858d4527d6a434862b304",
+    "balance_2": "534d73b19f2ea412d181b6d898cdc312d7b164bc381858d4527d6a434862b304",
+    "balance_3": "bd7cda76d639c0395cd9cdb0517392d87ec540d27fdcb4930a3986aa3fd94cf2",
+    "balance_4": "b1b717aec2c8f4522b42e767a6a890c97cf9869ad85559a69a1024fc9caec4a6",
+    "balance_5": "16737c52560bf10ac84b0935e33610a9048260557f0f347152d837e4ac99540e",
+    "balance_6": "f9125150f5b47c4f74a9c88242110c7b74ba54c6ffd271f72733d3966707b87c",
+    "fin_code": "39b1fdf8851908f2dc8017069bc792d9154c53eab3b67182cec1bca3782b4d69",
+    "fin_contract": "bf3a55ff0192fcfb10a219f5c51b473619c450898cf5133ba8053496d4fe54dc",
+    "fin_raw_config": "cbe3fcdad1ea405c0f354491073ea5fbe50e45b158b41a7c989519dda42aa04d",
+    "fin_raw_contract_info": "fd4193d8284c17552d535cf73d578f76228a742708358a1db927b4929d35b929",
+    "mimirs": "5f4395c276a934afae14be1783b021b741ade79f7f444855204725791440b4a1",
+    "pools": "3aa6839b90cbd3feef40bc6d9e469f792d0c8f31a57d8bf2f228b39305011131",
+    "queue": "beea130552f7e75890bc2ef4641bcc330099f0c4ec3e2a9b3be4a7f900c81ab8"
+  },
+  "objectives": {
+    "total_rujira_surplus": {
+      "classification": "bounded_queue_rejection",
+      "deterministic_repeats": 2,
+      "determinism_exclusions": [
+        "diagnostics",
+        "prepare_nanos",
+        "execution_nanos"
+      ],
+      "steps": [
+        {
+          "height": 28516841,
+          "preparation_gas": 9316197,
+          "total_gas": 29160648,
+          "native_gas": 28464132,
+          "scheduled_gas": 696516,
+          "jobs": [
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 0
+                }
+              },
+              "gas_used": 465800,
+              "error": "Generic error: prepared queue bound: execute wasm contract failed"
+            },
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 1
+                }
+              },
+              "gas_used": 31346,
+              "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+            },
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 2
+                }
+              },
+              "gas_used": 31346,
+              "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+            },
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 3
+                }
+              },
+              "gas_used": 31346,
+              "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+            },
+            {
+              "sender": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+              "msg": {
+                "arb": {
+                  "objective": "total_rujira_surplus",
+                  "prepared": 1
+                }
+              },
+              "gas_used": 136678,
+              "error": null
+            }
+          ],
+          "queue_before": 172,
+          "queue_after": 172,
+          "queue_unchanged": true,
+          "queue_and_balances_match_baseline": true,
+          "actor_status": {
+            "height": 28516841,
+            "claimed_pools": [],
+            "pending_hedges": 0,
+            "paused": false
+          },
+          "native_swap_events": 0,
+          "arb_fee_delta": 0,
+          "fin_fee_delta": 0
+        },
+        {
+          "height": 28516842,
+          "preparation_gas": 3315468,
+          "total_gas": 28110660,
+          "native_gas": 28110660,
+          "scheduled_gas": 0,
+          "jobs": [],
+          "queue_before": 172,
+          "queue_after": 172,
+          "queue_unchanged": true,
+          "queue_and_balances_match_baseline": true,
+          "actor_status": {
+            "height": 28516842,
+            "claimed_pools": [],
+            "pending_hedges": 0,
+            "paused": false
+          },
+          "native_swap_events": 0,
+          "arb_fee_delta": 0,
+          "fin_fee_delta": 0
+        }
+      ]
+    },
+    "fin_surplus": {
+      "classification": "bounded_queue_rejection",
+      "deterministic_repeats": 2,
+      "determinism_exclusions": [
+        "diagnostics",
+        "prepare_nanos",
+        "execution_nanos"
+      ],
+      "steps": [
+        {
+          "height": 28516841,
+          "preparation_gas": 9316197,
+          "total_gas": 29160283,
+          "native_gas": 28463772,
+          "scheduled_gas": 696511,
+          "jobs": [
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 0
+                }
+              },
+              "gas_used": 465800,
+              "error": "Generic error: prepared queue bound: execute wasm contract failed"
+            },
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 1
+                }
+              },
+              "gas_used": 31346,
+              "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+            },
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 2
+                }
+              },
+              "gas_used": 31346,
+              "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+            },
+            {
+              "sender": "thor15e32cj4gss820e5xj29kgzp0aassdk0dkggm9m79klkesyl57lzqphs5f9",
+              "msg": {
+                "fact_chunk": {
+                  "seed": "eyJpZCI6MSwiZmluIjoidGhvcjFxcXFsM3R1Z2p1d25zbGZnZjlhOXpmcWVueXduMmg4enk5djAyNXZoMzM5OHh0enBhcWNzeDVheHlsIiwiZGVub21zIjpbInJ1bmUiLCJidGMtYnRjIl0sImNyZWF0ZWQiOjI4NTE2ODQxLCJhZnRlciI6MCwiY29uZmlnX2hhc2giOiI1YVU0OUFNUU5EM3ovTjk5RXBnNTZHTmFxZTNqeHZLS3lBM3JTNWdTR3g0PSIsImZpbl9oYXNoIjoiZnNQZXlrV2s4WjkyVDI1aVdkMElPbmFEWHhuYWVHOXFmaE1LWWlNaXJTUT0ifQ==",
+                  "index": 3
+                }
+              },
+              "gas_used": 31346,
+              "error": "type: rujira_thorchain_arb::prepared::Facts; key: [61, 72, 62, 5F, 70, 72, 65, 70, 61, 72, 65, 64, 5F, 66, 61, 63, 74, 73] not found: execute wasm contract failed"
+            },
+            {
+              "sender": "thor1qqql3tugjuwnslfgf9a9zfqenywn2h8zy9v025vh3398xtzpaqcsx5axyl",
+              "msg": {
+                "arb": {
+                  "objective": "fin_surplus",
+                  "prepared": 1
+                }
+              },
+              "gas_used": 136673,
+              "error": null
+            }
+          ],
+          "queue_before": 172,
+          "queue_after": 172,
+          "queue_unchanged": true,
+          "queue_and_balances_match_baseline": true,
+          "actor_status": {
+            "height": 28516841,
+            "claimed_pools": [],
+            "pending_hedges": 0,
+            "paused": false
+          },
+          "native_swap_events": 0,
+          "arb_fee_delta": 0,
+          "fin_fee_delta": 0
+        },
+        {
+          "height": 28516842,
+          "preparation_gas": 3315468,
+          "total_gas": 28110660,
+          "native_gas": 28110660,
+          "scheduled_gas": 0,
+          "jobs": [],
+          "queue_before": 172,
+          "queue_after": 172,
+          "queue_unchanged": true,
+          "queue_and_balances_match_baseline": true,
+          "actor_status": {
+            "height": 28516842,
+            "claimed_pools": [],
+            "pending_hedges": 0,
+            "paused": false
+          },
+          "native_swap_events": 0,
+          "arb_fee_delta": 0,
+          "fin_fee_delta": 0
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "No successful quote, FIN fill or actor hedge was produced.",
+    "Queue admission refused before supported-shape or quote-size evaluation; no liquidity or successful-trade performance claim follows.",
+    "BTC chain/trading halts were preserved, and would still require native-policy compliance even if queue admission were possible.",
+    "Only FIN and thorchain-arb were uploaded in this replay. The market-swap artifact checksum was confirmed; its upload gate was covered by earlier native tests.",
+    "Selected privileged preparation and unsigned funding assumptions occur only in discarded state; this is not signed transaction or full future block reconstruction.",
+    "Consecutive native EndBlocks run without intervening BeginBlocks or future user transactions.",
+    "Parent invariance compares all captured metadata, raw contract records, Mimir, full queue, all pools, Asgard backing and selected balances; it is not an exhaustive raw KV export."
+  ]
+}
