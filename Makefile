@@ -1,7 +1,7 @@
 GO ?= go
 GOFLAGS ?=
 DEVELOP_COMMIT := 0cfb286dda9ebe202cae378a51347806cfe2e088
-MAINNET_COMMIT := 4fe4e93ce02737daccd1b36255d36e83f953d74b
+MAINNET_COMMIT := 31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5
 DEVELOP_LDFLAGS := -X gitlab.com/thorchain/thornode/v3/constants.Version=3.20.0 -X gitlab.com/thorchain/thornode/v3/constants.GitCommit=$(DEVELOP_COMMIT) -X github.com/cosmos/cosmos-sdk/version.Name=RujiraSim -X github.com/cosmos/cosmos-sdk/version.AppName=thornode-sim -X github.com/cosmos/cosmos-sdk/version.Version=3.20.0 -X github.com/cosmos/cosmos-sdk/version.Commit=$(DEVELOP_COMMIT)
 MAINNET_LDFLAGS := -X gitlab.com/thorchain/thornode/v3/constants.Version=3.21.0 -X gitlab.com/thorchain/thornode/v3/constants.GitCommit=$(MAINNET_COMMIT) -X github.com/cosmos/cosmos-sdk/version.Name=RujiraSim -X github.com/cosmos/cosmos-sdk/version.AppName=thornode-sim-mainnet -X github.com/cosmos/cosmos-sdk/version.Version=3.21.0 -X github.com/cosmos/cosmos-sdk/version.Commit=$(MAINNET_COMMIT)
 

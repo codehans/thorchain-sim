@@ -2,10 +2,15 @@
   "profile": "mainnet",
   "thornode": {
     "repository": "https://gitlab.com/thorchain/thornode",
-    "tag": "v3.21.0",
-    "commit": "4fe4e93ce02737daccd1b36255d36e83f953d74b",
+    "commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
     "license": "thornode/LICENSE",
-    "import": "git archive; excludes uncommitted changes"
+    "import": "GitLab repository archive of deployed commit",
+    "release": "3.21.0",
+    "published_tag": "v3.21.0",
+    "published_tag_commit": "909528f18d62dea894cddd7461d58f1b003371e7",
+    "selection": "deployed binary application_version.git_commit",
+    "source": "https://gateway.liquify.com/chain/thorchain_api/cosmos/base/tendermint/v1beta1/node_info",
+    "metadata_checked_utc": "2026-11-03"
   },
   "wasmd": {
     "repository": "https://github.com/CosmWasm/wasmd",

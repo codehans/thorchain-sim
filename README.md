@@ -4,12 +4,21 @@ This independent repository contains two pinned THORNode forks and their matchin
 
 | Profile | Node source | wasmd / wasmvm | Purpose |
 | --- | --- | --- | --- |
-| `mainnet` | `mainnet/thornode`, release `v3.21.0`, `4fe4e93c` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
+| `mainnet` | `mainnet/thornode`, deployed `3.21.0`, `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
 | `develop` | `thornode`, `0cfb286d` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
 
 Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json) and [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json). Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not used. Runtime data, caches and binaries are ignored by Git.
 
 The mainnet 3.21.0 profile uses the release's actual scheduler, queue and secured-asset implementations. A zero-delay schedule is due at `H`, as on the development profile; historical mainnet 3.20.3 used `H+1`. The development fork remains separately pinned and is not the mainnet sync binary.
+
+The mainnet pin comes from the public node's
+[`application_version.git_commit`](https://gateway.liquify.com/chain/thorchain_api/cosmos/base/tendermint/v1beta1/node_info),
+not just its version string. The deployed `31bc1ae3` and published `v3.21.0`
+tag `909528f1` both report 3.21.0 but differ in consensus code. In particular,
+the deployed queue persists `SwapState.intermediate_rune`; omitting that field
+changes state hashes when queue rows are rewritten. `mainnet/UPSTREAM.json`
+records both revisions, and source parity covers the deployed queue schema
+and generated codec as well as execution handlers.
 
 Mainnet builds and tests require `-tags mainnet`: this selects the release's
 mainnet store migrations and scheduled migrations. A default untagged build
@@ -80,18 +89,13 @@ or bypassing an upgrade. Logs remain under `.data/mainnet/`.
 After an authorized node repair/restart, `--current-pid PID` resumes monitoring
 the dedicated 3.21 process without replacing or restarting it again.
 
-The release port retains the disposable simulation hooks and unchanged public
-TSS adapters. All critical native source bytes, including upgrade/migration
-handlers, match the tagged release. The 2026-11-03 check passes 55 selected
-native simulation/artifact cases and all three upgrade-controller tests with the
-final FIN, arb and market-swap artifacts. The restored 13 imported-queue controls
-also pass in both direct and prepared modes. With `RUJIRA_PREPARED_FACTS=1`, the
-3.21 same-height cohort settles all nine supported cases and rejects the other
-four; its largest job consumes 1,543,454 gas against the 2,000,000 per-job cap.
-The direct single-job path still exhausts that cap on supported cases and is
-checked only for atomic rollback. These fixtures are explicitly synthetic,
-including their funding and FIN opportunities; complete mainnet-state replay
-follows after the existing node finishes syncing.
+The deployed-source profile retains disposable simulation hooks and unchanged
+public TSS adapters. Critical native sources, including the queue codec and
+upgrade/migration handlers, match the deployed commit. The
+[2026-11-03 deployment record](examples/mainnet-deployment-2026-11-03/README.md)
+records the exact build, successful native sync beyond the restored snapshot,
+and final-artifact checks. Synthetic queue fixtures use declared funding and
+FIN opportunities; they are separate from the pending complete-state replay.
 
 The October 19, 2026 snapshot at height `28,305,603` is 32,437,655,579 bytes compressed. Allow space for the archive, temporary ranges and extracted databases. Network transfer can take substantial time.
 
