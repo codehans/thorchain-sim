@@ -1,0 +1,66 @@
+{
+  "steps": [
+    {
+      "balances": [
+        "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "thor1prh3ue5nd4he254eyg3vq4lxvzed65afp9prv9qvdl2cwfq6xcnqah3aet"
+      ],
+      "block_time": "2026-11-03T21:26:30.934029984Z",
+      "gas_limit": 1000000000,
+      "overrides": [
+        "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf:@FORWARDER_WASM@"
+      ],
+      "schedules": [
+        {
+          "contract": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "msg": {
+            "reflect_msg": {
+              "msgs": [
+                {
+                  "wasm": {
+                    "execute": {
+                      "contract_addr": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+                      "funds": [
+                        {
+                          "amount": "2500000000",
+                          "denom": "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t"
+                        }
+                      ],
+                      "msg": "eyJzd2FwIjp7Im1pbl9yZXR1cm4iOiIzMTU0MyJ9fQ=="
+                    }
+                  }
+                },
+                {
+                  "any": {
+                    "type_url": "/types.MsgDeposit",
+                    "value": "ChwKEQoDQlRDEgNCVEMaA0JUQzABEgUzMTU0MxgIEn09OlRST04tVVNEVC1UUjdOSFFKRUtRWEdUQ0k4UThaWTRQTDhPVFNaR0pMSjZUOnRob3IxZzdjcWdxMzg5cTczOGpyd254aHVhaDB1ODZ0MnB3bnJ1dnNkcTcwbDd5dDZlZ2o2cTlqcTRrZmVxZjoyNTAwMDAwMDAxLzEvMRogR7AEAicoPRPIbpmvzt38PpagumPjINB5//EXrKJaAWQ="
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "sudos": [
+        {
+          "contract": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "msg": {
+            "update_config": {
+              "market_makers": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "balances": [
+        "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "thor1prh3ue5nd4he254eyg3vq4lxvzed65afp9prv9qvdl2cwfq6xcnqah3aet"
+      ],
+      "block_time": "2026-11-03T21:26:37.365462051Z",
+      "gas_limit": 1000000000
+    }
+  ]
+}

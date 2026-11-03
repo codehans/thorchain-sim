@@ -1,0 +1,14 @@
+[package]
+name = "endblock-opportunity-forwarder"
+version = "0.0.0"
+edition = "2021"
+[workspace]
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+cosmwasm-std = { version = "=2.2.2", features = ["cosmwasm_2_0"] }
+serde = { version = "1", features = ["derive"] }
+[profile.release]
+lto = true
+opt-level = "s"
+overflow-checks = true

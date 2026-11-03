@@ -1,0 +1,87 @@
+{
+  "build_identity_limitation": "A fresh Rust 1.81 / Binaryen 123 -Oz build reproduces the local artifact checksum, not deployed code 208. Both deployed code and the fresh build reproduce the same first-stage refusal on the retained crank scenario. Byte identity is not established.",
+  "chain": "thorchain-1",
+  "classification": "algorithmic_queue_coverage_failure_with_profitable_counterfactual",
+  "code_sha256": {
+    "deployed_arb": "9cc13e78a5d7b9e3f644f2ea5688cbb941d676c8422cb220a9e82ab01c84d16e",
+    "diagnostic_forwarder": "b409d9ac90dd7b9453b57d55460e3328cc54cf2961e782ca5f58f038e4ea4523",
+    "fin": "99acc4940e0dcca80adc5f6c4cbed8b56015fae637a14f1d56e469a90f141f1f",
+    "fresh_local_arb": "80311d713d0a290f91cbd483ae55cbf6475c484aa834904a4aaef47b29e59e81",
+    "swap": "8a9ee7d2cd63222c914b1e40f12ad5976f932b7fdcdb8b062e1795837c73bb67"
+  },
+  "contracts": {
+    "arb": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+    "fin": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+    "swap": "thor1prh3ue5nd4he254eyg3vq4lxvzed65afp9prv9qvdl2cwfq6xcnqah3aet"
+  },
+  "contracts_commit": "92ad2612",
+  "native_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+  "native_version": "3.21.0",
+  "negative_controls": [
+    "The ordinary FIN Swap with its external market-maker queries retained exceeds the native scheduled job cap (2000284 gas). The dedicated arb path must avoid that generic query flow.",
+    "At retained height 28521081, a reverse 20000-satoshi candidate based on a small spot gap receives a native minimum-return refusal. Spot spreads alone are not executable-profit proof."
+  ],
+  "observed": {
+    "arb_lots": 0,
+    "crank_blocks": 64,
+    "fin_endblock_jobs": 64,
+    "first_height": 28521049,
+    "first_time": "2026-11-03T20:47:52.586180226Z",
+    "last_height": 28521512,
+    "last_time": "2026-11-03T21:35:53.480335741Z",
+    "market_enabled": true,
+    "native_swaps_from_arb": 0,
+    "opaque_market_may_settle": 37,
+    "paused": false,
+    "prepared_queue_bound": 27,
+    "successful_fact_chunks": 0
+  },
+  "profitable_witness": {
+    "arb_btc_before_and_after": "1000000",
+    "arb_usdt_after": "50011767685",
+    "arb_usdt_before": "50000000000",
+    "committed_height": 28521423,
+    "deterministic_except_timing_and_diagnostic_log_timestamps": true,
+    "execution_heights": [
+      28521424,
+      28521425
+    ],
+    "fin_btc_received_atoms": 31543,
+    "fin_unspent_usdt_atoms": 41285,
+    "input_usdt_atoms": 2500000000,
+    "kind": "fixed-candidate counterfactual using actual arb address and existing funds",
+    "native_job_limit": 2000000,
+    "native_min_slip_bps_each_leg": 10,
+    "native_swap_legs": 2,
+    "native_tx_id": "F3283002151460F58D506740F1871732E7821C501EA8B60356B2719808B2BC00",
+    "native_usdt_return_atoms": 2511726400,
+    "net_usdt_profit": "0.11767685",
+    "net_usdt_profit_atoms": 11767685,
+    "own_entries_remaining": 0,
+    "parent_observations_unchanged": 15,
+    "queue_entries_before_job": 118,
+    "repeats": 2,
+    "scheduled_job_gas": 641004,
+    "swap_contract_balances_unchanged_vs_native_baseline": true
+  },
+  "recommended_changes": [
+    "Extend the contract model against deployed native source 31bc1ae3: eligible market-stream slices, terminal settlement/refunds, affiliate or follow-on effects, trade/secured/L1 accounting, and intermediate_rune.",
+    "Separate bounded raw queue discovery from modeled execution work. Count actually eligible entries for native capacity; reproduce native score, tx-hash ties, rapid iterations and re-ranking for each candidate.",
+    "Model entries affecting the protected route and its causal predecessors exactly; retain proven conservative bounds for unrelated effects and shared backing. A common terminal swap on another route must not globally disable a provably safe candidate.",
+    "Gather current pool/queue facts in bounded EndBlock chunks sized for real workloads, reusing those facts across probes. Keep final quote computation and prices in the arb contract at EndBlock.",
+    "Return observable refusal reasons distinct from a genuine zero-profit result. Preserve funds, admission, route-collision and native-minimum guards.",
+    "Replay this full-state corpus under both objectives and require native settlement/projection parity and the two-million-gas cap before deployment. Improve probe sizing only after queue coverage works; the current executions never reached size selection."
+  ],
+  "root_cause": [
+    "The first preparation job rejects the entire raw native queue above max_queue=128, before pricing any candidate.",
+    "Below that bound, any unsupported opaque market stream which could finish within three rapid iterations rejects the entire preparation cohort.",
+    "The three later fact jobs fail because the first job never saved Facts. FIN treats the unavailable prepared quote as no executable liquidity and completes without a fill.",
+    "Further gates remain after these first failures: the opaque envelope requires raw queue count plus the candidate to fit MinSwapsPerBlock=50 and MaxSwapsPerBlock, requires opaque routes to be disjoint, and preparation can load only twelve unique pools. Raising max_queue alone does not solve those restrictions."
+  ],
+  "witness_assumptions": [
+    "A diagnostic forwarding bytecode override replaces the arb algorithm inside discarded state only. It has no quote implementation; the fixed candidate is a profitability witness, not a production fix.",
+    "FIN regular market makers are omitted through a discarded-state sudo to isolate orders and ranges. This matches the liquidity exclusion required by the dedicated EndBlock arb path. The generic FIN Swap still charges its real taker/range fees.",
+    "No native queue, debt, balances, pools, backing, halt or Mimir is overridden or cleared. Existing actor funds pay for the trade. Real native scheduler, deposit, queue ranking, transaction-ID generation and settlement handlers execute.",
+    "The retained parent is the state AFTER the failed crank at 28521423. The counterfactual executes consecutive EndBlocks at the actual next two block timestamps, without BeginBlock or those blocks\u2019 later signed transactions. This proves a profitable opportunity remained; it is not an exact signed-block replay or an estimate of aggregate missed profit."
+  ]
+}
