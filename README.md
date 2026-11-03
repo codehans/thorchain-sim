@@ -4,12 +4,12 @@ This independent repository contains two pinned THORNode forks and their matchin
 
 | Profile | Node source | wasmd / wasmvm | Purpose |
 | --- | --- | --- | --- |
-| `mainnet` | `mainnet/thornode`, release `v3.20.3`, `b08d81f7` | `mainnet/wasmd`, `v0.54.0` / `v2.2.1` | Sync current `thorchain-1` and query its state |
+| `mainnet` | `mainnet/thornode`, release `v3.21.0`, `4fe4e93c` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
 | `develop` | `thornode`, `0cfb286d` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
 
 Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json) and [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json). Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not used. Runtime data, caches and binaries are ignored by Git.
 
-The development source has different consensus behavior from the mainnet release. In particular, a zero-delay schedule is due at `H+1` on mainnet and `H` in the development profile. Their advanced queue and secured-asset implementations also differ. Never run the development binary as a mainnet sync node or treat its forecasts as current-mainnet execution proofs.
+The mainnet 3.21.0 profile uses the release's actual scheduler, queue and secured-asset implementations. A zero-delay schedule is due at `H`, as on the development profile; historical mainnet 3.20.3 used `H+1`. The development fork remains separately pinned and is not the mainnet sync binary.
 
 ## Build and checks
 
@@ -53,7 +53,30 @@ scripts/run-node.sh
 
 Use the exact snapshot path printed by `fetch-snapshot.py`. Downloads resume by verified byte ranges. The downloader selects the latest pruned mainnet snapshot with a published SHA-256 from Liquify, the provider used by the pinned upstream `scripts/test-sync.sh`; it verifies both size and SHA-256 before creating the `.verified` marker. The snapshot listing and checksum are saved alongside the archive. The installer only accepts regular files/directories under `data/` and `wasm/`, rejects traversal and links, skips consensus signing state/WAL, and refuses to overwrite an existing application database. Keep the archive unchanged after verification.
 
-Bootstrap retrieves chunked genesis over HTTPS from the Liquify RPC named in upstream configuration, checks `thorchain-1`, records its SHA-256, and retains a public header at snapshot height plus one. Peer configuration comes from the pinned upstream state-sync peer. It refuses to prepare the node if the public release has changed from `3.20.3`; update the profile before syncing a later release.
+Bootstrap retrieves chunked genesis over HTTPS from the Liquify RPC named in upstream configuration, checks `thorchain-1`, records its SHA-256, and retains a public header at snapshot height plus one. Peer configuration comes from the pinned upstream state-sync peer. It refuses to prepare the node if the public release has changed from `3.21.0`; update the profile before syncing a later release.
+
+### Existing database across the 3.21 upgrade
+
+An existing 3.20.3 database can continue normal block sync with its preserved
+3.20.3 binary until the chain's upgrade halt. The prepared replacement is
+`bin/thornode-sim-mainnet-3.21.0`; preserve the old executable as
+`bin/thornode-sim-mainnet-3.20.3`. Run `scripts/sync-mainnet-upgrade.py --old-pid PID`
+for the dedicated node process. It waits for the node's own `upgrade-info.json`
+marker naming 3.21.0 and its boundary, stops only that process, atomically
+replaces the generic binary, and restarts the same dedicated home. It preserves
+the database and keys and does not restore or reverify a snapshot.
+
+The controller writes `.data/mainnet/upgrade-progress.json`. `ready_for_replay`
+requires the 3.21.0 app, completed sync, and a recent block timestamp.
+`needs_attention` reports an unexpected node exit instead of skipping a height
+or bypassing an upgrade. Logs remain under `.data/mainnet/`.
+
+The release port retains the disposable simulation hooks and unchanged public
+TSS adapters. All critical native source bytes, including upgrade/migration
+handlers, match the tagged release. The 2026-11-03 check passes 55 selected
+native simulation/artifact cases and both upgrade-controller tests with the
+final FIN, arb and market-swap artifacts. Complete mainnet-state replay follows
+after the existing node finishes syncing.
 
 The October 19, 2026 snapshot at height `28,305,603` is 32,437,655,579 bytes compressed. Allow space for the archive, temporary ranges and extracted databases. Network transfer can take substantial time.
 
