@@ -75,8 +75,14 @@ The release port retains the disposable simulation hooks and unchanged public
 TSS adapters. All critical native source bytes, including upgrade/migration
 handlers, match the tagged release. The 2026-11-03 check passes 55 selected
 native simulation/artifact cases and both upgrade-controller tests with the
-final FIN, arb and market-swap artifacts. Complete mainnet-state replay follows
-after the existing node finishes syncing.
+final FIN, arb and market-swap artifacts. The restored 13 imported-queue controls
+also pass in both direct and prepared modes. With `RUJIRA_PREPARED_FACTS=1`, the
+3.21 same-height cohort settles all nine supported cases and rejects the other
+four; its largest job consumes 1,543,454 gas against the 2,000,000 per-job cap.
+The direct single-job path still exhausts that cap on supported cases and is
+checked only for atomic rollback. These fixtures are explicitly synthetic,
+including their funding and FIN opportunities; complete mainnet-state replay
+follows after the existing node finishes syncing.
 
 The October 19, 2026 snapshot at height `28,305,603` is 32,437,655,579 bytes compressed. Allow space for the archive, temporary ranges and extracted databases. Network transfer can take substantial time.
 
@@ -146,7 +152,7 @@ Request fields:
 - `migrations`: optional hypothetical upgrades, run before sudo and executions. Each supplies `contract` and `msg`; `admin` defaults to the actual stored admin, `code_id` defaults to the current stored code ID, and optional `current_code_id` asserts that observed version. The real keeper enforces admin and code permissions; an address override selects candidate migration bytecode. Candidate migration logic still enforces its own debt, pending queue and settlement prerequisites. Use `code_ref` to select an explicit upload reference instead of a numeric `code_id`; specifying both is rejected. Native migration updates the child contract metadata to the actual new code ID/checksum, enabling ordinary on-chain checksum attestation. It preserves contract storage and bank balances according to the candidate migration entry point; FIN uses JSON `null`. No metadata is fabricated. A mere address override deliberately leaves the old metadata unchanged and cannot establish a new-code attestation.
 - `sudos`: optional hypothetical governance calls, with `contract` and `msg`, run after migrations. They accept no sender or funds. These deliberately model privileged setup only inside discarded simulation state; they confer no production authority.
 - `executions`: optional contract calls before EndBlock with explicit `contract`, `sender`, `msg` and `funds`. These model selected contract executions, without signed transaction decoding, ante validation or mempool ordering. They run at the selected execution height with transaction context.
-- `schedules`: optional jobs added through the real scheduler keeper. In mainnet, `schedule_height` defaults to the snapshot height, so `After=0` is due the following height. The development profile schedules at the execution height, matching its same-block rule. Existing jobs are preserved and full slots fail normally. The native scheduler fixes the execution sender; omit `sender` and `funds` here.
+- `schedules`: optional jobs added through the real scheduler keeper at the execution height. On mainnet 3.21.0 and the development profile, `After=0` is due that same height. Existing jobs are preserved and full slots fail normally. The native scheduler fixes the execution sender; omit `sender` and `funds` here. Historical 3.20.3 requests used a separate `schedule_height`; that field is no longer needed.
 - `after_queries` and `balances`: observations of discarded final state.
 - `gas_limit`: defaults to 100 million SDK gas, maximum one billion. At most 16 override specs and a 1 MiB request body are accepted.
 
