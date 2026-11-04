@@ -1,0 +1,148 @@
+{
+  "calls": [
+    {
+      "code": 0,
+      "contract": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+      "gas_used": "1249219",
+      "log": "",
+      "msg": {
+        "arb": {}
+      },
+      "tx_hash": "BFFF37FA693554C130E4B853FAF4096EF8B2E0417A5E194107FFB3DB6F497FEA"
+    }
+  ],
+  "errors": [],
+  "height": 28531109,
+  "lots": [
+    {
+      "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+      "arb_objective": "total_rujira_surplus",
+      "ask": "4903btc-btc",
+      "fin_surplus_value": "154387.277761089416241113",
+      "mode": "EndBlock",
+      "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+      "protocol_range_fee_value": "78259.277761089416241113",
+      "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+      "total_surplus_value": "232646.555522178832482226",
+      "valuation": "78259.277761089416241113"
+    }
+  ],
+  "native_legs": [
+    {
+      "chain": "THOR",
+      "coin": "385033427 TRON-USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+      "emit_asset": "613579500 THOR.RUNE",
+      "from": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+      "id": "9AA73213939DF6FDC27BADCA1B852E51D010764CFDCE8858D354E40885FBB31E",
+      "liquidity_fee": "614193",
+      "liquidity_fee_in_rune": "614193",
+      "memo": "=:BTC-BTC:thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf:4903/1/1",
+      "mode": "EndBlock",
+      "pool": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+      "pool_slip": "0",
+      "stable_reserve": "false",
+      "streaming_swap_count": "1",
+      "streaming_swap_quantity": "1",
+      "swap_slip": "10",
+      "swap_target": "0",
+      "to": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0"
+    },
+    {
+      "chain": "THOR",
+      "coin": "613579500 THOR.RUNE",
+      "emit_asset": "4906 BTC-BTC",
+      "from": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+      "id": "9AA73213939DF6FDC27BADCA1B852E51D010764CFDCE8858D354E40885FBB31E",
+      "liquidity_fee": "4",
+      "liquidity_fee_in_rune": "499834",
+      "memo": "=:BTC-BTC:thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf:4903/1/1",
+      "mode": "EndBlock",
+      "pool": "BTC.BTC",
+      "pool_slip": "0",
+      "stable_reserve": "false",
+      "streaming_swap_count": "1",
+      "streaming_swap_quantity": "1",
+      "swap_slip": "10",
+      "swap_target": "4903",
+      "to": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0"
+    }
+  ],
+  "receipts": [
+    {
+      "_contract_address": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+      "mode": "EndBlock",
+      "native_index": "0",
+      "native_tx_id": "9AA73213939DF6FDC27BADCA1B852E51D010764CFDCE8858D354E40885FBB31E"
+    }
+  ],
+  "schedule_adds": [
+    {
+      "after": "0",
+      "height": "28531109",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":0}}",
+      "msg_index": "0",
+      "phase": "tx",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "after": "0",
+      "height": "28531109",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":1}}",
+      "msg_index": "0",
+      "phase": "tx",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "after": "0",
+      "height": "28531109",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":2}}",
+      "msg_index": "0",
+      "phase": "tx",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "after": "0",
+      "height": "28531109",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":3}}",
+      "msg_index": "0",
+      "phase": "tx",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "after": "0",
+      "height": "28531109",
+      "msg": "{\"arb\":{\"prepared\":1155}}",
+      "msg_index": "0",
+      "phase": "tx",
+      "sender": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t"
+    }
+  ],
+  "successful_jobs": [
+    {
+      "mode": "EndBlock",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":0}}",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "mode": "EndBlock",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":1}}",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "mode": "EndBlock",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":2}}",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "mode": "EndBlock",
+      "msg": "{\"fact_chunk\":{\"seed\":\"eyJpZCI6MTE1NSwiZmluIjoidGhvcjE4d2twcjI0cmhhMDA3YXdsZHh4NWhreXhkdG53NWphbW51ZXo5ZTI3eTZxeTl1MHRwa3JxdWthbDZ0IiwiZGVub21zIjpbImJ0Yy1idGMiLCJ0cm9uLXVzZHQtdHI3bmhxamVrcXhndGNpOHE4enk0cGw4b3RzemdqbGo2dCJdLCJjcmVhdGVkIjoyODUzMTEwOSwiYWZ0ZXIiOjAsImNvbmZpZ19oYXNoIjoiZm5iOVlNSGRCSC85QTBRYlZYUjU1cEZJQWhLWVgvR2d2Zk9GNC9iRDIxbz0iLCJmaW5faGFzaCI6InhuV1dHK3Y2QS9JQ2JJVG45c3lUZXA3b2J2WXdKTStOL1hrUUxDQnRnYU09In0=\",\"index\":3}}",
+      "sender": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf"
+    },
+    {
+      "mode": "EndBlock",
+      "msg": "{\"arb\":{\"prepared\":1155}}",
+      "sender": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t"
+    }
+  ],
+  "time": "2026-11-04T14:08:22.737934551Z"
+}

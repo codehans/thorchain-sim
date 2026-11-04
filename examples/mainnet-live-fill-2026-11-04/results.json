@@ -1,0 +1,51 @@
+{
+  "actor_owned_queue_entries": 0,
+  "broadcasts": false,
+  "contract_changes": false,
+  "counterfactual_simulation_used": false,
+  "delta": {
+    "arb_lots": 1,
+    "native_actor_legs": 2,
+    "native_receipts": 1,
+    "public_fin_arb_calls": 395,
+    "schedule_additions": 1960,
+    "successful_fact_jobs": 4,
+    "successful_fin_arb_jobs": 392
+  },
+  "deployed_arb_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e",
+  "deployed_code_id": 210,
+  "limitations": [
+    "One live fill does not establish economic completeness.",
+    "Native events do not expose exact per-job gas; signed crank transaction gas is separate.",
+    "Scheduler failures come from the synced node diagnostics; some panic heights use log context.",
+    "The settled hedge remains in durable bookkeeping until a later successful reconciliation; native settlement is independently confirmed."
+  ],
+  "live_fill": {
+    "crank_tx_hash": "BFFF37FA693554C130E4B853FAF4096EF8B2E0417A5E194107FFB3DB6F497FEA",
+    "fin_btc_obligation_satoshis": 4903,
+    "height": 28531109,
+    "native_btc_output_satoshis": 4906,
+    "native_receipt_id": "9AA73213939DF6FDC27BADCA1B852E51D010764CFDCE8858D354E40885FBB31E",
+    "retained_btc_satoshis": 3,
+    "successful_scheduled_jobs": 5,
+    "time_utc": "2026-11-04T14:08:22.737934551Z"
+  },
+  "maturity_covered": true,
+  "observed_at_utc": "2026-11-04T15:05:17.422251+00:00",
+  "observed_through_block_time_utc": "2026-11-04T15:05:05.977138744Z",
+  "observed_through_height": 28531666,
+  "out_of_gas_diagnostics": 65,
+  "pending_ledger_entries": 1,
+  "policy_changes": false,
+  "previous_scan_block_time_utc": "2026-11-04T12:12:04.006011311Z",
+  "previous_scan_height": 28529966,
+  "receipt_absent_from_queue": true,
+  "scheduler_diagnostic_counts": {
+    "Generic error: prepared cohort mismatch: execute wasm contract failed": 1173,
+    "Generic error: prepared pool bound: execute wasm contract failed": 325,
+    "Generic error: unbounded native discovery settlement: execute wasm contract failed": 1,
+    "{Wasm engine function execution}": 55,
+    "{wasm contract}": 10
+  },
+  "settlement_check_height": 28531666
+}

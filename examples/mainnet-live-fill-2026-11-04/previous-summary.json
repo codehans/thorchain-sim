@@ -1,0 +1,42 @@
+{
+  "arb_lots": 0,
+  "balances": {
+    "arb": {
+      "btc-btc": 1000000,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 50000000000
+    },
+    "fin": {
+      "btc-btc": 738091,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 51665543663
+    },
+    "swap": {
+      "btc-btc": 1354,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 11803985
+    }
+  },
+  "blocks_scanned": 637,
+  "catching_up": false,
+  "checksum_matches_tested_build": true,
+  "code_id": 210,
+  "latest_block_time": "2026-11-04T12:12:04.006011311Z",
+  "latest_height": 28529966,
+  "migration_height": 28529330,
+  "native_actor_legs": 0,
+  "native_receipts": 0,
+  "observed_at": "2026-11-04T12:12:16.657427+00:00",
+  "public_fin_arb_calls": 108,
+  "scan_range": [
+    28529330,
+    28529966
+  ],
+  "schedule_additions": 540,
+  "scheduler_log_errors": 108,
+  "status": {
+    "claimed_pools": [],
+    "height": 28529966,
+    "paused": false,
+    "pending_hedges": 0
+  },
+  "successful_fact_jobs": 324,
+  "successful_fin_arb_jobs": 108
+}
