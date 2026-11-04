@@ -1,0 +1,69 @@
+{
+  "as_of_block": 28528736,
+  "as_of_time_utc": "2026-11-04T10:05:50.468076986Z",
+  "builds": {
+    "byte_identical": false,
+    "deployed_209": "85c2607a15e7943f4a8d6eae08d4aac8ea3717c7f12ec1e434ba15b270cef16f",
+    "local_artifact_same_height_control": "same fact-zero out-of-gas failure",
+    "local_tested_artifact": "1eb7b39037caab1894632bae42d23c8ccbead778e636b1b3deffe20605e13029",
+    "same_compiler_producer": "rustc 1.81.0 (eeb90cda1 2024-09-04)",
+    "source_equivalence": "not established by these observations"
+  },
+  "discarded_current_state_probes": {
+    "actor_native_queries": {
+      "MimirWithKey": 75,
+      "Pool": 2,
+      "SecuredAsset": 2,
+      "SwapQueue": 1
+    },
+    "balance_changes": 0,
+    "confirmed_native_cause": "wasmd keeper panics with ErrorOutOfGas using this descriptor",
+    "deployed_bytecode_used_without_overrides": true,
+    "fills": 0,
+    "first_job_error": "scheduled execution panic: {Wasm engine function execution}",
+    "first_job_gas": 2000000,
+    "foreign_and_owned_failed_swap_indices": 10500,
+    "height": 28528658,
+    "interpretation": "Preparation exceeds the per-job gas budget for this queue; no quote or economic assessment is reached.",
+    "job_gas_limit": 2000000,
+    "objectives": [
+      "total_rujira_surplus",
+      "fin_surplus"
+    ],
+    "parent_observations_unchanged": true,
+    "queue_rows": 117,
+    "remaining_hedges": 0,
+    "repetitions": 2,
+    "subsequent_fact_jobs": "indices 1,2,3 fail because fact zero rolled back and no prepared facts exist"
+  },
+  "migration": {
+    "height": 28528576,
+    "msg": {},
+    "new_code_id": 209,
+    "old_code_id": 208,
+    "paused": false,
+    "time_utc": "2026-11-04T09:49:16.848189497Z",
+    "transaction_code": 0,
+    "transaction_gas": "353787",
+    "transaction_hash": "23C449F8B3151A014C9BDBFA8D60B71C206DAFF85EDE18DA8ED382674BA19FA9"
+  },
+  "observed_mainnet": {
+    "arb_fact_jobs": 0,
+    "arb_lots": 0,
+    "balances_before_and_after": {
+      "btc-btc": 1000000,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 50000000000
+    },
+    "balances_unchanged_since_pre_migration": true,
+    "blocks_scanned": 161,
+    "fin_endblock_jobs": 0,
+    "limitation": "No observed post-migration crank means no real on-chain admission or performance test yet.",
+    "native_swaps_from_actor": 0,
+    "pending_hedges": 0,
+    "range": [
+      28528576,
+      28528736
+    ]
+  },
+  "scope": "Observed committed mainnet outcomes are separated from hypothetical calls in discarded native sequence state. No broadcast, policy override, invented funds or queue edits."
+}
