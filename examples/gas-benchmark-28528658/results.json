@@ -1,0 +1,322 @@
+{
+  "baseline": {
+    "deployed_code_209_same_failure": true,
+    "deployed_code_209_sha256": "85c2607a15e7943f4a8d6eae08d4aac8ea3717c7f12ec1e434ba15b270cef16f",
+    "first_fact_job_error": "scheduled execution panic: {Wasm engine function execution}",
+    "first_fact_job_gas": 2000000,
+    "repetitions_per_objective": 2,
+    "source_commit": "de98fdbb",
+    "source_equivalence_to_deployed_not_established": true,
+    "wasm_sha256": "1eb7b39037caab1894632bae42d23c8ccbead778e636b1b3deffe20605e13029"
+  },
+  "benchmark": {
+    "aggregate_scheduled_gas_total_rujira_surplus": 6572044,
+    "classification": "no_certified_profitable_lot",
+    "committed_height": 28528658,
+    "execution_heights": [
+      28528659,
+      28528660
+    ],
+    "failure_indices": 10500,
+    "headroom": 154454,
+    "job_gas_fin_surplus": [
+      1845546,
+      1797945,
+      1832838,
+      708905,
+      386822
+    ],
+    "job_gas_total_rujira_surplus": [
+      1845546,
+      1797945,
+      1832838,
+      708905,
+      386810
+    ],
+    "native_queries": {
+      "/types.Query/MimirWithKey": 86,
+      "/types.Query/OraclePrice": 14,
+      "/types.Query/Pool": 13,
+      "/types.Query/SecuredAsset": 13,
+      "/types.Query/SwapQueue": 1
+    },
+    "native_query_gas": {
+      "/types.Query/MimirWithKey": 139542,
+      "/types.Query/OraclePrice": 29386,
+      "/types.Query/Pool": 4140956,
+      "/types.Query/SecuredAsset": 58474,
+      "/types.Query/SwapQueue": 347630
+    },
+    "peak_gas": 1845546,
+    "queue_rows": 117,
+    "quote_probe_counts": [
+      6,
+      6
+    ],
+    "quote_query_gas": [
+      190198,
+      88585
+    ]
+  },
+  "build": {
+    "binaryen": "123",
+    "contracts_commit": "38b0d603f6f12268873734c7d5a8eaa08c3a88f6",
+    "fin_sha256": "99acc4940e0dcca80adc5f6c4cbed8b56015fae637a14f1d56e469a90f141f1f",
+    "independent_rebuild_byte_identical": true,
+    "native_deployed_source": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+    "native_release": "3.21.0",
+    "optimization": "-Oz",
+    "optimization_commits": [
+      "3890c4f2a7bece1b5f4dc20f47cb4e6e0a51897c",
+      "5ecea5baed65c95091f613ce7d762b8a678d8024"
+    ],
+    "profile": "wasm",
+    "rust": "1.81.0",
+    "sim_tools_commit": "2922801712e01b275c352a0f2e786d91a36f46d2",
+    "swap_sha256": "8a9ee7d2cd63222c914b1e40f12ad5976f932b7fdcdb8b062e1795837c73bb67",
+    "target": "wasm32-unknown-unknown",
+    "wasm_bytes": 940778,
+    "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+  },
+  "classifications": {
+    "no_certified_profitable_lot": 240,
+    "settled_arbitrage": 36
+  },
+  "contracts": {
+    "arb": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+    "fin": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+    "swap": "thor1prh3ue5nd4he254eyg3vq4lxvzed65afp9prv9qvdl2cwfq6xcnqah3aet"
+  },
+  "date": "2026-11-04",
+  "historical_comparison": {
+    "baseline_evidence": "../arb-model-replay-2026-11-04/replays.jsonl.xz",
+    "baseline_evidence_sha256": "46f0420c14d88601dd7f3586215b77b4e75fcf9aebeaa2ffa1489ceb4b6ca61e",
+    "financial_outcomes_identical": true,
+    "previous_peak_gas": 1937218,
+    "scenarios": 256,
+    "states": 64,
+    "successful_states": 8
+  },
+  "job_errors": 0,
+  "job_gas_limit": 2000000,
+  "limits": [
+    "Per-job native 2,000,000 gas cap; aggregate five-job cohort is larger.",
+    "Discarded counterfactual public FIN Arb at H+1 and real native EndBlocks H+1/H+2; actual historical timestamps; no later signed transactions reconstructed.",
+    "Only arb bytecode overridden; complete queue, real funds, pools, backing, native policy and scheduler retained. No broadcast or fabricated state.",
+    "No certified lot in the pinned benchmark; this is not a proof that all economic opportunities are exhausted.",
+    "Observed maximum is not a universal bound on unseen queue and storage workloads. Existing work limits and refusal checks remain in place.",
+    "Quote/capacity/kernel algorithm unchanged. Representation tests and native financial regression validate these cache changes; the entire financial model is not fully formally verified."
+  ],
+  "max_scheduled_job_gas": 1902065,
+  "minimum_observed_headroom": 97935,
+  "objectives": [
+    "total_rujira_surplus",
+    "fin_surplus"
+  ],
+  "observations_per_set": 7,
+  "quality_gates": {
+    "fmt": "pass",
+    "mainnet_native_failed": 0,
+    "mainnet_native_leaf_cases_passed": 53,
+    "mainnet_native_named_tests_passed": 59,
+    "mainnet_native_skipped": 0,
+    "source_and_encoded_path_privacy": "pass",
+    "workspace_clippy_deny_warnings": "pass",
+    "workspace_existing_network_ignored": 3,
+    "workspace_failed": 0,
+    "workspace_passed": 441
+  },
+  "recent_heights": [
+    28528576,
+    28528628,
+    28528658,
+    28528736,
+    28529032
+  ],
+  "repetitions": 2,
+  "scenarios": 276,
+  "states": 69,
+  "successful_distinct_states": [
+    {
+      "actor_delta": {
+        "btc-btc": 18,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+      },
+      "height": 28521069,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "4642btc-btc",
+          "fin_surplus_value": "267660.096515818982779335",
+          "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "protocol_range_fee_value": "77866.096515818982779335",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "345526.19303163796555867",
+          "valuation": "77866.096515818982779335"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 19,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+      },
+      "height": 28521079,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "4641btc-btc",
+          "fin_surplus_value": "189623.126539193112423666",
+          "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "protocol_range_fee_value": "77838.126539193112423666",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "267461.253078386224847332",
+          "valuation": "77838.126539193112423666"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 9,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+      },
+      "height": 28521081,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "4641btc-btc",
+          "fin_surplus_value": "189642.235058564420862949",
+          "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "protocol_range_fee_value": "77857.235058564420862949",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "267499.470117128841725898",
+          "valuation": "77857.235058564420862949"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 0,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1274305
+      },
+      "height": 28521416,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "1754869895tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "fin_surplus_value": "7440631.694263690059064893",
+          "offer": "22105btc-btc",
+          "protocol_range_fee_value": "438698",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "7616136.694263690059064893",
+          "valuation": "77907.344879367304034437"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 0,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1272415
+      },
+      "height": 28521423,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "1758970785tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "fin_surplus_value": "11474143.427620382421227337",
+          "offer": "22105btc-btc",
+          "protocol_range_fee_value": "439728",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "11650058.427620382421227337",
+          "valuation": "77921.584593052357597357"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 0,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 451229
+      },
+      "height": 28521428,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "1757107771tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "fin_surplus_value": "9642315.601832198638366028",
+          "offer": "22105btc-btc",
+          "protocol_range_fee_value": "439272",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "9818044.601832198638366028",
+          "valuation": "77928.564422306768121746"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 39,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+      },
+      "height": 28521443,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "19714btc-btc",
+          "fin_surplus_value": "5691363.728674409291149377",
+          "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "protocol_range_fee_value": "233694.728674409291149377",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "5847160.214457348818582295",
+          "valuation": "77898.242891469763716459"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 50,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+      },
+      "height": 28521450,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "19756btc-btc",
+          "fin_surplus_value": "8980607.381157388866639965",
+          "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "protocol_range_fee_value": "233667.381157388866639965",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "9136385.635262314777733275",
+          "valuation": "77889.127052462955546655"
+        }
+      ]
+    },
+    {
+      "actor_delta": {
+        "btc-btc": 10,
+        "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+      },
+      "height": 28528628,
+      "lots": [
+        {
+          "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+          "arb_objective": "total_rujira_surplus",
+          "ask": "4904btc-btc",
+          "fin_surplus_value": "178721.821532298447671507",
+          "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+          "protocol_range_fee_value": "78451.821532298447671507",
+          "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+          "total_surplus_value": "257173.643064596895343014",
+          "valuation": "78451.821532298447671507"
+        }
+      ]
+    }
+  ],
+  "unchanged_parent_observation_sets": 69
+}
