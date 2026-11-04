@@ -18,10 +18,10 @@ spec=importlib.util.spec_from_file_location('w',ROOT/'scripts/replay-live-arb-hi
 root=args.output;root.mkdir(parents=True,exist_ok=True);wasm=args.wasm.resolve()
 rows=[]
 for h in map(int,args.heights.split(',')):
- for name,params in [('queue',{'queue':True}),('mimir',{'mimirs':['EnableAdvSwapQueue','HaltTrading','NoSuchFlag','AdvSwapQueueRapidSwapMax']}),('backing',{'backing':['btc-btc','eth-eth','eth-usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48']}),('bank',{'addresses':[w.ARB,w.FIN,w.SWAP,w.CALLER]}),('aggregate',{'aggregate':True})]:
+ for name,params in [('mimir',{'mimirs':['EnableAdvSwapQueue','HaltTrading','NoSuchFlag','AdvSwapQueueRapidSwapMax']}),('backing',{'backing':['btc-btc','eth-eth','eth-usdc-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48']}),('bank',{'addresses':[w.ARB,w.FIN,w.SWAP,w.CALLER]})]:
   prior=None
   for raw in [False,True]:
-   p={'raw':raw,'queue':False,'mimirs':[],'backing':[],'addresses':[],'aggregate':False};p.update(params)
+   p={'raw':raw,'mimirs':[],'backing':[],'addresses':[]};p.update(params)
    req={'contract':w.ARB,'overrides':[w.ARB+':'+str(wasm)],'gas_limit':1_000_000_000,'msg':{'sim_native_load':p}}
    a={'path':json.dumps('/rujira.sim/v1/query'),'data':'0x'+json.dumps(req).encode().hex(),'height':h}
    v=json.load(urllib.request.urlopen(args.rpc.rstrip('/')+'/abci_query?'+urllib.parse.urlencode(a),timeout=180))['result']['response'];assert not v.get('code'),v;assert int(v['height'])==h
