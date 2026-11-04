@@ -1,0 +1,39 @@
+{
+  "arb_upgrade": {
+    "all_parent_observations_unchanged": true,
+    "bank_and_native_queue_preserved": true,
+    "current_code_id": 208,
+    "discarded_new_code_id": 209,
+    "gas": 274583,
+    "message": {},
+    "no_address_override": true,
+    "no_policy_override": true,
+    "pause_and_hedge_status_preserved": true,
+    "public_configuration_preserved": true
+  },
+  "byte_identical_second_build": true,
+  "clippy_warnings_denied": "passed",
+  "contracts_commit": "de98fdbb292c121a8ace703211eb5a4653538314",
+  "durable_state_test": "byte equality of all storage except cw2 metadata and discarded prepared caches; nonce, claims, markets, pause state, config, hedges and maturity preserved",
+  "evidence": {
+    "native-migration.json.gz": "11e8626515f3250adfad9afd1d7133dbc8fb4e75b5d72cb66c12c12ad2933cb4",
+    "native-swap-debt-refusal.json.gz": "aabe9f067550a2050a179240b92c8a88825f1d67ffbc3a9793ad9b406f31de05"
+  },
+  "existing_network_tests_ignored": 3,
+  "fmt": "passed",
+  "height": 28521423,
+  "lifecycle_test": "an admitted hedge survives code migration, settles natively and reconciles in the next block",
+  "native_leaf_cases_passed": 53,
+  "native_release": "3.21.0",
+  "native_skips": 0,
+  "native_tests_passed": 59,
+  "swap_conversion": {
+    "all_parent_observations_unchanged": true,
+    "message": "full InstantiateMsg (legacy wire format)",
+    "observed_real_state": "rejected while legacy debt remains",
+    "positive_fixture_passed": true,
+    "required_error": "repay legacy debt before arb migration"
+  },
+  "wasm_sha256": "1eb7b39037caab1894632bae42d23c8ccbead778e636b1b3deffe20605e13029",
+  "workspace_tests_passed": 438
+}
