@@ -1,0 +1,82 @@
+{
+  "arb": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+  "binaryen": "123",
+  "classifications": {
+    "no_certified_profitable_lot": 232,
+    "settled_arbitrage": 32
+  },
+  "contracts_commit": "f1098810f43ba01cfe24eafa572e404e9b5ab3d8",
+  "date": "2026-11-04",
+  "eth_thor_case": {
+    "classification": "no_certified_profitable_lot",
+    "job_gas": [
+      1869700,
+      1806056,
+      1837978,
+      1867650,
+      510271
+    ],
+    "quote_probe_counts": [
+      6,
+      6
+    ],
+    "snapshot_height": 28529466
+  },
+  "fix_commit": "82036859c9cbcdf7daf3142ea4caed4937afd220",
+  "historical_financial_outcomes_unchanged": 256,
+  "job_failures": 0,
+  "max_scheduled_job_gas": 1902404,
+  "native_deployed_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+  "native_job_gas_limit": 2000000,
+  "native_test_commit": "185eeb26ad074c0e8450f02b5db082b2a63ac1e8",
+  "objectives": [
+    "total_rujira_surplus",
+    "fin_surplus"
+  ],
+  "optimization": "-Oz",
+  "original_gas_benchmark": {
+    "height": 28528658,
+    "job_gas": [
+      1845565,
+      1797945,
+      1832838,
+      709082,
+      386935
+    ]
+  },
+  "parent_observations_per_set": 7,
+  "profile": "wasm",
+  "quality_gates": {
+    "clippy_deny_warnings": "pass",
+    "existing_network_ignored": 3,
+    "fmt": "pass",
+    "native_app_leaf_passed": 53,
+    "native_app_named_passed": 59,
+    "native_app_skips": 0,
+    "native_ticker_parity_passed": 1,
+    "native_ticker_variants": 4,
+    "private_paths_in_sources_artifact_and_encoded_evidence": 0,
+    "public_tss_constants_parity": "pass",
+    "workspace_failed": 0,
+    "workspace_passed": 445
+  },
+  "repeats": 2,
+  "reproducible_byte_identical": true,
+  "rust": "1.81.0",
+  "scenarios": 264,
+  "scope": {
+    "broadcasts": false,
+    "deployment": false,
+    "economic_completeness_proven": false,
+    "fresh_endblock_queries_retained": true,
+    "historical_replays": "Only arb code replaced; complete real queue, funding, pools, backing and native policy retained. Public FIN Arb then consecutive native EndBlocks H+1/H+2 with actual historical timestamps; later signed transactions are not replayed.",
+    "owned_native_receipt_validation_unchanged": true,
+    "pool_limit_unchanged": 17,
+    "synthetic_native_parity_fixture": "Canonical registered USDC/USDT pools; stable floor 2bps and trade floor 0bps; native identity, fees and limit discovery verified for all four ticker variants.",
+    "unseen_queue_gas_bound_proven": false
+  },
+  "states": 66,
+  "unchanged_parent_observation_sets": 66,
+  "wasm_bytes": 940851,
+  "wasm_sha256": "f42fcddbbc7f7305648f2a8450c59874c8969de1466eff2b38555879cbec9338"
+}
