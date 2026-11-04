@@ -1,0 +1,225 @@
+{
+  "observed_at": "2026-11-04T12:12:16.657427+00:00",
+  "baseline_height": 28529567,
+  "baseline_time": "2026-11-04T11:31:24.903018668Z",
+  "scan_range": [
+    28529568,
+    28529966
+  ],
+  "latest_block_time": "2026-11-04T12:12:04.006011311Z",
+  "catching_up": false,
+  "contracts": {
+    "arb": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+    "fin": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t"
+  },
+  "deployed": {
+    "code_id": 210,
+    "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e",
+    "native_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+    "ticker_fix_deployed": false
+  },
+  "live_delta": {
+    "public_fin_arb_calls": 50,
+    "complete_cohorts": 26,
+    "complete_heights": [
+      28529571,
+      28529573,
+      28529582,
+      28529584,
+      28529587,
+      28529591,
+      28529596,
+      28529598,
+      28529601,
+      28529610,
+      28529612,
+      28529616,
+      28529620,
+      28529622,
+      28529631,
+      28529632,
+      28529636,
+      28529640,
+      28529645,
+      28529647,
+      28529650,
+      28529660,
+      28529661,
+      28529665,
+      28529669,
+      28529683
+    ],
+    "preparation_refusals": 24,
+    "refusals": [
+      {
+        "height": 28529676,
+        "time": "2026-11-04T11:42:35.166421441Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529680,
+        "time": "2026-11-04T11:43:00.557462941Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529881,
+        "time": "2026-11-04T12:03:28.648038795Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529882,
+        "time": "2026-11-04T12:03:34.695487639Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529886,
+        "time": "2026-11-04T12:03:59.040570391Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529890,
+        "time": "2026-11-04T12:04:23.081327373Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529895,
+        "time": "2026-11-04T12:04:53.680679553Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529897,
+        "time": "2026-11-04T12:05:05.424223431Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529905,
+        "time": "2026-11-04T12:05:54.669162474Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529910,
+        "time": "2026-11-04T12:06:25.255874258Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529914,
+        "time": "2026-11-04T12:06:49.384100637Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529916,
+        "time": "2026-11-04T12:07:02.119876314Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529922,
+        "time": "2026-11-04T12:07:38.133899539Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529925,
+        "time": "2026-11-04T12:07:56.225593258Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529929,
+        "time": "2026-11-04T12:08:20.283300794Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529931,
+        "time": "2026-11-04T12:08:32.756019593Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529934,
+        "time": "2026-11-04T12:08:51.78198362Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529940,
+        "time": "2026-11-04T12:09:27.883069327Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529944,
+        "time": "2026-11-04T12:09:51.568254522Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529948,
+        "time": "2026-11-04T12:10:15.186852975Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529953,
+        "time": "2026-11-04T12:10:45.049059329Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529957,
+        "time": "2026-11-04T12:11:09.147140119Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529960,
+        "time": "2026-11-04T12:11:27.151608107Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      },
+      {
+        "height": 28529964,
+        "time": "2026-11-04T12:11:51.610675162Z",
+        "reason": "Generic error: prepared pool bound: execute wasm contract failed"
+      }
+    ],
+    "successful_fin_jobs": 50,
+    "arb_lots": 0,
+    "native_actor_legs": 0,
+    "native_receipts": 0,
+    "scheduler_error_lines": 96,
+    "error_causes": {
+      "Generic error: prepared pool bound: execute wasm contract failed": 24,
+      "Generic error: prepared cohort mismatch: execute wasm contract failed": 72
+    }
+  },
+  "since_migration": {
+    "public_fin_arb_calls": 108,
+    "complete_cohorts": 81,
+    "primary_preparation_refusals": 27
+  },
+  "current_actor_balances": {
+    "btc-btc": 1000000,
+    "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 50000000000
+  },
+  "current_actor_status": {
+    "claimed_pools": [],
+    "height": 28529966,
+    "paused": false,
+    "pending_hedges": 0
+  },
+  "counterfactual": {
+    "states": 50,
+    "scenarios": 200,
+    "objectives": [
+      "total_rujira_surplus",
+      "fin_surplus"
+    ],
+    "repeats": 2,
+    "classifications": {
+      "no_certified_profitable_lot": 112,
+      "job_failure": 88
+    },
+    "max_scheduled_job_gas": 1894746,
+    "primary_refusal_gas_range": [
+      642210,
+      665368
+    ],
+    "no_fill_quote_diagnostic_states": 28,
+    "priced_probes_per_state": [
+      5,
+      6
+    ],
+    "runtime_override": "Byte-identical downloaded code 210; all native state and policies retained.",
+    "limits": "Post-commit H+1/H+2, without later signed transactions or BeginBlock reconstruction. Bounded probes do not prove absence of economic opportunity."
+  }
+}
