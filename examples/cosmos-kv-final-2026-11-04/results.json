@@ -1,0 +1,4166 @@
+{
+  "deployment": {
+    "height": 28530761,
+    "code_id": 210,
+    "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e",
+    "metadata": "Cj90aG9yMWc3Y3FncTM4OXE3MzhqcndueGh1YWgwdTg2dDJwd25ydXZzZHE3MGw3eXQ2ZWdqNnE5anE0a2ZlcWYShwEI0gESK3Rob3IxaG1mc3F2cjRjeWgwMno2bGUzd2VqMHY0eTdsNjA1emx4ancwMjIaK3Rob3IxaG1mc3F2cjRjeWgwMno2bGUzd2VqMHY0eTdsNjA1emx4ancwMjIiHHJ1amlyYS10aG9yY2hhaW4tYXJiIChWUyB2MikqCgiM2cwNEPPFsQY="
+  },
+  "artifact_sha256": {
+    "deployed": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e",
+    "final": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02",
+    "profile": "ed16141a3d29bf7033ab7ef1df2d3dbd1fcaca9cbfd8c88aa29c3566d4c8f84d",
+    "compat": "96dc3b84f340ed96bb56a273bd0e672487370d432faf8a7c30326eff57ea0a63"
+  },
+  "sources": {
+    "contracts/Cargo.lock": "7e7c410fa8c4c8ae223bf2177a003ffc1f9daa803c93b9561d9c2d72f7db4bb6",
+    "contracts/contracts/rujira-thorchain-arb/Cargo.toml": "a57dd57937a735522d24ee93c1b5fa275d2a8f872b822df331d0661db13070fa",
+    "contracts/contracts/rujira-thorchain-arb/src/prepared.rs": "90d8bb2475ac675a457869aa4d15bff9439d0bf5bebc7c2a37f6f99421cc0358",
+    "contracts/contracts/rujira-thorchain-arb/src/native_store.rs": "df914f6e1078f4ce27d9afd71f16e48082e7cb3d56534a0c9005c520d6be7555",
+    "contracts/contracts/rujira-thorchain-arb/src/native_queue.rs": "c897ec437ed6ef821a9e4ea702ed34f0bbc2fe5ce4432c659dae0e9441f20a4f",
+    "contracts/contracts/rujira-thorchain-arb/src/kv_pool.rs": "66bfc8bf28b0f099a1e4b3404ad920b2dbd9e685de5e1efb0c5ef5c745d3d739",
+    "contracts/contracts/rujira-thorchain-arb/src/lib.rs": "a07af455103b8e26189aff4e668dd55b453047657b67296c38ff1f714cc95dd6",
+    "contracts/contracts/rujira-thorchain-arb/src/planner.rs": "801b23684d21aee039dae9d8b5c4904bde04febf0149cc5f4ff7393f4f9bc9b8",
+    "contracts/contracts/rujira-thorchain-arb/src/routes.rs": "369492bc2aec7f86e3d8bc29865ed242e6c337341a86fb3fde8a00ee055ae692",
+    "contracts/contracts/rujira-thorchain-arb/src/quotes.rs": "2219dcaba0c810e88d487b73a306ae159297adbb2c2c51d31438750236f1d679",
+    "contracts/contracts/rujira-thorchain-arb/src/math.rs": "9f3acd54a09fec99535761d4187bc585ab2fcf0264d034f5ef3ad134172c4d30",
+    "contracts/contracts/rujira-thorchain-arb/src/contract.rs": "0ece39d1953958e7b4de7b2d0e56bd0774cf38527156de2110a3fe83e70dd095",
+    "contracts/contracts/rujira-thorchain-arb/src/migration_tests.rs": "a998103eeda9102607e226b3ad9609023d66a86fbae51057dd21b9596e91246e",
+    "contracts/contracts/rujira-thorchain-arb/src/testing.rs": "10c562bed1a30281bdbf9a79cb6c12b4d302835dddb8a73c38596ee893d27eca",
+    "contracts/contracts/rujira-thorchain-arb/src/bounded_queue.rs": "1e153865bc61614b0f45497c4110e42ff621b654e2f0db84615f7222cccb325b",
+    "contracts/contracts/rujira-thorchain-arb/src/queue_envelope.rs": "4e1cdbdd48e996d73bc34646b0de88537727e89e73498ca04e7efa7082705a0d",
+    "contracts/contracts/rujira-thorchain-arb/src/prepared/testing.rs": "472adc5de86c224f09cce17dfa404e128d41a06cb9aba1b1d7866ff315101095",
+    "contracts/contracts/rujira-thorchain-arb/src/bin/schema.rs": "26feec1571a3e012001707a7f3110d1eae82e9699675ab39d48eb94784cb19ba",
+    "contracts/contracts/rujira-thorchain-arb/src/testing/scoped_snapshot.rs": "3701d8463b22f310b489b037563449be4643a212f1a593678f02aba43f8cc4bc",
+    "contracts/contracts/rujira-thorchain-arb/src/testing/admission.rs": "c6b2ad1c355275fcb9b63553ebcb9bc29045a423d4fc2876c23c049efb25380d",
+    "contracts/contracts/rujira-thorchain-arb/src/testing/migration.rs": "0d22a26ca8ed0746ac54c1c96fe86a3a13fa115df54e900ba1e172a0d1941a2a",
+    "contracts/packages/rujira-cosmos-kv/Cargo.toml": "b8a3fdab69fc90581f0e3b60544092c38b4d4d1e300d273d57619e7054178b89",
+    "contracts/packages/rujira-cosmos-kv/src/lib.rs": "ab3d4bbb7ed02a0b3dedfefa371e07ff6af4c6609d843af50a9ffb9bd0a18d53",
+    "sim/mainnet/thornode/app/simulation_cosmos_kv.go": "b37aaa499f80c0f5ab9a8128713e66fb8e7f816cf3a364351b4645e9d7b21699",
+    "sim/mainnet/thornode/app/simulation_cosmos_kv_test.go": "49ed8d0781a99a40918a487b9cddc85538166c7f5d13bfa15498d2a9933eb34b",
+    "sim/scripts/replay-live-arb-history.py": "a814715243aea01a32a14e9bbcc58302571a16a5cb35d28301a6a0b208368dd2",
+    "sim/scripts/benchmark-cosmos-kv-storage.py": "0ffc33560d7b6f5c17533e5c4a60f304d691d8acfa0523a01a0cbef0171daa4d"
+  },
+  "contracts_commit": "74a32d02d1046ede2276f3abc2f846c90d03e3cf",
+  "sim_binding_commit": "0652f4207b28772d0395c7c174b956eb021669d1",
+  "heights": [
+    28528628,
+    28528658,
+    28529337,
+    28529377,
+    28529417,
+    28529457,
+    28529466,
+    28529467,
+    28529498,
+    28529538,
+    28529582,
+    28529620,
+    28529661,
+    28529669,
+    28529895,
+    28529934,
+    28529964
+  ],
+  "scenarios": 136,
+  "scenarios_per_candidate": 68,
+  "deployed_peak_job_gas": 1886221,
+  "final_peak_job_gas": 1832976,
+  "complete_comparisons": 52,
+  "comparable_total_gas_reduction": 0.6458126303609779,
+  "comparisons": [
+    {
+      "height": 28528628,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28528628,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1845530,
+          1797946,
+          1832839,
+          697662,
+          1622209
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 10
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528628,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1214431,
+          228656,
+          258223,
+          433450,
+          1644496
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "btc-btc": 10,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28528628,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28528628,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1845530,
+          1797946,
+          1832839,
+          697662,
+          1622209
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 10
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528628,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1214431,
+          228656,
+          258223,
+          433450,
+          1644496
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "btc-btc": 10,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28528628,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28528628,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1845530,
+          1797946,
+          1832839,
+          697662,
+          1622214
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "fin_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 10
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528628,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1214431,
+          228656,
+          258223,
+          433450,
+          1644501
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "fin_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "btc-btc": 10,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28528628,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28528628,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1845530,
+          1797946,
+          1832839,
+          697662,
+          1622214
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "fin_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 10
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528628,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1214431,
+          228656,
+          258223,
+          433450,
+          1644501
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4904btc-btc",
+            "protocol_range_fee_value": "78451.821532298447671507",
+            "fin_surplus_value": "178721.821532298447671507",
+            "total_surplus_value": "257173.643064596895343014",
+            "arb_objective": "fin_surplus",
+            "valuation": "78451.821532298447671507"
+          }
+        ],
+        "native_receipts": [
+          "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+        ],
+        "actor_delta": {
+          "btc-btc": 10,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 118,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28528658,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28528658,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845546,
+          1797945,
+          1832838,
+          708905,
+          386810
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528658,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1214280,
+          228655,
+          258222,
+          444669,
+          387041
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28528658,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28528658,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845546,
+          1797945,
+          1832838,
+          708905,
+          386810
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528658,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1214280,
+          228655,
+          258222,
+          444669,
+          387041
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28528658,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28528658,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845546,
+          1797945,
+          1832838,
+          708905,
+          386822
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528658,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1214280,
+          228655,
+          258222,
+          444669,
+          387053
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28528658,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28528658,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845546,
+          1797945,
+          1832838,
+          708905,
+          386822
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28528658,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1214280,
+          228655,
+          258222,
+          444669,
+          387053
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 117,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529337,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529337,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850014,
+          1803421,
+          1839253,
+          1857559,
+          507349
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529337,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215659,
+          246779,
+          286319,
+          480954,
+          393322
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529337,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529337,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850014,
+          1803421,
+          1839253,
+          1857559,
+          507349
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529337,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215659,
+          246779,
+          286319,
+          480954,
+          393322
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529337,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529337,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850014,
+          1803421,
+          1839253,
+          1857559,
+          507353
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529337,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215659,
+          246779,
+          286319,
+          480954,
+          393326
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529337,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529337,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850014,
+          1803421,
+          1839253,
+          1857559,
+          507353
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529337,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215659,
+          246779,
+          286319,
+          480954,
+          393326
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529377,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529377,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1868156,
+          1803421,
+          1839253,
+          1857586,
+          524298
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529377,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1233752,
+          246779,
+          286319,
+          491414,
+          407007
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529377,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529377,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1868156,
+          1803421,
+          1839253,
+          1857586,
+          524298
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529377,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1233752,
+          246779,
+          286319,
+          491414,
+          407007
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529377,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529377,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1868156,
+          1803421,
+          1839253,
+          1857586,
+          524303
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529377,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1233752,
+          246779,
+          286319,
+          491414,
+          407012
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529377,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529377,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1868156,
+          1803421,
+          1839253,
+          1857586,
+          524303
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529377,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1233752,
+          246779,
+          286319,
+          491414,
+          407012
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529417,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529417,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1863038,
+          1802262,
+          1838110,
+          1690637,
+          391784
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529417,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1228612,
+          245635,
+          285162,
+          475954,
+          392025
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529417,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529417,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1863038,
+          1802262,
+          1838110,
+          1690637,
+          391784
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529417,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1228612,
+          245635,
+          285162,
+          475954,
+          392025
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529417,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529417,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1863038,
+          1802262,
+          1838110,
+          1690637,
+          391791
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529417,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1228612,
+          245635,
+          285162,
+          475954,
+          392032
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529417,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529417,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1863038,
+          1802262,
+          1838110,
+          1690637,
+          391791
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529417,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1228612,
+          245635,
+          285162,
+          475954,
+          392032
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529457,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529457,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845496,
+          1802268,
+          1838110,
+          1677728,
+          379647
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529457,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1211166,
+          245638,
+          285165,
+          462959,
+          379862
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529457,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529457,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845496,
+          1802268,
+          1838110,
+          1677728,
+          379647
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529457,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1211166,
+          245638,
+          285165,
+          462959,
+          379862
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529457,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529457,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845496,
+          1802268,
+          1838110,
+          1677728,
+          379654
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529457,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1211166,
+          245638,
+          285165,
+          462959,
+          379869
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529457,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529457,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1845496,
+          1802268,
+          1838110,
+          1677728,
+          379654
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529457,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1211166,
+          245638,
+          285165,
+          462959,
+          379869
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529466,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529466,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          453910,
+          58204,
+          58204,
+          58204,
+          93847
+        ],
+        "errors": [
+          "Generic error: noncanonical envelope asset: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529466,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1235552,
+          249415,
+          288914,
+          501002,
+          393519
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529466,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529466,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          453910,
+          58204,
+          58204,
+          58204,
+          93847
+        ],
+        "errors": [
+          "Generic error: noncanonical envelope asset: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529466,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1235552,
+          249415,
+          288914,
+          501002,
+          393519
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529466,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529466,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          453910,
+          58204,
+          58204,
+          58204,
+          93844
+        ],
+        "errors": [
+          "Generic error: noncanonical envelope asset: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529466,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1235552,
+          249415,
+          288914,
+          501002,
+          393525
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529466,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529466,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          453910,
+          58204,
+          58204,
+          58204,
+          93844
+        ],
+        "errors": [
+          "Generic error: noncanonical envelope asset: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529466,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1235552,
+          249415,
+          288914,
+          501002,
+          393525
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 114,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529467,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529467,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850519,
+          1802262,
+          1838107,
+          1678705,
+          379692
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529467,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215913,
+          245635,
+          285162,
+          464012,
+          379914
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529467,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529467,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850519,
+          1802262,
+          1838107,
+          1678705,
+          379692
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529467,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215913,
+          245635,
+          285162,
+          464012,
+          379914
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529467,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529467,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850519,
+          1802262,
+          1838107,
+          1678705,
+          379699
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529467,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215913,
+          245635,
+          285162,
+          464012,
+          379921
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529467,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529467,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1850519,
+          1802262,
+          1838107,
+          1678705,
+          379699
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529467,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1215913,
+          245635,
+          285162,
+          464012,
+          379921
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 112,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529498,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529498,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1830955,
+          1802262,
+          1838107,
+          1662701,
+          366521
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529498,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1196080,
+          245635,
+          285162,
+          448154,
+          366703
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529498,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529498,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1830955,
+          1802262,
+          1838107,
+          1662701,
+          366521
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529498,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1196080,
+          245635,
+          285162,
+          448154,
+          366703
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529498,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529498,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1830955,
+          1802262,
+          1838107,
+          1662701,
+          366521
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529498,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1196080,
+          245635,
+          285162,
+          448154,
+          366703
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529498,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529498,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1830955,
+          1802262,
+          1838107,
+          1662701,
+          366521
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529498,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1196080,
+          245635,
+          285162,
+          448154,
+          366703
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 110,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529538,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529538,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1810158,
+          1798494,
+          1834327,
+          1325287,
+          363850
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529538,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1174853,
+          241855,
+          281364,
+          423144,
+          364037
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529538,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529538,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1810158,
+          1798494,
+          1834327,
+          1325287,
+          363850
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529538,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1174853,
+          241855,
+          281364,
+          423144,
+          364037
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529538,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529538,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1810158,
+          1798494,
+          1834327,
+          1325287,
+          363851
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529538,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1174853,
+          241855,
+          281364,
+          423144,
+          364038
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529538,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529538,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1810158,
+          1798494,
+          1834327,
+          1325287,
+          363851
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529538,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1174853,
+          241855,
+          281364,
+          423144,
+          364038
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 108,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529582,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529582,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1812966,
+          1802263,
+          1838107,
+          1659523,
+          366986
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529582,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1177893,
+          245635,
+          285162,
+          444952,
+          367221
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529582,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529582,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1812966,
+          1802263,
+          1838107,
+          1659523,
+          366986
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529582,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1177893,
+          245635,
+          285162,
+          444952,
+          367221
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529582,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529582,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1812966,
+          1802263,
+          1838107,
+          1659523,
+          366986
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529582,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1177893,
+          245635,
+          285162,
+          444952,
+          367221
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529582,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529582,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1812966,
+          1802263,
+          1838107,
+          1659523,
+          366986
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529582,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1177893,
+          245635,
+          285162,
+          444952,
+          367221
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529620,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529620,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1832472,
+          1803117,
+          1838950,
+          1678100,
+          388935
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529620,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1197713,
+          246485,
+          286010,
+          463435,
+          389182
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529620,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529620,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1832472,
+          1803117,
+          1838950,
+          1678100,
+          388935
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529620,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1197713,
+          246485,
+          286010,
+          463435,
+          389182
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529620,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529620,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1832472,
+          1803117,
+          1838950,
+          1678100,
+          388940
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529620,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1197713,
+          246485,
+          286010,
+          463435,
+          389187
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529620,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529620,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1832472,
+          1803117,
+          1838950,
+          1678100,
+          388940
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529620,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1197713,
+          246485,
+          286010,
+          463435,
+          389187
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 109,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529661,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529661,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1859760,
+          1803415,
+          1839250,
+          1857559,
+          500749
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529661,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1225034,
+          246779,
+          286319,
+          468780,
+          382340
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529661,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529661,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1859760,
+          1803415,
+          1839250,
+          1857559,
+          500749
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529661,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1225034,
+          246779,
+          286319,
+          468780,
+          382340
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529661,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529661,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1859760,
+          1803415,
+          1839250,
+          1857559,
+          500754
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529661,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1225034,
+          246779,
+          286319,
+          468780,
+          382345
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529661,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529661,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1859760,
+          1803415,
+          1839250,
+          1857559,
+          500754
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529661,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1225034,
+          246779,
+          286319,
+          468780,
+          382345
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 113,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529669,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529669,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1886221,
+          1803415,
+          1839250,
+          1857559,
+          505799
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529669,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1251983,
+          246779,
+          286319,
+          471932,
+          382402
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529669,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529669,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1886221,
+          1803415,
+          1839250,
+          1857559,
+          505799
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529669,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1251983,
+          246779,
+          286319,
+          471932,
+          382402
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529669,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529669,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1886221,
+          1803415,
+          1839250,
+          1857559,
+          505804
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529669,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1251983,
+          246779,
+          286319,
+          471932,
+          382407
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529669,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529669,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1886221,
+          1803415,
+          1839250,
+          1857559,
+          505804
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529669,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1251983,
+          246779,
+          286319,
+          471932,
+          382407
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 116,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      },
+      "baseline_completed_financial_parity": true
+    },
+    {
+      "height": 28529895,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529895,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          652840,
+          57565,
+          57565,
+          57565,
+          93207
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529895,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1539483,
+          273601,
+          318245,
+          637725,
+          1757762
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4903btc-btc",
+            "protocol_range_fee_value": "78280.091318714328627215",
+            "fin_surplus_value": "154408.091318714328627215",
+            "total_surplus_value": "232688.18263742865725443",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78280.091318714328627215"
+          }
+        ],
+        "native_receipts": [
+          "84B01BD09FEB830491BFB8F9C8ABBA02E2A117BEE12AA08D3138935EA72B4484"
+        ],
+        "actor_delta": {
+          "btc-btc": 5,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529895,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529895,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          652840,
+          57565,
+          57565,
+          57565,
+          93207
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529895,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1539483,
+          273601,
+          318245,
+          637725,
+          1757762
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4903btc-btc",
+            "protocol_range_fee_value": "78280.091318714328627215",
+            "fin_surplus_value": "154408.091318714328627215",
+            "total_surplus_value": "232688.18263742865725443",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78280.091318714328627215"
+          }
+        ],
+        "native_receipts": [
+          "84B01BD09FEB830491BFB8F9C8ABBA02E2A117BEE12AA08D3138935EA72B4484"
+        ],
+        "actor_delta": {
+          "btc-btc": 5,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529895,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529895,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          652840,
+          57565,
+          57565,
+          57565,
+          93204
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529895,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1539483,
+          273601,
+          318245,
+          637725,
+          1757762
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4903btc-btc",
+            "protocol_range_fee_value": "78280.091318714328627215",
+            "fin_surplus_value": "154408.091318714328627215",
+            "total_surplus_value": "232688.18263742865725443",
+            "arb_objective": "fin_surplus",
+            "valuation": "78280.091318714328627215"
+          }
+        ],
+        "native_receipts": [
+          "84B01BD09FEB830491BFB8F9C8ABBA02E2A117BEE12AA08D3138935EA72B4484"
+        ],
+        "actor_delta": {
+          "btc-btc": 5,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529895,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529895,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          652840,
+          57565,
+          57565,
+          57565,
+          93204
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529895,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1539483,
+          273601,
+          318245,
+          637725,
+          1757762
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4903btc-btc",
+            "protocol_range_fee_value": "78280.091318714328627215",
+            "fin_surplus_value": "154408.091318714328627215",
+            "total_surplus_value": "232688.18263742865725443",
+            "arb_objective": "fin_surplus",
+            "valuation": "78280.091318714328627215"
+          }
+        ],
+        "native_receipts": [
+          "84B01BD09FEB830491BFB8F9C8ABBA02E2A117BEE12AA08D3138935EA72B4484"
+        ],
+        "actor_delta": {
+          "btc-btc": 5,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 131,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529934,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529934,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          650741,
+          57566,
+          57566,
+          57566,
+          93208
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529934,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1551013,
+          274767,
+          319420,
+          672100,
+          524623
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529934,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529934,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          650741,
+          57566,
+          57566,
+          57566,
+          93208
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529934,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1551013,
+          274767,
+          319420,
+          672100,
+          524623
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529934,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529934,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          650741,
+          57566,
+          57566,
+          57566,
+          93205
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529934,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1551013,
+          274767,
+          319420,
+          672100,
+          524620
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529934,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529934,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          650741,
+          57566,
+          57566,
+          57566,
+          93205
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529934,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "no_certified_profitable_lot",
+        "job_gas": [
+          1551013,
+          274767,
+          319420,
+          672100,
+          524620
+        ],
+        "errors": [],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "btc-btc": 0,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 132,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529964,
+      "objective": "total_rujira_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529964,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          652453,
+          57566,
+          57566,
+          57566,
+          93208
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529964,
+        "objective": "total_rujira_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1560312,
+          274767,
+          319420,
+          659838,
+          1832976
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4906btc-btc",
+            "protocol_range_fee_value": "78137.9414238510063082",
+            "fin_surplus_value": "389902.9414238510063082",
+            "total_surplus_value": "468040.8828477020126164",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78137.9414238510063082"
+          }
+        ],
+        "native_receipts": [
+          "A658A7337E2E722A6AEF65B6CA3FFDE1337319092C7F5A4579634D1C054B2BA1"
+        ],
+        "actor_delta": {
+          "btc-btc": 6,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529964,
+      "objective": "total_rujira_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529964,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          652453,
+          57566,
+          57566,
+          57566,
+          93208
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529964,
+        "objective": "total_rujira_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1560312,
+          274767,
+          319420,
+          659838,
+          1832976
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4906btc-btc",
+            "protocol_range_fee_value": "78137.9414238510063082",
+            "fin_surplus_value": "389902.9414238510063082",
+            "total_surplus_value": "468040.8828477020126164",
+            "arb_objective": "total_rujira_surplus",
+            "valuation": "78137.9414238510063082"
+          }
+        ],
+        "native_receipts": [
+          "A658A7337E2E722A6AEF65B6CA3FFDE1337319092C7F5A4579634D1C054B2BA1"
+        ],
+        "actor_delta": {
+          "btc-btc": 6,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529964,
+      "objective": "fin_surplus",
+      "repeat": 0,
+      "deployed": {
+        "height": 28529964,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "job_failure",
+        "job_gas": [
+          652453,
+          57566,
+          57566,
+          57566,
+          93205
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529964,
+        "objective": "fin_surplus",
+        "repeat": 0,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1560312,
+          274767,
+          319420,
+          659838,
+          1832952
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4906btc-btc",
+            "protocol_range_fee_value": "78137.9414238510063082",
+            "fin_surplus_value": "389902.9414238510063082",
+            "total_surplus_value": "468040.8828477020126164",
+            "arb_objective": "fin_surplus",
+            "valuation": "78137.9414238510063082"
+          }
+        ],
+        "native_receipts": [
+          "A658A7337E2E722A6AEF65B6CA3FFDE1337319092C7F5A4579634D1C054B2BA1"
+        ],
+        "actor_delta": {
+          "btc-btc": 6,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    },
+    {
+      "height": 28529964,
+      "objective": "fin_surplus",
+      "repeat": 1,
+      "deployed": {
+        "height": 28529964,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "job_failure",
+        "job_gas": [
+          652453,
+          57566,
+          57566,
+          57566,
+          93205
+        ],
+        "errors": [
+          "Generic error: prepared pool bound: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed",
+          "Generic error: prepared cohort mismatch: execute wasm contract failed"
+        ],
+        "lots": [],
+        "native_receipts": [],
+        "actor_delta": {
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+          "btc-btc": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e"
+      },
+      "final": {
+        "height": 28529964,
+        "objective": "fin_surplus",
+        "repeat": 1,
+        "classification": "settled_arbitrage",
+        "job_gas": [
+          1560312,
+          274767,
+          319420,
+          659838,
+          1832952
+        ],
+        "errors": [],
+        "lots": [
+          {
+            "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+            "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+            "offer": "385033427tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+            "ask": "4906btc-btc",
+            "protocol_range_fee_value": "78137.9414238510063082",
+            "fin_surplus_value": "389902.9414238510063082",
+            "total_surplus_value": "468040.8828477020126164",
+            "arb_objective": "fin_surplus",
+            "valuation": "78137.9414238510063082"
+          }
+        ],
+        "native_receipts": [
+          "A658A7337E2E722A6AEF65B6CA3FFDE1337319092C7F5A4579634D1C054B2BA1"
+        ],
+        "actor_delta": {
+          "btc-btc": 6,
+          "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+        },
+        "queue_count": 133,
+        "remaining_native_hedges": 0,
+        "remaining_ledger_hedges": 0,
+        "wasm_sha256": "4407225125bbdf9cdb3b2444c6146bd2639de8ad37ec38082e866a41d2d9ff02"
+      }
+    }
+  ],
+  "storage_probes": [
+    {
+      "height": 28528628,
+      "probe": "queue",
+      "native_query_wasm_gas": 658999,
+      "direct_kv_wasm_gas": 682305
+    },
+    {
+      "height": 28528628,
+      "probe": "mimir",
+      "native_query_wasm_gas": 14407,
+      "direct_kv_wasm_gas": 11487
+    },
+    {
+      "height": 28528628,
+      "probe": "backing",
+      "native_query_wasm_gas": 20565,
+      "direct_kv_wasm_gas": 18286
+    },
+    {
+      "height": 28528628,
+      "probe": "bank",
+      "native_query_wasm_gas": 18902,
+      "direct_kv_wasm_gas": 19198
+    },
+    {
+      "height": 28528628,
+      "probe": "aggregate",
+      "native_query_wasm_gas": 4453627,
+      "direct_kv_wasm_gas": 49474
+    },
+    {
+      "height": 28528658,
+      "probe": "queue",
+      "native_query_wasm_gas": 653720,
+      "direct_kv_wasm_gas": 676841
+    },
+    {
+      "height": 28528658,
+      "probe": "mimir",
+      "native_query_wasm_gas": 14407,
+      "direct_kv_wasm_gas": 11487
+    },
+    {
+      "height": 28528658,
+      "probe": "backing",
+      "native_query_wasm_gas": 20565,
+      "direct_kv_wasm_gas": 18286
+    },
+    {
+      "height": 28528658,
+      "probe": "bank",
+      "native_query_wasm_gas": 18902,
+      "direct_kv_wasm_gas": 19198
+    },
+    {
+      "height": 28528658,
+      "probe": "aggregate",
+      "native_query_wasm_gas": 4453645,
+      "direct_kv_wasm_gas": 49474
+    },
+    {
+      "height": 28529669,
+      "probe": "queue",
+      "native_query_wasm_gas": 667750,
+      "direct_kv_wasm_gas": 690756
+    },
+    {
+      "height": 28529669,
+      "probe": "mimir",
+      "native_query_wasm_gas": 14407,
+      "direct_kv_wasm_gas": 11487
+    },
+    {
+      "height": 28529669,
+      "probe": "backing",
+      "native_query_wasm_gas": 20565,
+      "direct_kv_wasm_gas": 18286
+    },
+    {
+      "height": 28529669,
+      "probe": "bank",
+      "native_query_wasm_gas": 18902,
+      "direct_kv_wasm_gas": 19198
+    },
+    {
+      "height": 28529669,
+      "probe": "aggregate",
+      "native_query_wasm_gas": 4453627,
+      "direct_kv_wasm_gas": 49474
+    },
+    {
+      "height": 28529964,
+      "probe": "queue",
+      "native_query_wasm_gas": 747901,
+      "direct_kv_wasm_gas": 784127
+    },
+    {
+      "height": 28529964,
+      "probe": "mimir",
+      "native_query_wasm_gas": 14407,
+      "direct_kv_wasm_gas": 11487
+    },
+    {
+      "height": 28529964,
+      "probe": "backing",
+      "native_query_wasm_gas": 20565,
+      "direct_kv_wasm_gas": 18286
+    },
+    {
+      "height": 28529964,
+      "probe": "bank",
+      "native_query_wasm_gas": 18892,
+      "direct_kv_wasm_gas": 19189
+    },
+    {
+      "height": 28529964,
+      "probe": "aggregate",
+      "native_query_wasm_gas": 4518694,
+      "direct_kv_wasm_gas": 49474
+    }
+  ],
+  "quality": {
+    "rust_workspace_passed": 449,
+    "rust_workspace_preexisting_network_ignored": 3,
+    "rust_kv_tests_passed": 5,
+    "native_cases_passed": 96,
+    "native_skipped": 0,
+    "clippy": "passed default and kv-profile",
+    "parent_observations_unchanged": true,
+    "bounded_pool_partition": "all counts 0..128, foreign mask all 128 positions",
+    "native_binding": "discarded-state only; ordinary committed contexts retain unsupported CustomQuery",
+    "final_rebuild_byte_identical": true
+  }
+}

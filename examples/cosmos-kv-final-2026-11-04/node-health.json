@@ -1,0 +1,8 @@
+{
+  "node_release": "3.21.0",
+  "native_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+  "height": 28530983,
+  "catching_up": false,
+  "block_time": "2026-11-04T13:55:30.926505663Z",
+  "simulation_binding": "ordinary committed contexts unchanged"
+}
