@@ -1,0 +1,43 @@
+{
+  "actor_balances": {
+    "btc-btc": 1000000,
+    "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 50000000000
+  },
+  "actor_balances_unchanged": true,
+  "broadcasts": false,
+  "code_id": 210,
+  "complete_cohorts": 55,
+  "consequential_cohort_errors": 9,
+  "contract_changes": false,
+  "deployed_arb_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e",
+  "fin_arb_jobs_completed": 58,
+  "fin_arb_lots": 0,
+  "migration_height": 28529330,
+  "missed_profitable_arbitrage_established": false,
+  "native_actor_legs": 0,
+  "native_asset_execution_heights": [
+    28529466,
+    28529467
+  ],
+  "native_asset_final_rune_atoms": 91520324054,
+  "native_asset_id": "BB90ADC87C5392573C7421A9C6065C7AD2894FD991D2FE95FA02EE3F674C8116",
+  "native_compatibility_gap_confirmed": true,
+  "observed_through_height": 28529567,
+  "observed_through_time_utc": "2026-11-04T11:31:24.903018668Z",
+  "parent_observations_unchanged": true,
+  "pending_hedges": 0,
+  "post_migration_out_of_gas_observed": 0,
+  "primary_refusals": {
+    "noncanonical envelope asset": [
+      28529466
+    ],
+    "prepared pool bound": [
+      28529393,
+      28529440
+    ]
+  },
+  "public_cranks": 58,
+  "refusal_reproductions": 4,
+  "replay_first_job_gas": 453910,
+  "runtime_code_overrides": false
+}
