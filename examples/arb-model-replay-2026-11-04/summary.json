@@ -1,0 +1,6594 @@
+[
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521049,
+    "job_gas": [
+      1770657,
+      1830266,
+      1874758,
+      846812,
+      433074
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521049,
+    "job_gas": [
+      1770657,
+      1830266,
+      1874758,
+      846812,
+      433074
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521049,
+    "job_gas": [
+      1770657,
+      1830266,
+      1874758,
+      846812,
+      433078
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521049,
+    "job_gas": [
+      1770657,
+      1830266,
+      1874758,
+      846812,
+      433078
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521051,
+    "job_gas": [
+      1746893,
+      1828354,
+      1874443,
+      1479737,
+      424080
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521051,
+    "job_gas": [
+      1746893,
+      1828354,
+      1874443,
+      1479737,
+      424080
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521051,
+    "job_gas": [
+      1746893,
+      1828354,
+      1874443,
+      1479737,
+      424084
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521051,
+    "job_gas": [
+      1746893,
+      1828354,
+      1874443,
+      1479737,
+      424084
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521055,
+    "job_gas": [
+      1781283,
+      1828354,
+      1874443,
+      1522078,
+      484531
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521055,
+    "job_gas": [
+      1781283,
+      1828354,
+      1874443,
+      1522078,
+      484531
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521055,
+    "job_gas": [
+      1781283,
+      1828354,
+      1874443,
+      1522078,
+      484533
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521055,
+    "job_gas": [
+      1781283,
+      1828354,
+      1874443,
+      1522078,
+      484533
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521059,
+    "job_gas": [
+      1768069,
+      1826957,
+      1871452,
+      854069,
+      269178
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521059,
+    "job_gas": [
+      1768069,
+      1826957,
+      1871452,
+      854069,
+      269178
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521059,
+    "job_gas": [
+      1768069,
+      1826957,
+      1871452,
+      854069,
+      269175
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521059,
+    "job_gas": [
+      1768069,
+      1826957,
+      1871452,
+      854069,
+      269175
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521061,
+    "job_gas": [
+      1741205,
+      1826994,
+      1871489,
+      819779,
+      422492
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521061,
+    "job_gas": [
+      1741205,
+      1826994,
+      1871489,
+      819779,
+      422492
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521061,
+    "job_gas": [
+      1741205,
+      1826994,
+      1871489,
+      819779,
+      422505
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521061,
+    "job_gas": [
+      1741205,
+      1826994,
+      1871489,
+      819779,
+      422505
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521065,
+    "job_gas": [
+      1767286,
+      1830467,
+      1874959,
+      1149780,
+      412162
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521065,
+    "job_gas": [
+      1767286,
+      1830467,
+      1874959,
+      1149780,
+      412162
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521065,
+    "job_gas": [
+      1767286,
+      1830467,
+      1874959,
+      1149780,
+      412166
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521065,
+    "job_gas": [
+      1767286,
+      1830467,
+      1874959,
+      1149780,
+      412166
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 18,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521069,
+    "job_gas": [
+      1745357,
+      1830466,
+      1874958,
+      1182480,
+      1696234
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "4642btc-btc",
+        "fin_surplus_value": "267660.096515818982779335",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77866.096515818982779335",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "345526.19303163796555867",
+        "valuation": "77866.096515818982779335"
+      }
+    ],
+    "native_receipts": [
+      "1EBC28D5F2381C413935E95C33F3754EF455B27A0A47D6F911C429232DC41896"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 18,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521069,
+    "job_gas": [
+      1745357,
+      1830466,
+      1874958,
+      1182480,
+      1696234
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "4642btc-btc",
+        "fin_surplus_value": "267660.096515818982779335",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77866.096515818982779335",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "345526.19303163796555867",
+        "valuation": "77866.096515818982779335"
+      }
+    ],
+    "native_receipts": [
+      "1EBC28D5F2381C413935E95C33F3754EF455B27A0A47D6F911C429232DC41896"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 18,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521069,
+    "job_gas": [
+      1745357,
+      1830466,
+      1874958,
+      1182480,
+      1696217
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "4642btc-btc",
+        "fin_surplus_value": "267660.096515818982779335",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77866.096515818982779335",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "345526.19303163796555867",
+        "valuation": "77866.096515818982779335"
+      }
+    ],
+    "native_receipts": [
+      "1EBC28D5F2381C413935E95C33F3754EF455B27A0A47D6F911C429232DC41896"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 18,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521069,
+    "job_gas": [
+      1745357,
+      1830466,
+      1874958,
+      1182480,
+      1696217
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "4642btc-btc",
+        "fin_surplus_value": "267660.096515818982779335",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77866.096515818982779335",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "345526.19303163796555867",
+        "valuation": "77866.096515818982779335"
+      }
+    ],
+    "native_receipts": [
+      "1EBC28D5F2381C413935E95C33F3754EF455B27A0A47D6F911C429232DC41896"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 107,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521071,
+    "job_gas": [
+      1805235,
+      1830400,
+      1874892,
+      1160103,
+      442548
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521071,
+    "job_gas": [
+      1805235,
+      1830400,
+      1874892,
+      1160103,
+      442548
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521071,
+    "job_gas": [
+      1805235,
+      1830400,
+      1874892,
+      1160103,
+      442555
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521071,
+    "job_gas": [
+      1805235,
+      1830400,
+      1874892,
+      1160103,
+      442555
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521075,
+    "job_gas": [
+      1730156,
+      1826991,
+      1871486,
+      808674,
+      420140
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521075,
+    "job_gas": [
+      1730156,
+      1826991,
+      1871486,
+      808674,
+      420140
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521075,
+    "job_gas": [
+      1730156,
+      1826991,
+      1871486,
+      808674,
+      420146
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521075,
+    "job_gas": [
+      1730156,
+      1826991,
+      1871486,
+      808674,
+      420146
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 103,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 19,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521079,
+    "job_gas": [
+      1772778,
+      1830434,
+      1875043,
+      1197550,
+      1725752
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189623.126539193112423666",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77838.126539193112423666",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267461.253078386224847332",
+        "valuation": "77838.126539193112423666"
+      }
+    ],
+    "native_receipts": [
+      "43578BFA96503B132066FD1057AE6614499DB4A9CA6734EB7EAA51F14EE7A779"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 19,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521079,
+    "job_gas": [
+      1772778,
+      1830434,
+      1875043,
+      1197550,
+      1725752
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189623.126539193112423666",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77838.126539193112423666",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267461.253078386224847332",
+        "valuation": "77838.126539193112423666"
+      }
+    ],
+    "native_receipts": [
+      "43578BFA96503B132066FD1057AE6614499DB4A9CA6734EB7EAA51F14EE7A779"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 19,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521079,
+    "job_gas": [
+      1772778,
+      1830434,
+      1875043,
+      1197550,
+      1725727
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189623.126539193112423666",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77838.126539193112423666",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267461.253078386224847332",
+        "valuation": "77838.126539193112423666"
+      }
+    ],
+    "native_receipts": [
+      "43578BFA96503B132066FD1057AE6614499DB4A9CA6734EB7EAA51F14EE7A779"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 19,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521079,
+    "job_gas": [
+      1772778,
+      1830434,
+      1875043,
+      1197550,
+      1725727
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189623.126539193112423666",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77838.126539193112423666",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267461.253078386224847332",
+        "valuation": "77838.126539193112423666"
+      }
+    ],
+    "native_receipts": [
+      "43578BFA96503B132066FD1057AE6614499DB4A9CA6734EB7EAA51F14EE7A779"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 9,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521081,
+    "job_gas": [
+      1737933,
+      1830435,
+      1875044,
+      1146488,
+      1623476
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189642.235058564420862949",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77857.235058564420862949",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267499.470117128841725898",
+        "valuation": "77857.235058564420862949"
+      }
+    ],
+    "native_receipts": [
+      "5447DEADE7EACD939E7E34F64E8217B32A53CCA63443D602BFB8B2FB7F74D25E"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 9,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521081,
+    "job_gas": [
+      1737933,
+      1830435,
+      1875044,
+      1146488,
+      1623476
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189642.235058564420862949",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77857.235058564420862949",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267499.470117128841725898",
+        "valuation": "77857.235058564420862949"
+      }
+    ],
+    "native_receipts": [
+      "5447DEADE7EACD939E7E34F64E8217B32A53CCA63443D602BFB8B2FB7F74D25E"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 9,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521081,
+    "job_gas": [
+      1737933,
+      1830435,
+      1875044,
+      1146488,
+      1623463
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189642.235058564420862949",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77857.235058564420862949",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267499.470117128841725898",
+        "valuation": "77857.235058564420862949"
+      }
+    ],
+    "native_receipts": [
+      "5447DEADE7EACD939E7E34F64E8217B32A53CCA63443D602BFB8B2FB7F74D25E"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 9,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521081,
+    "job_gas": [
+      1737933,
+      1830435,
+      1875044,
+      1146488,
+      1623463
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "4641btc-btc",
+        "fin_surplus_value": "189642.235058564420862949",
+        "offer": "361926899tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "77857.235058564420862949",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "267499.470117128841725898",
+        "valuation": "77857.235058564420862949"
+      }
+    ],
+    "native_receipts": [
+      "5447DEADE7EACD939E7E34F64E8217B32A53CCA63443D602BFB8B2FB7F74D25E"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521085,
+    "job_gas": [
+      1802228,
+      1830434,
+      1875043,
+      1174503,
+      381377
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521085,
+    "job_gas": [
+      1802228,
+      1830434,
+      1875043,
+      1174503,
+      381377
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521085,
+    "job_gas": [
+      1802228,
+      1830434,
+      1875043,
+      1174503,
+      381375
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521085,
+    "job_gas": [
+      1802228,
+      1830434,
+      1875043,
+      1174503,
+      381375
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521089,
+    "job_gas": [
+      1771802,
+      1826047,
+      1870545,
+      835000,
+      429664
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521089,
+    "job_gas": [
+      1771802,
+      1826047,
+      1870545,
+      835000,
+      429664
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521089,
+    "job_gas": [
+      1771802,
+      1826047,
+      1870545,
+      835000,
+      429669
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521089,
+    "job_gas": [
+      1771802,
+      1826047,
+      1870545,
+      835000,
+      429669
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521090,
+    "job_gas": [
+      1778429,
+      1826046,
+      1870545,
+      829776,
+      421180
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521090,
+    "job_gas": [
+      1778429,
+      1826046,
+      1870545,
+      829776,
+      421180
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521090,
+    "job_gas": [
+      1778429,
+      1826046,
+      1870545,
+      829776,
+      421185
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521090,
+    "job_gas": [
+      1778429,
+      1826046,
+      1870545,
+      829776,
+      421185
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521098,
+    "job_gas": [
+      1775258,
+      1826413,
+      1870912,
+      825765,
+      421083
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521098,
+    "job_gas": [
+      1775258,
+      1826413,
+      1870912,
+      825765,
+      421083
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521098,
+    "job_gas": [
+      1775258,
+      1826413,
+      1870912,
+      825765,
+      421089
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521098,
+    "job_gas": [
+      1775258,
+      1826413,
+      1870912,
+      825765,
+      421089
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521104,
+    "job_gas": [
+      1755133,
+      1826047,
+      1870546,
+      811459,
+      407055
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521104,
+    "job_gas": [
+      1755133,
+      1826047,
+      1870546,
+      811459,
+      407055
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521104,
+    "job_gas": [
+      1755133,
+      1826047,
+      1870546,
+      811459,
+      407059
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521104,
+    "job_gas": [
+      1755133,
+      1826047,
+      1870546,
+      811459,
+      407059
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521107,
+    "job_gas": [
+      1754279,
+      1826046,
+      1870545,
+      822587,
+      253312
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521107,
+    "job_gas": [
+      1754279,
+      1826046,
+      1870545,
+      822587,
+      253312
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521107,
+    "job_gas": [
+      1754279,
+      1826046,
+      1870545,
+      822587,
+      253308
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521107,
+    "job_gas": [
+      1754279,
+      1826046,
+      1870545,
+      822587,
+      253308
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521109,
+    "job_gas": [
+      1783298,
+      1826051,
+      1870549,
+      836859,
+      424954
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521109,
+    "job_gas": [
+      1783298,
+      1826051,
+      1870549,
+      836859,
+      424954
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521109,
+    "job_gas": [
+      1783298,
+      1826051,
+      1870549,
+      836859,
+      424960
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521109,
+    "job_gas": [
+      1783298,
+      1826051,
+      1870549,
+      836859,
+      424960
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521113,
+    "job_gas": [
+      1802703,
+      1826044,
+      1870542,
+      872199,
+      291687
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521113,
+    "job_gas": [
+      1802703,
+      1826044,
+      1870542,
+      872199,
+      291687
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521113,
+    "job_gas": [
+      1802703,
+      1826044,
+      1870542,
+      872199,
+      291683
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521113,
+    "job_gas": [
+      1802703,
+      1826044,
+      1870542,
+      872199,
+      291683
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521115,
+    "job_gas": [
+      1779961,
+      1832489,
+      1876978,
+      1217794,
+      491877
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521115,
+    "job_gas": [
+      1779961,
+      1832489,
+      1876978,
+      1217794,
+      491877
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521115,
+    "job_gas": [
+      1779961,
+      1832489,
+      1876978,
+      1217794,
+      491881
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521115,
+    "job_gas": [
+      1779961,
+      1832489,
+      1876978,
+      1217794,
+      491881
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521118,
+    "job_gas": [
+      1789868,
+      1829186,
+      1873676,
+      1172697,
+      472455
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521118,
+    "job_gas": [
+      1789868,
+      1829186,
+      1873676,
+      1172697,
+      472455
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521118,
+    "job_gas": [
+      1789868,
+      1829186,
+      1873676,
+      1172697,
+      472461
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521118,
+    "job_gas": [
+      1789868,
+      1829186,
+      1873676,
+      1172697,
+      472461
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521124,
+    "job_gas": [
+      1791747,
+      1828815,
+      1873305,
+      831570,
+      463423
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521124,
+    "job_gas": [
+      1791747,
+      1828815,
+      1873305,
+      831570,
+      463423
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521124,
+    "job_gas": [
+      1791747,
+      1828815,
+      1873305,
+      831570,
+      463422
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521124,
+    "job_gas": [
+      1791747,
+      1828815,
+      1873305,
+      831570,
+      463422
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521128,
+    "job_gas": [
+      1735185,
+      1826410,
+      1870909,
+      817934,
+      452982
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521128,
+    "job_gas": [
+      1735185,
+      1826410,
+      1870909,
+      817934,
+      452982
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521128,
+    "job_gas": [
+      1735185,
+      1826410,
+      1870909,
+      817934,
+      452979
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521128,
+    "job_gas": [
+      1735185,
+      1826410,
+      1870909,
+      817934,
+      452979
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521133,
+    "job_gas": [
+      1802843,
+      1834519,
+      1879010,
+      846361,
+      483645
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521133,
+    "job_gas": [
+      1802843,
+      1834519,
+      1879010,
+      846361,
+      483645
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521133,
+    "job_gas": [
+      1802843,
+      1834519,
+      1879010,
+      846361,
+      483644
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521133,
+    "job_gas": [
+      1802843,
+      1834519,
+      1879010,
+      846361,
+      483644
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521135,
+    "job_gas": [
+      1818837,
+      1826044,
+      1870541,
+      856025,
+      484890
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521135,
+    "job_gas": [
+      1818837,
+      1826044,
+      1870541,
+      856025,
+      484890
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521135,
+    "job_gas": [
+      1818837,
+      1826044,
+      1870541,
+      856025,
+      484889
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521135,
+    "job_gas": [
+      1818837,
+      1826044,
+      1870541,
+      856025,
+      484889
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521139,
+    "job_gas": [
+      1724128,
+      1826050,
+      1870549,
+      817253,
+      445264
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521139,
+    "job_gas": [
+      1724128,
+      1826050,
+      1870549,
+      817253,
+      445264
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521139,
+    "job_gas": [
+      1724128,
+      1826050,
+      1870549,
+      817253,
+      445261
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521139,
+    "job_gas": [
+      1724128,
+      1826050,
+      1870549,
+      817253,
+      445261
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 102,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521147,
+    "job_gas": [
+      1738385,
+      1830500,
+      1872765,
+      1816127,
+      455723
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521147,
+    "job_gas": [
+      1738385,
+      1830500,
+      1872765,
+      1816127,
+      455723
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521147,
+    "job_gas": [
+      1738385,
+      1830500,
+      1872765,
+      1816127,
+      455729
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521147,
+    "job_gas": [
+      1738385,
+      1830500,
+      1872765,
+      1816127,
+      455729
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521149,
+    "job_gas": [
+      1804249,
+      1833603,
+      1875868,
+      1836155,
+      471780
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521149,
+    "job_gas": [
+      1804249,
+      1833603,
+      1875868,
+      1836155,
+      471780
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521149,
+    "job_gas": [
+      1804249,
+      1833603,
+      1875868,
+      1836155,
+      471786
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521149,
+    "job_gas": [
+      1804249,
+      1833603,
+      1875868,
+      1836155,
+      471786
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521152,
+    "job_gas": [
+      1786370,
+      1824782,
+      1871333,
+      1900004,
+      375673
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521152,
+    "job_gas": [
+      1786370,
+      1824782,
+      1871333,
+      1900004,
+      375673
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521152,
+    "job_gas": [
+      1786370,
+      1824782,
+      1871333,
+      1900004,
+      375669
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521152,
+    "job_gas": [
+      1786370,
+      1824782,
+      1871333,
+      1900004,
+      375669
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521156,
+    "job_gas": [
+      1740840,
+      1826531,
+      1872613,
+      1453976,
+      429259
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521156,
+    "job_gas": [
+      1740840,
+      1826531,
+      1872613,
+      1453976,
+      429259
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521156,
+    "job_gas": [
+      1740840,
+      1826531,
+      1872613,
+      1453976,
+      429263
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521156,
+    "job_gas": [
+      1740840,
+      1826531,
+      1872613,
+      1453976,
+      429263
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521161,
+    "job_gas": [
+      1750963,
+      1826529,
+      1872611,
+      1480058,
+      462603
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521161,
+    "job_gas": [
+      1750963,
+      1826529,
+      1872611,
+      1480058,
+      462603
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521161,
+    "job_gas": [
+      1750963,
+      1826529,
+      1872611,
+      1480058,
+      462608
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521161,
+    "job_gas": [
+      1750963,
+      1826529,
+      1872611,
+      1480058,
+      462608
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 105,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521163,
+    "job_gas": [
+      1738126,
+      1826527,
+      1872610,
+      1459307,
+      435321
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521163,
+    "job_gas": [
+      1738126,
+      1826527,
+      1872610,
+      1459307,
+      435321
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521163,
+    "job_gas": [
+      1738126,
+      1826527,
+      1872610,
+      1459307,
+      435325
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521163,
+    "job_gas": [
+      1738126,
+      1826527,
+      1872610,
+      1459307,
+      435325
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 104,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521167,
+    "job_gas": [
+      1765369,
+      1826527,
+      1872610,
+      1486957,
+      456493
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521167,
+    "job_gas": [
+      1765369,
+      1826527,
+      1872610,
+      1486957,
+      456493
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521167,
+    "job_gas": [
+      1765369,
+      1826527,
+      1872610,
+      1486957,
+      456499
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521167,
+    "job_gas": [
+      1765369,
+      1826527,
+      1872610,
+      1486957,
+      456499
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 108,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521176,
+    "job_gas": [
+      1810224,
+      1830497,
+      1872489,
+      1844956,
+      471690
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521176,
+    "job_gas": [
+      1810224,
+      1830497,
+      1872489,
+      1844956,
+      471690
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521176,
+    "job_gas": [
+      1810224,
+      1830497,
+      1872489,
+      1844956,
+      471696
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521176,
+    "job_gas": [
+      1810224,
+      1830497,
+      1872489,
+      1844956,
+      471696
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521178,
+    "job_gas": [
+      1827112,
+      1830500,
+      1872492,
+      1830717,
+      438173
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521178,
+    "job_gas": [
+      1827112,
+      1830500,
+      1872492,
+      1830717,
+      438173
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521178,
+    "job_gas": [
+      1827112,
+      1830500,
+      1872492,
+      1830717,
+      438178
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521178,
+    "job_gas": [
+      1827112,
+      1830500,
+      1872492,
+      1830717,
+      438178
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521182,
+    "job_gas": [
+      1858073,
+      1830466,
+      1872458,
+      1849653,
+      459117
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 121,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521182,
+    "job_gas": [
+      1858073,
+      1830466,
+      1872458,
+      1849653,
+      459117
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 121,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521182,
+    "job_gas": [
+      1858073,
+      1830466,
+      1872458,
+      1849653,
+      459122
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 121,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521182,
+    "job_gas": [
+      1858073,
+      1830466,
+      1872458,
+      1849653,
+      459122
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 121,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521186,
+    "job_gas": [
+      1921825,
+      1830464,
+      1872457,
+      1858074,
+      478882
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 126,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521186,
+    "job_gas": [
+      1921825,
+      1830464,
+      1872457,
+      1858074,
+      478882
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 126,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521186,
+    "job_gas": [
+      1921825,
+      1830464,
+      1872457,
+      1858074,
+      478888
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 126,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521186,
+    "job_gas": [
+      1921825,
+      1830464,
+      1872457,
+      1858074,
+      478888
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 126,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521188,
+    "job_gas": [
+      1884656,
+      1830050,
+      1877869,
+      1213161,
+      276867
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521188,
+    "job_gas": [
+      1884656,
+      1830050,
+      1877869,
+      1213161,
+      276867
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521188,
+    "job_gas": [
+      1884656,
+      1830050,
+      1877869,
+      1213161,
+      276863
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521188,
+    "job_gas": [
+      1884656,
+      1830050,
+      1877869,
+      1213161,
+      276863
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521195,
+    "job_gas": [
+      1857354,
+      1830054,
+      1877873,
+      1179007,
+      441603
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521195,
+    "job_gas": [
+      1857354,
+      1830054,
+      1877873,
+      1179007,
+      441603
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521195,
+    "job_gas": [
+      1857354,
+      1830054,
+      1877873,
+      1179007,
+      441609
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521195,
+    "job_gas": [
+      1857354,
+      1830054,
+      1877873,
+      1179007,
+      441609
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 122,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1274305
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521416,
+    "job_gas": [
+      1858959,
+      1828719,
+      1870716,
+      1509227,
+      1843274
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "1754869895tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "7440631.694263690059064893",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "438698",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "7616136.694263690059064893",
+        "valuation": "77907.344879367304034437"
+      }
+    ],
+    "native_receipts": [
+      "357C0683A8BF472B8A6761EF122E549BEF9E0DE106A317E416112CDE2153718B"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1274305
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521416,
+    "job_gas": [
+      1858959,
+      1828719,
+      1870716,
+      1509227,
+      1843274
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "1754869895tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "7440631.694263690059064893",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "438698",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "7616136.694263690059064893",
+        "valuation": "77907.344879367304034437"
+      }
+    ],
+    "native_receipts": [
+      "357C0683A8BF472B8A6761EF122E549BEF9E0DE106A317E416112CDE2153718B"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1274305
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521416,
+    "job_gas": [
+      1858959,
+      1828719,
+      1870716,
+      1509227,
+      1843245
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "1754869895tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "7440631.694263690059064893",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "438698",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "7616136.694263690059064893",
+        "valuation": "77907.344879367304034437"
+      }
+    ],
+    "native_receipts": [
+      "357C0683A8BF472B8A6761EF122E549BEF9E0DE106A317E416112CDE2153718B"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1274305
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521416,
+    "job_gas": [
+      1858959,
+      1828719,
+      1870716,
+      1509227,
+      1843245
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "1754869895tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "7440631.694263690059064893",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "438698",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "7616136.694263690059064893",
+        "valuation": "77907.344879367304034437"
+      }
+    ],
+    "native_receipts": [
+      "357C0683A8BF472B8A6761EF122E549BEF9E0DE106A317E416112CDE2153718B"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521419,
+    "job_gas": [
+      1864035,
+      1828722,
+      1870720,
+      1504082,
+      257887
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521419,
+    "job_gas": [
+      1864035,
+      1828722,
+      1870720,
+      1504082,
+      257887
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521419,
+    "job_gas": [
+      1864035,
+      1828722,
+      1870720,
+      1504082,
+      257883
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521419,
+    "job_gas": [
+      1864035,
+      1828722,
+      1870720,
+      1504082,
+      257883
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1272415
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521423,
+    "job_gas": [
+      1852362,
+      1822993,
+      1869279,
+      1824814,
+      1857650
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "1758970785tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "11474143.427620382421227337",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439728",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "11650058.427620382421227337",
+        "valuation": "77921.584593052357597357"
+      }
+    ],
+    "native_receipts": [
+      "C5D492015556E640761172D9DEE33D805B2E86D78C76ADEC90B927680F752271"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 118,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1272415
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521423,
+    "job_gas": [
+      1852362,
+      1822993,
+      1869279,
+      1824814,
+      1857650
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "1758970785tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "11474143.427620382421227337",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439728",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "11650058.427620382421227337",
+        "valuation": "77921.584593052357597357"
+      }
+    ],
+    "native_receipts": [
+      "C5D492015556E640761172D9DEE33D805B2E86D78C76ADEC90B927680F752271"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 118,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1272415
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521423,
+    "job_gas": [
+      1852362,
+      1822993,
+      1869279,
+      1824814,
+      1857640
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "1758970785tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "11474143.427620382421227337",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439728",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "11650058.427620382421227337",
+        "valuation": "77921.584593052357597357"
+      }
+    ],
+    "native_receipts": [
+      "C5D492015556E640761172D9DEE33D805B2E86D78C76ADEC90B927680F752271"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 118,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 1272415
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521423,
+    "job_gas": [
+      1852362,
+      1822993,
+      1869279,
+      1824814,
+      1857640
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "1758970785tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "11474143.427620382421227337",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439728",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "11650058.427620382421227337",
+        "valuation": "77921.584593052357597357"
+      }
+    ],
+    "native_receipts": [
+      "C5D492015556E640761172D9DEE33D805B2E86D78C76ADEC90B927680F752271"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 118,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 451229
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521428,
+    "job_gas": [
+      1809471,
+      1822964,
+      1869250,
+      1903432,
+      1931224
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "1757107771tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "9642315.601832198638366028",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439272",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9818044.601832198638366028",
+        "valuation": "77928.564422306768121746"
+      }
+    ],
+    "native_receipts": [
+      "6BBCE076150FE55AB6FE8EA9EC1A134A1A423569203E588627CCF868E525236F"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 451229
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521428,
+    "job_gas": [
+      1809471,
+      1822964,
+      1869250,
+      1903432,
+      1931224
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "1757107771tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "9642315.601832198638366028",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439272",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9818044.601832198638366028",
+        "valuation": "77928.564422306768121746"
+      }
+    ],
+    "native_receipts": [
+      "6BBCE076150FE55AB6FE8EA9EC1A134A1A423569203E588627CCF868E525236F"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 451229
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521428,
+    "job_gas": [
+      1809471,
+      1822964,
+      1869250,
+      1903432,
+      1931189
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "1757107771tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "9642315.601832198638366028",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439272",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9818044.601832198638366028",
+        "valuation": "77928.564422306768121746"
+      }
+    ],
+    "native_receipts": [
+      "6BBCE076150FE55AB6FE8EA9EC1A134A1A423569203E588627CCF868E525236F"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 451229
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521428,
+    "job_gas": [
+      1809471,
+      1822964,
+      1869250,
+      1903432,
+      1931189
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "1757107771tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "fin_surplus_value": "9642315.601832198638366028",
+        "offer": "22105btc-btc",
+        "protocol_range_fee_value": "439272",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9818044.601832198638366028",
+        "valuation": "77928.564422306768121746"
+      }
+    ],
+    "native_receipts": [
+      "6BBCE076150FE55AB6FE8EA9EC1A134A1A423569203E588627CCF868E525236F"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521430,
+    "job_gas": [
+      1827553,
+      1830666,
+      1872664,
+      1861201,
+      452781
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521430,
+    "job_gas": [
+      1827553,
+      1830666,
+      1872664,
+      1861201,
+      452781
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521430,
+    "job_gas": [
+      1827553,
+      1830666,
+      1872664,
+      1861201,
+      452768
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521430,
+    "job_gas": [
+      1827553,
+      1830666,
+      1872664,
+      1861201,
+      452768
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521438,
+    "job_gas": [
+      1838557,
+      1826417,
+      1877377,
+      1150196,
+      390877
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521438,
+    "job_gas": [
+      1838557,
+      1826417,
+      1877377,
+      1150196,
+      390877
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521438,
+    "job_gas": [
+      1838557,
+      1826417,
+      1877377,
+      1150196,
+      390882
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521438,
+    "job_gas": [
+      1838557,
+      1826417,
+      1877377,
+      1150196,
+      390882
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521440,
+    "job_gas": [
+      1937218,
+      1835852,
+      1886808,
+      1293007,
+      324200
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 130,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521440,
+    "job_gas": [
+      1937218,
+      1835852,
+      1886808,
+      1293007,
+      324200
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 130,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521440,
+    "job_gas": [
+      1937218,
+      1835852,
+      1886808,
+      1293007,
+      324197
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 130,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521440,
+    "job_gas": [
+      1937218,
+      1835852,
+      1886808,
+      1293007,
+      324197
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 130,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 39,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521443,
+    "job_gas": [
+      1831170,
+      1832625,
+      1883576,
+      1830150,
+      1800858
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "19714btc-btc",
+        "fin_surplus_value": "5691363.728674409291149377",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233694.728674409291149377",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "5847160.214457348818582295",
+        "valuation": "77898.242891469763716459"
+      }
+    ],
+    "native_receipts": [
+      "4D77C1B54911F033ADCC8D48ABA254B5B0E241F1E4B00B9EB66E995C70451941"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 39,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521443,
+    "job_gas": [
+      1831170,
+      1832625,
+      1883576,
+      1830150,
+      1800858
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "19714btc-btc",
+        "fin_surplus_value": "5691363.728674409291149377",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233694.728674409291149377",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "5847160.214457348818582295",
+        "valuation": "77898.242891469763716459"
+      }
+    ],
+    "native_receipts": [
+      "4D77C1B54911F033ADCC8D48ABA254B5B0E241F1E4B00B9EB66E995C70451941"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 39,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521443,
+    "job_gas": [
+      1831170,
+      1832625,
+      1883576,
+      1830150,
+      1800824
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "19714btc-btc",
+        "fin_surplus_value": "5691363.728674409291149377",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233694.728674409291149377",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "5847160.214457348818582295",
+        "valuation": "77898.242891469763716459"
+      }
+    ],
+    "native_receipts": [
+      "4D77C1B54911F033ADCC8D48ABA254B5B0E241F1E4B00B9EB66E995C70451941"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 39,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521443,
+    "job_gas": [
+      1831170,
+      1832625,
+      1883576,
+      1830150,
+      1800824
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "19714btc-btc",
+        "fin_surplus_value": "5691363.728674409291149377",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233694.728674409291149377",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "5847160.214457348818582295",
+        "valuation": "77898.242891469763716459"
+      }
+    ],
+    "native_receipts": [
+      "4D77C1B54911F033ADCC8D48ABA254B5B0E241F1E4B00B9EB66E995C70451941"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521445,
+    "job_gas": [
+      1893772,
+      1832629,
+      1883580,
+      1834311,
+      354697
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521445,
+    "job_gas": [
+      1893772,
+      1832629,
+      1883580,
+      1834311,
+      354697
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521445,
+    "job_gas": [
+      1893772,
+      1832629,
+      1883580,
+      1834311,
+      354693
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521445,
+    "job_gas": [
+      1893772,
+      1832629,
+      1883580,
+      1834311,
+      354693
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 119,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 50,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521450,
+    "job_gas": [
+      1840992,
+      1831682,
+      1882645,
+      1847485,
+      1868340
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "19756btc-btc",
+        "fin_surplus_value": "8980607.381157388866639965",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233667.381157388866639965",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9136385.635262314777733275",
+        "valuation": "77889.127052462955546655"
+      }
+    ],
+    "native_receipts": [
+      "CCD46FDE069129F98B24FE5AC5200F440B29510D1A99D59D55DCC1D9518BF5F0"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 50,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521450,
+    "job_gas": [
+      1840992,
+      1831682,
+      1882645,
+      1847485,
+      1868340
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "total_rujira_surplus",
+        "ask": "19756btc-btc",
+        "fin_surplus_value": "8980607.381157388866639965",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233667.381157388866639965",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9136385.635262314777733275",
+        "valuation": "77889.127052462955546655"
+      }
+    ],
+    "native_receipts": [
+      "CCD46FDE069129F98B24FE5AC5200F440B29510D1A99D59D55DCC1D9518BF5F0"
+    ],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 50,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521450,
+    "job_gas": [
+      1840992,
+      1831682,
+      1882645,
+      1847485,
+      1868319
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "19756btc-btc",
+        "fin_surplus_value": "8980607.381157388866639965",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233667.381157388866639965",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9136385.635262314777733275",
+        "valuation": "77889.127052462955546655"
+      }
+    ],
+    "native_receipts": [
+      "CCD46FDE069129F98B24FE5AC5200F440B29510D1A99D59D55DCC1D9518BF5F0"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 50,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "settled_arbitrage",
+    "errors": [],
+    "height": 28521450,
+    "job_gas": [
+      1840992,
+      1831682,
+      1882645,
+      1847485,
+      1868319
+    ],
+    "lots": [
+      {
+        "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+        "arb_objective": "fin_surplus",
+        "ask": "19756btc-btc",
+        "fin_surplus_value": "8980607.381157388866639965",
+        "offer": "1540961916tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+        "protocol_range_fee_value": "233667.381157388866639965",
+        "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+        "total_surplus_value": "9136385.635262314777733275",
+        "valuation": "77889.127052462955546655"
+      }
+    ],
+    "native_receipts": [
+      "CCD46FDE069129F98B24FE5AC5200F440B29510D1A99D59D55DCC1D9518BF5F0"
+    ],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521451,
+    "job_gas": [
+      1806463,
+      1831014,
+      1881956,
+      1179601,
+      444148
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521451,
+    "job_gas": [
+      1806463,
+      1831014,
+      1881956,
+      1179601,
+      444148
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521451,
+    "job_gas": [
+      1806463,
+      1831014,
+      1881956,
+      1179601,
+      444150
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521451,
+    "job_gas": [
+      1806463,
+      1831014,
+      1881956,
+      1179601,
+      444150
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 106,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521455,
+    "job_gas": [
+      1855254,
+      1825476,
+      1876431,
+      1164873,
+      450994
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521455,
+    "job_gas": [
+      1855254,
+      1825476,
+      1876431,
+      1164873,
+      450994
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521455,
+    "job_gas": [
+      1855254,
+      1825476,
+      1876431,
+      1164873,
+      450997
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521455,
+    "job_gas": [
+      1855254,
+      1825476,
+      1876431,
+      1164873,
+      450997
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 114,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521464,
+    "job_gas": [
+      1814747,
+      1825476,
+      1876431,
+      1132957,
+      394247
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521464,
+    "job_gas": [
+      1814747,
+      1825476,
+      1876431,
+      1132957,
+      394247
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521464,
+    "job_gas": [
+      1814747,
+      1825476,
+      1876431,
+      1132957,
+      394249
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521464,
+    "job_gas": [
+      1814747,
+      1825476,
+      1876431,
+      1132957,
+      394249
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 110,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521466,
+    "job_gas": [
+      1843924,
+      1825473,
+      1876428,
+      1140938,
+      400487
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521466,
+    "job_gas": [
+      1843924,
+      1825473,
+      1876428,
+      1140938,
+      400487
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521466,
+    "job_gas": [
+      1843924,
+      1825473,
+      1876428,
+      1140938,
+      400489
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521466,
+    "job_gas": [
+      1843924,
+      1825473,
+      1876428,
+      1140938,
+      400489
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521470,
+    "job_gas": [
+      1839135,
+      1825476,
+      1876431,
+      1160742,
+      448617
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521470,
+    "job_gas": [
+      1839135,
+      1825476,
+      1876431,
+      1160742,
+      448617
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521470,
+    "job_gas": [
+      1839135,
+      1825476,
+      1876431,
+      1160742,
+      448619
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521470,
+    "job_gas": [
+      1839135,
+      1825476,
+      1876431,
+      1160742,
+      448619
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521474,
+    "job_gas": [
+      1865639,
+      1825476,
+      1876431,
+      1171193,
+      295482
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 120,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521474,
+    "job_gas": [
+      1865639,
+      1825476,
+      1876431,
+      1171193,
+      295482
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 120,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521474,
+    "job_gas": [
+      1865639,
+      1825476,
+      1876431,
+      1171193,
+      295479
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 120,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521474,
+    "job_gas": [
+      1865639,
+      1825476,
+      1876431,
+      1171193,
+      295479
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 120,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521476,
+    "job_gas": [
+      1844976,
+      1825513,
+      1876468,
+      1153300,
+      431584
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521476,
+    "job_gas": [
+      1844976,
+      1825513,
+      1876468,
+      1153300,
+      431584
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521476,
+    "job_gas": [
+      1844976,
+      1825513,
+      1876468,
+      1153300,
+      431585
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521476,
+    "job_gas": [
+      1844976,
+      1825513,
+      1876468,
+      1153300,
+      431585
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521482,
+    "job_gas": [
+      1865741,
+      1825473,
+      1876428,
+      1167451,
+      451759
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521482,
+    "job_gas": [
+      1865741,
+      1825473,
+      1876428,
+      1167451,
+      451759
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521482,
+    "job_gas": [
+      1865741,
+      1825473,
+      1876428,
+      1167451,
+      451761
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521482,
+    "job_gas": [
+      1865741,
+      1825473,
+      1876428,
+      1167451,
+      451761
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 116,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521488,
+    "job_gas": [
+      1842456,
+      1825473,
+      1876431,
+      1173335,
+      414048
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521488,
+    "job_gas": [
+      1842456,
+      1825473,
+      1876431,
+      1173335,
+      414048
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521488,
+    "job_gas": [
+      1842456,
+      1825473,
+      1876431,
+      1173335,
+      414050
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521488,
+    "job_gas": [
+      1842456,
+      1825473,
+      1876431,
+      1173335,
+      414050
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521490,
+    "job_gas": [
+      1853032,
+      1830536,
+      1876661,
+      1494048,
+      408670
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521490,
+    "job_gas": [
+      1853032,
+      1830536,
+      1876661,
+      1494048,
+      408670
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521490,
+    "job_gas": [
+      1853032,
+      1830536,
+      1876661,
+      1494048,
+      408677
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521490,
+    "job_gas": [
+      1853032,
+      1830536,
+      1876661,
+      1494048,
+      408677
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521493,
+    "job_gas": [
+      1844494,
+      1830536,
+      1876661,
+      1480752,
+      387861
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521493,
+    "job_gas": [
+      1844494,
+      1830536,
+      1876661,
+      1480752,
+      387861
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521493,
+    "job_gas": [
+      1844494,
+      1830536,
+      1876661,
+      1480752,
+      387863
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521493,
+    "job_gas": [
+      1844494,
+      1830536,
+      1876661,
+      1480752,
+      387863
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 112,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521497,
+    "job_gas": [
+      1827313,
+      1830540,
+      1876665,
+      1490065,
+      397497
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521497,
+    "job_gas": [
+      1827313,
+      1830540,
+      1876665,
+      1490065,
+      397497
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521497,
+    "job_gas": [
+      1827313,
+      1830540,
+      1876665,
+      1490065,
+      397499
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521497,
+    "job_gas": [
+      1827313,
+      1830540,
+      1876665,
+      1490065,
+      397499
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 111,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521502,
+    "job_gas": [
+      1846148,
+      1825476,
+      1876431,
+      1134815,
+      375944
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521502,
+    "job_gas": [
+      1846148,
+      1825476,
+      1876431,
+      1134815,
+      375944
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521502,
+    "job_gas": [
+      1846148,
+      1825476,
+      1876431,
+      1134815,
+      375949
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521502,
+    "job_gas": [
+      1846148,
+      1825476,
+      1876431,
+      1134815,
+      375949
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 115,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521504,
+    "job_gas": [
+      1815468,
+      1825476,
+      1876431,
+      1121151,
+      361966
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521504,
+    "job_gas": [
+      1815468,
+      1825476,
+      1876431,
+      1121151,
+      361966
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521504,
+    "job_gas": [
+      1815468,
+      1825476,
+      1876431,
+      1121151,
+      361976
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521504,
+    "job_gas": [
+      1815468,
+      1825476,
+      1876431,
+      1121151,
+      361976
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 109,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521512,
+    "job_gas": [
+      1848443,
+      1825476,
+      1876431,
+      1148124,
+      390202
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521512,
+    "job_gas": [
+      1848443,
+      1825476,
+      1876431,
+      1148124,
+      390202
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "total_rujira_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521512,
+    "job_gas": [
+      1848443,
+      1825476,
+      1876431,
+      1148124,
+      390209
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 0,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  },
+  {
+    "actor_delta": {
+      "btc-btc": 0,
+      "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+    },
+    "classification": "no_certified_profitable_lot",
+    "errors": [],
+    "height": 28521512,
+    "job_gas": [
+      1848443,
+      1825476,
+      1876431,
+      1148124,
+      390209
+    ],
+    "lots": [],
+    "native_receipts": [],
+    "objective": "fin_surplus",
+    "queue_count": 113,
+    "remaining_ledger_hedges": 0,
+    "remaining_native_hedges": 0,
+    "repeat": 1,
+    "wasm_sha256": "0d3c924c79da3c7a9ca45998f084295e4685aa2c3c3896cadb2f73f608460e3b"
+  }
+]
