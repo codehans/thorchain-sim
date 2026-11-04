@@ -1,0 +1,4861 @@
+{
+  "height": 28529669,
+  "core_assets": [
+    "AVAX.AVAX",
+    "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+    "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+    "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+    "BTC.BTC",
+    "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+    "ETH.ETH",
+    "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+    "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+    "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+    "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+    "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+    "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+    "LTC.LTC",
+    "TRON.TRX",
+    "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+    "ZEC.ZEC"
+  ],
+  "native_pools": [
+    {
+      "asset": "AVAX.AVAX",
+      "status": 1,
+      "key": "pool//AVAX.AVAX",
+      "value_bytes": 92
+    },
+    {
+      "asset": "AVAX.SOL-0XFE6B19286885A4F7F55ADAD09C3CD1F906D2478F",
+      "status": 2,
+      "key": "pool//AVAX.SOL-0XFE6B19286885A4F7F55ADAD09C3CD1F906D2478F",
+      "value_bytes": 129
+    },
+    {
+      "asset": "AVAX.USDC",
+      "status": 2,
+      "key": "pool//AVAX.USDC",
+      "value_bytes": 48
+    },
+    {
+      "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+      "status": 1,
+      "key": "pool//AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+      "value_bytes": 128
+    },
+    {
+      "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+      "status": 1,
+      "key": "pool//AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+      "value_bytes": 136
+    },
+    {
+      "asset": "BASE.ETH",
+      "status": 1,
+      "key": "pool//BASE.ETH",
+      "value_bytes": 71
+    },
+    {
+      "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+      "status": 1,
+      "key": "pool//BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+      "value_bytes": 127
+    },
+    {
+      "asset": "BASE.VVV-0XACFE6019ED1A7DC6F7B508C02D1B04EC88CC21BF",
+      "status": 1,
+      "key": "pool//BASE.VVV-0XACFE6019ED1A7DC6F7B508C02D1B04EC88CC21BF",
+      "value_bytes": 120
+    },
+    {
+      "asset": "BCH.BCH",
+      "status": 1,
+      "key": "pool//BCH.BCH",
+      "value_bytes": 94
+    },
+    {
+      "asset": "BSC.BNB",
+      "status": 1,
+      "key": "pool//BSC.BNB",
+      "value_bytes": 105
+    },
+    {
+      "asset": "BSC.BTCB-0X7130D2A12B9BCBFAE4F2634D864A1EE1CE3EAD9C",
+      "status": 1,
+      "key": "pool//BSC.BTCB-0X7130D2A12B9BCBFAE4F2634D864A1EE1CE3EAD9C",
+      "value_bytes": 118
+    },
+    {
+      "asset": "BSC.BUSD-0XE9E7CEA3DEDCA5984780BAFC599BD69ADD087D56",
+      "status": 1,
+      "key": "pool//BSC.BUSD-0XE9E7CEA3DEDCA5984780BAFC599BD69ADD087D56",
+      "value_bytes": 123
+    },
+    {
+      "asset": "BSC.ETH-0X2170ED0880AC9A755FD29B2688956BD959F933F8",
+      "status": 1,
+      "key": "pool//BSC.ETH-0X2170ED0880AC9A755FD29B2688956BD959F933F8",
+      "value_bytes": 118
+    },
+    {
+      "asset": "BSC.TWT-0X4B0F1812E5DF2A09796481FF14017E6005508003",
+      "status": 2,
+      "key": "pool//BSC.TWT-0X4B0F1812E5DF2A09796481FF14017E6005508003",
+      "value_bytes": 119
+    },
+    {
+      "asset": "BSC.USDC-0X8AC76A51CC950D9822D68B83FE1AD97B32CD580D",
+      "status": 1,
+      "key": "pool//BSC.USDC-0X8AC76A51CC950D9822D68B83FE1AD97B32CD580D",
+      "value_bytes": 124
+    },
+    {
+      "asset": "BSC.USDT-0X55D398326F99059FF775485246999027B3197955",
+      "status": 1,
+      "key": "pool//BSC.USDT-0X55D398326F99059FF775485246999027B3197955",
+      "value_bytes": 124
+    },
+    {
+      "asset": "BTC.BTC",
+      "status": 1,
+      "key": "pool//BTC.BTC",
+      "value_bytes": 109
+    },
+    {
+      "asset": "DOGE.DOGE",
+      "status": 1,
+      "key": "pool//DOGE.DOGE",
+      "value_bytes": 102
+    },
+    {
+      "asset": "ETH.AAAA",
+      "status": 2,
+      "key": "pool//ETH.AAAA",
+      "value_bytes": 45
+    },
+    {
+      "asset": "ETH.AAVE-0X7FC66500C84A76AD7E9C93437BFC5AC33E2DDAE9",
+      "status": 1,
+      "key": "pool//ETH.AAVE-0X7FC66500C84A76AD7E9C93437BFC5AC33E2DDAE9",
+      "value_bytes": 124
+    },
+    {
+      "asset": "ETH.BUSD-0X4FABB145D64652A948D72533023F6E7A623C7C53",
+      "status": 2,
+      "key": "pool//ETH.BUSD-0X4FABB145D64652A948D72533023F6E7A623C7C53",
+      "value_bytes": 92
+    },
+    {
+      "asset": "ETH.CELR-0X4F9254C83EB525F9FCF346490BBB3ED28A81C667",
+      "status": 2,
+      "key": "pool//ETH.CELR-0X4F9254C83EB525F9FCF346490BBB3ED28A81C667",
+      "value_bytes": 92
+    },
+    {
+      "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+      "status": 1,
+      "key": "pool//ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+      "value_bytes": 141
+    },
+    {
+      "asset": "ETH.DPI-0X1494CA1F11D487C2BBE4543E90080AEBA4BA3C2B",
+      "status": 2,
+      "key": "pool//ETH.DPI-0X1494CA1F11D487C2BBE4543E90080AEBA4BA3C2B",
+      "value_bytes": 115
+    },
+    {
+      "asset": "ETH.ETH",
+      "status": 1,
+      "key": "pool//ETH.ETH",
+      "value_bytes": 101
+    },
+    {
+      "asset": "ETH.FOX-0XC770EEFAD204B5180DF6A14EE197D99D808EE52D",
+      "status": 2,
+      "key": "pool//ETH.FOX-0XC770EEFAD204B5180DF6A14EE197D99D808EE52D",
+      "value_bytes": 131
+    },
+    {
+      "asset": "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+      "status": 1,
+      "key": "pool//ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+      "value_bytes": 137
+    },
+    {
+      "asset": "ETH.LENDS-0X2C06BA9E7F0DACCBC1F6A33EA67E85BB68FBEE3A",
+      "status": 2,
+      "key": "pool//ETH.LENDS-0X2C06BA9E7F0DACCBC1F6A33EA67E85BB68FBEE3A",
+      "value_bytes": 89
+    },
+    {
+      "asset": "ETH.LINK-0X514910771AF9CA656AF840DFF83E8264ECF986CA",
+      "status": 2,
+      "key": "pool//ETH.LINK-0X514910771AF9CA656AF840DFF83E8264ECF986CA",
+      "value_bytes": 128
+    },
+    {
+      "asset": "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+      "status": 1,
+      "key": "pool//ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+      "value_bytes": 124
+    },
+    {
+      "asset": "ETH.MKR-0X9F8F72AA9304C8B593D555F12EF6589CC3A579A2",
+      "status": 2,
+      "key": "pool//ETH.MKR-0X9F8F72AA9304C8B593D555F12EF6589CC3A579A2",
+      "value_bytes": 80
+    },
+    {
+      "asset": "ETH.QWERTY",
+      "status": 2,
+      "key": "pool//ETH.QWERTY",
+      "value_bytes": 49
+    },
+    {
+      "asset": "ETH.SNX-0XC011A73EE8576FB46F5E1C5751CA3B9FE0AF2A6F",
+      "status": 2,
+      "key": "pool//ETH.SNX-0XC011A73EE8576FB46F5E1C5751CA3B9FE0AF2A6F",
+      "value_bytes": 128
+    },
+    {
+      "asset": "ETH.TGT-0X108A850856DB3F85D0269A2693D896B394C80325",
+      "status": 1,
+      "key": "pool//ETH.TGT-0X108A850856DB3F85D0269A2693D896B394C80325",
+      "value_bytes": 122
+    },
+    {
+      "asset": "ETH.THOR-0XA5F2211B9B8170F694421F2046281775E8468044",
+      "status": 1,
+      "key": "pool//ETH.THOR-0XA5F2211B9B8170F694421F2046281775E8468044",
+      "value_bytes": 126
+    },
+    {
+      "asset": "ETH.TVK-0XD084B83C305DAFD76AE3E1B4E1F1FE2ECCCB3988",
+      "status": 2,
+      "key": "pool//ETH.TVK-0XD084B83C305DAFD76AE3E1B4E1F1FE2ECCCB3988",
+      "value_bytes": 80
+    },
+    {
+      "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+      "status": 1,
+      "key": "pool//ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+      "value_bytes": 136
+    },
+    {
+      "asset": "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+      "status": 1,
+      "key": "pool//ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+      "value_bytes": 124
+    },
+    {
+      "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+      "status": 1,
+      "key": "pool//ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+      "value_bytes": 125
+    },
+    {
+      "asset": "ETH.VIU-0X519475B31653E46D20CD09F9FDCF3B12BDACB4F5",
+      "status": 2,
+      "key": "pool//ETH.VIU-0X519475B31653E46D20CD09F9FDCF3B12BDACB4F5",
+      "value_bytes": 80
+    },
+    {
+      "asset": "ETH.VTHOR-0X815C23ECA83261B6EC689B60CC4A58B54BC24D8D",
+      "status": 2,
+      "key": "pool//ETH.VTHOR-0X815C23ECA83261B6EC689B60CC4A58B54BC24D8D",
+      "value_bytes": 123
+    },
+    {
+      "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+      "status": 1,
+      "key": "pool//ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+      "value_bytes": 123
+    },
+    {
+      "asset": "ETH.WSTETH-0X7F39C581F595B53C5CB19BD0B3F8DA6C935E2CA0",
+      "status": 2,
+      "key": "pool//ETH.WSTETH-0X7F39C581F595B53C5CB19BD0B3F8DA6C935E2CA0",
+      "value_bytes": 91
+    },
+    {
+      "asset": "ETH.XRUNE-0X69FA0FEE221AD11012BAB0FDB45D444D3D2CE71C",
+      "status": 1,
+      "key": "pool//ETH.XRUNE-0X69FA0FEE221AD11012BAB0FDB45D444D3D2CE71C",
+      "value_bytes": 130
+    },
+    {
+      "asset": "ETH.XRUNEE",
+      "status": 2,
+      "key": "pool//ETH.XRUNEE",
+      "value_bytes": 49
+    },
+    {
+      "asset": "ETH.YCURVE-0XDF5E0E81DFF6FAF3A7E52BA697820C5E32D806A8",
+      "status": 2,
+      "key": "pool//ETH.YCURVE-0XDF5E0E81DFF6FAF3A7E52BA697820C5E32D806A8",
+      "value_bytes": 92
+    },
+    {
+      "asset": "ETH.YFI-0X0BC529C00C6401AEF6D220BE8C6EA1667F6AD93E",
+      "status": 2,
+      "key": "pool//ETH.YFI-0X0BC529C00C6401AEF6D220BE8C6EA1667F6AD93E",
+      "value_bytes": 123
+    },
+    {
+      "asset": "GAIA.ATOM",
+      "status": 1,
+      "key": "pool//GAIA.ATOM",
+      "value_bytes": 92
+    },
+    {
+      "asset": "LTC.LTC",
+      "status": 1,
+      "key": "pool//LTC.LTC",
+      "value_bytes": 105
+    },
+    {
+      "asset": "SOL.SOL",
+      "status": 1,
+      "key": "pool//SOL.SOL",
+      "value_bytes": 75
+    },
+    {
+      "asset": "THOR.RUJI",
+      "status": 1,
+      "key": "pool//THOR.RUJI",
+      "value_bytes": 87
+    },
+    {
+      "asset": "THOR.TCY",
+      "status": 1,
+      "key": "pool//THOR.TCY",
+      "value_bytes": 85
+    },
+    {
+      "asset": "TRON.TRX",
+      "status": 1,
+      "key": "pool//TRON.TRX",
+      "value_bytes": 79
+    },
+    {
+      "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+      "status": 1,
+      "key": "pool//TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+      "value_bytes": 121
+    },
+    {
+      "asset": "XRP.XRP",
+      "status": 1,
+      "key": "pool//XRP.XRP",
+      "value_bytes": 79
+    },
+    {
+      "asset": "ZEC.ZEC",
+      "status": 1,
+      "key": "pool//ZEC.ZEC",
+      "value_bytes": 70
+    }
+  ],
+  "candidates": {
+    "no_halt": {
+      "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d",
+      "empty_query_gas": 6864,
+      "cold": [
+        {
+          "asset": "AVAX.AVAX",
+          "wasm_gas": 8545,
+          "increment_above_empty": 1681,
+          "kv_gas": 1321,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQVZBWC5BVkFY",
+              "gas_used": 1321,
+              "value_bytes": 92,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+          "wasm_gas": 8888,
+          "increment_above_empty": 2024,
+          "kv_gas": 1558,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQVZBWC5VU0RDLTBYQjk3RUY5RUY4NzM0QzcxOTA0RDgwMDJGOEI2QkM2NkREOUM0OEE2RQ==",
+              "gas_used": 1558,
+              "value_bytes": 128,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+          "wasm_gas": 8910,
+          "increment_above_empty": 2046,
+          "kv_gas": 1582,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQVZBWC5VU0RULTBYOTcwMjIzMEE4RUE1MzYwMUY1Q0QyREMwMEZEQkMxM0Q0REY0QThDNw==",
+              "gas_used": 1582,
+              "value_bytes": 136,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+          "wasm_gas": 8885,
+          "increment_above_empty": 2021,
+          "kv_gas": 1555,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQkFTRS5VU0RDLTBYODMzNTg5RkNENkVEQjZFMDhGNEM3QzMyRDRGNzFCNTRCREEwMjkxMw==",
+              "gas_used": 1555,
+              "value_bytes": 127,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "BTC.BTC",
+          "wasm_gas": 8588,
+          "increment_above_empty": 1724,
+          "kv_gas": 1366,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQlRDLkJUQw==",
+              "gas_used": 1366,
+              "value_bytes": 109,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+          "wasm_gas": 8918,
+          "increment_above_empty": 2054,
+          "kv_gas": 1591,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkRBSS0wWDZCMTc1NDc0RTg5MDk0QzQ0REE5OEI5NTRFRURFQUM0OTUyNzFEMEY=",
+              "gas_used": 1591,
+              "value_bytes": 141,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.ETH",
+          "wasm_gas": 8562,
+          "increment_above_empty": 1698,
+          "kv_gas": 1342,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkVUSA==",
+              "gas_used": 1342,
+              "value_bytes": 101,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+          "wasm_gas": 8909,
+          "increment_above_empty": 2045,
+          "kv_gas": 1582,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkdVU0QtMFgwNTZGRDQwOUUxRDdBMTI0QkQ3MDE3NDU5REZFQTJGMzg3QjZENUNE",
+              "gas_used": 1582,
+              "value_bytes": 137,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+          "wasm_gas": 8865,
+          "increment_above_empty": 2001,
+          "kv_gas": 1543,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkxVU0QtMFg1Rjk4ODA1QTRFOEJFMjU1QTMyODgwRkRFQzdGNjcyOEM2NTY4QkEw",
+              "gas_used": 1543,
+              "value_bytes": 124,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+          "wasm_gas": 8911,
+          "increment_above_empty": 2047,
+          "kv_gas": 1579,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILlVTREMtMFhBMEI4Njk5MUM2MjE4QjM2QzFEMTlENEEyRTlFQjBDRTM2MDZFQjQ4",
+              "gas_used": 1579,
+              "value_bytes": 136,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+          "wasm_gas": 8865,
+          "increment_above_empty": 2001,
+          "kv_gas": 1543,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILlVTRFAtMFg4RTg3MEQ2N0Y2NjBEOTVENUJFNTMwMzgwRDBFQzBCRDM4ODI4OUUx",
+              "gas_used": 1543,
+              "value_bytes": 124,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+          "wasm_gas": 8874,
+          "increment_above_empty": 2010,
+          "kv_gas": 1546,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILlVTRFQtMFhEQUMxN0Y5NThEMkVFNTIzQTIyMDYyMDY5OTQ1OTdDMTNEODMxRUM3",
+              "gas_used": 1546,
+              "value_bytes": 125,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+          "wasm_gas": 8861,
+          "increment_above_empty": 1997,
+          "kv_gas": 1540,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILldCVEMtMFgyMjYwRkFDNUU1NTQyQTc3M0FBNDRGQkNGRURGN0MxOTNCQzJDNTk5",
+              "gas_used": 1540,
+              "value_bytes": 123,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "LTC.LTC",
+          "wasm_gas": 8575,
+          "increment_above_empty": 1711,
+          "kv_gas": 1354,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vTFRDLkxUQw==",
+              "gas_used": 1354,
+              "value_bytes": 105,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "TRON.TRX",
+          "wasm_gas": 8492,
+          "increment_above_empty": 1628,
+          "kv_gas": 1279,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vVFJPTi5UUlg=",
+              "gas_used": 1279,
+              "value_bytes": 79,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+          "wasm_gas": 8821,
+          "increment_above_empty": 1957,
+          "kv_gas": 1513,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vVFJPTi5VU0RULVRSN05IUUpFS1FYR1RDSThROFpZNFBMOE9UU1pHSkxKNlQ=",
+              "gas_used": 1513,
+              "value_bytes": 121,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ZEC.ZEC",
+          "wasm_gas": 8447,
+          "increment_above_empty": 1583,
+          "kv_gas": 1249,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vWkVDLlpFQw==",
+              "gas_used": 1249,
+              "value_bytes": 70,
+              "found": true
+            }
+          ]
+        }
+      ],
+      "batch_gas": 39065,
+      "marginal": [
+        {
+          "asset": "AVAX.AVAX",
+          "wasm_marginal_gas": 1681
+        },
+        {
+          "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+          "wasm_marginal_gas": 2020
+        },
+        {
+          "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+          "wasm_marginal_gas": 2041
+        },
+        {
+          "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+          "wasm_marginal_gas": 2015
+        },
+        {
+          "asset": "BTC.BTC",
+          "wasm_marginal_gas": 1729
+        },
+        {
+          "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+          "wasm_marginal_gas": 2059
+        },
+        {
+          "asset": "ETH.ETH",
+          "wasm_marginal_gas": 1697
+        },
+        {
+          "asset": "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+          "wasm_marginal_gas": 2037
+        },
+        {
+          "asset": "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+          "wasm_marginal_gas": 2013
+        },
+        {
+          "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+          "wasm_marginal_gas": 2040
+        },
+        {
+          "asset": "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+          "wasm_marginal_gas": 1999
+        },
+        {
+          "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+          "wasm_marginal_gas": 2013
+        },
+        {
+          "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+          "wasm_marginal_gas": 1995
+        },
+        {
+          "asset": "LTC.LTC",
+          "wasm_marginal_gas": 1706
+        },
+        {
+          "asset": "TRON.TRX",
+          "wasm_marginal_gas": 1631
+        },
+        {
+          "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+          "wasm_marginal_gas": 1959
+        },
+        {
+          "asset": "ZEC.ZEC",
+          "wasm_marginal_gas": 1566
+        }
+      ],
+      "batch_kv_queries": [
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQVZBWC5BVkFY",
+          "gas_used": 1321,
+          "value_bytes": 92,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQVZBWC5VU0RDLTBYQjk3RUY5RUY4NzM0QzcxOTA0RDgwMDJGOEI2QkM2NkREOUM0OEE2RQ==",
+          "gas_used": 1558,
+          "value_bytes": 128,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQVZBWC5VU0RULTBYOTcwMjIzMEE4RUE1MzYwMUY1Q0QyREMwMEZEQkMxM0Q0REY0QThDNw==",
+          "gas_used": 1582,
+          "value_bytes": 136,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQkFTRS5VU0RDLTBYODMzNTg5RkNENkVEQjZFMDhGNEM3QzMyRDRGNzFCNTRCREEwMjkxMw==",
+          "gas_used": 1555,
+          "value_bytes": 127,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQlRDLkJUQw==",
+          "gas_used": 1366,
+          "value_bytes": 109,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkRBSS0wWDZCMTc1NDc0RTg5MDk0QzQ0REE5OEI5NTRFRURFQUM0OTUyNzFEMEY=",
+          "gas_used": 1591,
+          "value_bytes": 141,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkVUSA==",
+          "gas_used": 1342,
+          "value_bytes": 101,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkdVU0QtMFgwNTZGRDQwOUUxRDdBMTI0QkQ3MDE3NDU5REZFQTJGMzg3QjZENUNE",
+          "gas_used": 1582,
+          "value_bytes": 137,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkxVU0QtMFg1Rjk4ODA1QTRFOEJFMjU1QTMyODgwRkRFQzdGNjcyOEM2NTY4QkEw",
+          "gas_used": 1543,
+          "value_bytes": 124,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILlVTREMtMFhBMEI4Njk5MUM2MjE4QjM2QzFEMTlENEEyRTlFQjBDRTM2MDZFQjQ4",
+          "gas_used": 1579,
+          "value_bytes": 136,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILlVTRFAtMFg4RTg3MEQ2N0Y2NjBEOTVENUJFNTMwMzgwRDBFQzBCRDM4ODI4OUUx",
+          "gas_used": 1543,
+          "value_bytes": 124,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILlVTRFQtMFhEQUMxN0Y5NThEMkVFNTIzQTIyMDYyMDY5OTQ1OTdDMTNEODMxRUM3",
+          "gas_used": 1546,
+          "value_bytes": 125,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILldCVEMtMFgyMjYwRkFDNUU1NTQyQTc3M0FBNDRGQkNGRURGN0MxOTNCQzJDNTk5",
+          "gas_used": 1540,
+          "value_bytes": 123,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vTFRDLkxUQw==",
+          "gas_used": 1354,
+          "value_bytes": 105,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vVFJPTi5UUlg=",
+          "gas_used": 1279,
+          "value_bytes": 79,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vVFJPTi5VU0RULVRSN05IUUpFS1FYR1RDSThROFpZNFBMOE9UU1pHSkxKNlQ=",
+          "gas_used": 1513,
+          "value_bytes": 121,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vWkVDLlpFQw==",
+          "gas_used": 1249,
+          "value_bytes": 70,
+          "found": true
+        }
+      ],
+      "all_native_pools_gas": 110399,
+      "all_native_results": [
+        {
+          "asset": "AVAX.AVAX",
+          "balance_asset": "8659244291789",
+          "balance_rune": "119162020148863",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "AVAX.SOL-0XFE6B19286885A4F7F55ADAD09C3CD1F906D2478F",
+          "balance_asset": "1075826730",
+          "balance_rune": "212191019453",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "AVAX.USDC",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+          "balance_asset": "8498215244164",
+          "balance_rune": "13437558822243",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+          "balance_asset": "6220444895216",
+          "balance_rune": "9824552804154",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BASE.ETH",
+          "balance_asset": "1056246111",
+          "balance_rune": "3891535311081",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+          "balance_asset": "6947615837938",
+          "balance_rune": "10993963618440",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BASE.VVV-0XACFE6019ED1A7DC6F7B508C02D1B04EC88CC21BF",
+          "balance_asset": "54395639157",
+          "balance_rune": "2062194413310",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BCH.BCH",
+          "balance_asset": "488269964198",
+          "balance_rune": "213536343074487",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.BNB",
+          "balance_asset": "231278331249",
+          "balance_rune": "238055728074489",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.BTCB-0X7130D2A12B9BCBFAE4F2634D864A1EE1CE3EAD9C",
+          "balance_asset": "67638645",
+          "balance_rune": "7976318765610",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.BUSD-0XE9E7CEA3DEDCA5984780BAFC599BD69ADD087D56",
+          "balance_asset": "6054519450562",
+          "balance_rune": "8823428755577",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.ETH-0X2170ED0880AC9A755FD29B2688956BD959F933F8",
+          "balance_asset": "2167178297",
+          "balance_rune": "7118148869461",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.TWT-0X4B0F1812E5DF2A09796481FF14017E6005508003",
+          "balance_asset": "825154736475",
+          "balance_rune": "794319851020",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.USDC-0X8AC76A51CC950D9822D68B83FE1AD97B32CD580D",
+          "balance_asset": "3402792573213",
+          "balance_rune": "4969928392410",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.USDT-0X55D398326F99059FF775485246999027B3197955",
+          "balance_asset": "7915638901413",
+          "balance_rune": "11486466996644",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BTC.BTC",
+          "balance_asset": "18423592071",
+          "balance_rune": "2290294980220731",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "DOGE.DOGE",
+          "balance_asset": "976805066465476",
+          "balance_rune": "116388392469312",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.AAAA",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.AAVE-0X7FC66500C84A76AD7E9C93437BFC5AC33E2DDAE9",
+          "balance_asset": "9559695847",
+          "balance_rune": "1984155561957",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.BUSD-0X4FABB145D64652A948D72533023F6E7A623C7C53",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.CELR-0X4F9254C83EB525F9FCF346490BBB3ED28A81C667",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+          "balance_asset": "16294360795190",
+          "balance_rune": "25739356768663",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.DPI-0X1494CA1F11D487C2BBE4543E90080AEBA4BA3C2B",
+          "balance_asset": "1905361760",
+          "balance_rune": "114059442498",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.ETH",
+          "balance_asset": "186301766681",
+          "balance_rune": "686829612030719",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.FOX-0XC770EEFAD204B5180DF6A14EE197D99D808EE52D",
+          "balance_asset": "63082978666313",
+          "balance_rune": "885227788158",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+          "balance_asset": "3438785126299",
+          "balance_rune": "5439271299707",
+          "decimals": 2,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.LENDS-0X2C06BA9E7F0DACCBC1F6A33EA67E85BB68FBEE3A",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.LINK-0X514910771AF9CA656AF840DFF83E8264ECF986CA",
+          "balance_asset": "4856986823",
+          "balance_rune": "92215012438",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+          "balance_asset": "4051280810746",
+          "balance_rune": "6568507712726",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.MKR-0X9F8F72AA9304C8B593D555F12EF6589CC3A579A2",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.QWERTY",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.SNX-0XC011A73EE8576FB46F5E1C5751CA3B9FE0AF2A6F",
+          "balance_asset": "352169909413",
+          "balance_rune": "344718922224",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.TGT-0X108A850856DB3F85D0269A2693D896B394C80325",
+          "balance_asset": "101471057861886",
+          "balance_rune": "1222833201060",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.THOR-0XA5F2211B9B8170F694421F2046281775E8468044",
+          "balance_asset": "743222640690142",
+          "balance_rune": "45125896207506",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.TVK-0XD084B83C305DAFD76AE3E1B4E1F1FE2ECCCB3988",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+          "balance_asset": "230064296748540",
+          "balance_rune": "363544427839491",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+          "balance_asset": "6016980576172",
+          "balance_rune": "9510445287785",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+          "balance_asset": "116709351727871",
+          "balance_rune": "184322944173723",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.VIU-0X519475B31653E46D20CD09F9FDCF3B12BDACB4F5",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.VTHOR-0X815C23ECA83261B6EC689B60CC4A58B54BC24D8D",
+          "balance_asset": "2159377519129",
+          "balance_rune": "606709389478",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+          "balance_asset": "1698214894",
+          "balance_rune": "210351415466729",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.WSTETH-0X7F39C581F595B53C5CB19BD0B3F8DA6C935E2CA0",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.XRUNE-0X69FA0FEE221AD11012BAB0FDB45D444D3D2CE71C",
+          "balance_asset": "10142321759809571",
+          "balance_rune": "5637693024049",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.XRUNEE",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.YCURVE-0XDF5E0E81DFF6FAF3A7E52BA697820C5E32D806A8",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.YFI-0X0BC529C00C6401AEF6D220BE8C6EA1667F6AD93E",
+          "balance_asset": "141357613",
+          "balance_rune": "635604830212",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": false
+        },
+        {
+          "asset": "GAIA.ATOM",
+          "balance_asset": "7899746648392",
+          "balance_rune": "21220515437285",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "LTC.LTC",
+          "balance_asset": "1050242015112",
+          "balance_rune": "91276683609008",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "SOL.SOL",
+          "balance_asset": "56764109782",
+          "balance_rune": "10033574826223",
+          "decimals": 9,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "THOR.RUJI",
+          "balance_asset": "123188720109780",
+          "balance_rune": "31405220336664",
+          "decimals": 8,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "THOR.TCY",
+          "balance_asset": "184844096818057",
+          "balance_rune": "51755970767968",
+          "decimals": 8,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "TRON.TRX",
+          "balance_asset": "65895052585209",
+          "balance_rune": "33212786701162",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+          "balance_asset": "25660304258348",
+          "balance_rune": "40543168967794",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "XRP.XRP",
+          "balance_asset": "56351883695500",
+          "balance_rune": "115046621081376",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ZEC.ZEC",
+          "balance_asset": "2221583809",
+          "balance_rune": "4596532247965",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        }
+      ]
+    },
+    "validated": {
+      "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04",
+      "empty_query_gas": 6864,
+      "cold": [
+        {
+          "asset": "AVAX.AVAX",
+          "wasm_gas": 17434,
+          "increment_above_empty": 10570,
+          "kv_gas": 9870,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRBVkFYVFJBRElORw==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEFWQVhDSEFJTg==",
+              "gas_used": 1084,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRBVkFYQ0hBSU4=",
+              "gas_used": 1060,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtQVZBWA==",
+              "gas_used": 1075,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQVZBWC5BVkFY",
+              "gas_used": 1321,
+              "value_bytes": 92,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+          "wasm_gas": 19042,
+          "increment_above_empty": 12178,
+          "kv_gas": 11311,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRBVkFYVFJBRElORw==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEFWQVhDSEFJTg==",
+              "gas_used": 1084,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRBVkFYQ0hBSU4=",
+              "gas_used": 1060,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtQVZBWA==",
+              "gas_used": 1075,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQVZBWC5VU0RDLTBYQjk3RUY5RUY4NzM0QzcxOTA0RDgwMDJGOEI2QkM2NkREOUM0OEE2RQ==",
+              "gas_used": 1558,
+              "value_bytes": 128,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtVVNEQy0wWEI5N0VGOUVGODczNEM3MTkwNEQ4MDAyRjhCNkJDNjZERDlDNDhBNkU=",
+              "gas_used": 1204,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+          "wasm_gas": 19064,
+          "increment_above_empty": 12200,
+          "kv_gas": 11335,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRBVkFYVFJBRElORw==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEFWQVhDSEFJTg==",
+              "gas_used": 1084,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRBVkFYQ0hBSU4=",
+              "gas_used": 1060,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtQVZBWA==",
+              "gas_used": 1075,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQVZBWC5VU0RULTBYOTcwMjIzMEE4RUE1MzYwMUY1Q0QyREMwMEZEQkMxM0Q0REY0QThDNw==",
+              "gas_used": 1582,
+              "value_bytes": 136,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtVVNEVC0wWDk3MDIyMzBBOEVBNTM2MDFGNUNEMkRDMDBGREJDMTNENERGNEE4Qzc=",
+              "gas_used": 1204,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+          "wasm_gas": 19034,
+          "increment_above_empty": 12170,
+          "kv_gas": 11305,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRCQVNFVFJBRElORw==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEJBU0VDSEFJTg==",
+              "gas_used": 1084,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRCQVNFQ0hBSU4=",
+              "gas_used": 1060,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUJBU0UtRVRI",
+              "gas_used": 1072,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQkFTRS5VU0RDLTBYODMzNTg5RkNENkVEQjZFMDhGNEM3QzMyRDRGNzFCNTRCREEwMjkxMw==",
+              "gas_used": 1555,
+              "value_bytes": 127,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUJBU0UtVVNEQy0wWDgzMzU4OUZDRDZFREI2RTA4RjRDN0MzMkQ0RjcxQjU0QkRBMDI5MTM=",
+              "gas_used": 1204,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "BTC.BTC",
+          "wasm_gas": 17456,
+          "increment_above_empty": 10592,
+          "kv_gas": 9900,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRCVENUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEJUQ0NIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRCVENDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUJUQy1CVEM=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vQlRDLkJUQw==",
+              "gas_used": 1366,
+              "value_bytes": 109,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+          "wasm_gas": 19046,
+          "increment_above_empty": 12182,
+          "kv_gas": 11323,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkRBSS0wWDZCMTc1NDc0RTg5MDk0QzQ0REE5OEI5NTRFRURFQUM0OTUyNzFEMEY=",
+              "gas_used": 1591,
+              "value_bytes": 141,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1EQUktMFg2QjE3NTQ3NEU4OTA5NEM0NERBOThCOTU0RUVERUFDNDk1MjcxRDBG",
+              "gas_used": 1198,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "ETH.ETH",
+          "wasm_gas": 17431,
+          "increment_above_empty": 10567,
+          "kv_gas": 9876,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkVUSA==",
+              "gas_used": 1342,
+              "value_bytes": 101,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+          "wasm_gas": 19040,
+          "increment_above_empty": 12176,
+          "kv_gas": 11317,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkdVU0QtMFgwNTZGRDQwOUUxRDdBMTI0QkQ3MDE3NDU5REZFQTJGMzg3QjZENUNE",
+              "gas_used": 1582,
+              "value_bytes": 137,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1HVVNELTBYMDU2RkQ0MDlFMUQ3QTEyNEJENzAxNzQ1OURGRUEyRjM4N0I2RDVDRA==",
+              "gas_used": 1201,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+          "wasm_gas": 18996,
+          "increment_above_empty": 12132,
+          "kv_gas": 11278,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILkxVU0QtMFg1Rjk4ODA1QTRFOEJFMjU1QTMyODgwRkRFQzdGNjcyOEM2NTY4QkEw",
+              "gas_used": 1543,
+              "value_bytes": 124,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1MVVNELTBYNUY5ODgwNUE0RThCRTI1NUEzMjg4MEZERUM3RjY3MjhDNjU2OEJBMA==",
+              "gas_used": 1201,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+          "wasm_gas": 19042,
+          "increment_above_empty": 12178,
+          "kv_gas": 11314,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILlVTREMtMFhBMEI4Njk5MUM2MjE4QjM2QzFEMTlENEEyRTlFQjBDRTM2MDZFQjQ4",
+              "gas_used": 1579,
+              "value_bytes": 136,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1VU0RDLTBYQTBCODY5OTFDNjIxOEIzNkMxRDE5RDRBMkU5RUIwQ0UzNjA2RUI0OA==",
+              "gas_used": 1201,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+          "wasm_gas": 18996,
+          "increment_above_empty": 12132,
+          "kv_gas": 11278,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILlVTRFAtMFg4RTg3MEQ2N0Y2NjBEOTVENUJFNTMwMzgwRDBFQzBCRDM4ODI4OUUx",
+              "gas_used": 1543,
+              "value_bytes": 124,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1VU0RQLTBYOEU4NzBENjdGNjYwRDk1RDVCRTUzMDM4MEQwRUMwQkQzODgyODlFMQ==",
+              "gas_used": 1201,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+          "wasm_gas": 19005,
+          "increment_above_empty": 12141,
+          "kv_gas": 11281,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILlVTRFQtMFhEQUMxN0Y5NThEMkVFNTIzQTIyMDYyMDY5OTQ1OTdDMTNEODMxRUM3",
+              "gas_used": 1546,
+              "value_bytes": 125,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1VU0RULTBYREFDMTdGOTU4RDJFRTUyM0EyMjA2MjA2OTk0NTk3QzEzRDgzMUVDNw==",
+              "gas_used": 1201,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+          "wasm_gas": 18992,
+          "increment_above_empty": 12128,
+          "kv_gas": 11275,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vRVRILldCVEMtMFgyMjYwRkFDNUU1NTQyQTc3M0FBNDRGQkNGRURGN0MxOTNCQzJDNTk5",
+              "gas_used": 1540,
+              "value_bytes": 123,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUVUSC1XQlRDLTBYMjI2MEZBQzVFNTU0MkE3NzNBQTQ0RkJDRkVERjdDMTkzQkMyQzU5OQ==",
+              "gas_used": 1201,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "LTC.LTC",
+          "wasm_gas": 17443,
+          "increment_above_empty": 10579,
+          "kv_gas": 9888,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRMVENUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVExUQ0NIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRMVENDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLUxUQy1MVEM=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vTFRDLkxUQw==",
+              "gas_used": 1354,
+              "value_bytes": 105,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "TRON.TRX",
+          "wasm_gas": 17377,
+          "increment_above_empty": 10513,
+          "kv_gas": 9825,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUk9OVFJBRElORw==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVFRST05DSEFJTg==",
+              "gas_used": 1084,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUk9OQ0hBSU4=",
+              "gas_used": 1060,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLVRST04tVFJY",
+              "gas_used": 1072,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vVFJPTi5UUlg=",
+              "gas_used": 1279,
+              "value_bytes": 79,
+              "found": true
+            }
+          ]
+        },
+        {
+          "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+          "wasm_gas": 18942,
+          "increment_above_empty": 12078,
+          "kv_gas": 11239,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUk9OVFJBRElORw==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVFRST05DSEFJTg==",
+              "gas_used": 1084,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUk9OQ0hBSU4=",
+              "gas_used": 1060,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLVRST04tVFJY",
+              "gas_used": 1072,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vVFJPTi5VU0RULVRSN05IUUpFS1FYR1RDSThROFpZNFBMOE9UU1pHSkxKNlQ=",
+              "gas_used": 1513,
+              "value_bytes": 121,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLVRST04tVVNEVC1UUjdOSFFKRUtRWEdUQ0k4UThaWTRQTDhPVFNaR0pMSjZU",
+              "gas_used": 1180,
+              "value_bytes": 0,
+              "found": false
+            }
+          ]
+        },
+        {
+          "asset": "ZEC.ZEC",
+          "wasm_gas": 17314,
+          "increment_above_empty": 10450,
+          "kv_gas": 9783,
+          "kv_queries": [
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRUUkFESU5H",
+              "gas_used": 1054,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+              "gas_used": 1066,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+              "gas_used": 1096,
+              "value_bytes": 5,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+              "gas_used": 1048,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRaRUNUUkFESU5H",
+              "gas_used": 1063,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1NPTFZFTkNZSEFMVFpFQ0NIQUlO",
+              "gas_used": 1081,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL0hBTFRaRUNDSEFJTg==",
+              "gas_used": 1057,
+              "value_bytes": 0,
+              "found": true
+            },
+            {
+              "store": "thorchain",
+              "key": "bWltaXIvL1JBR05BUk9LLVpFQy1aRUM=",
+              "gas_used": 1069,
+              "value_bytes": 0,
+              "found": false
+            },
+            {
+              "store": "thorchain",
+              "key": "cG9vbC8vWkVDLlpFQw==",
+              "gas_used": 1249,
+              "value_bytes": 70,
+              "found": true
+            }
+          ]
+        }
+      ],
+      "batch_gas": 88644,
+      "marginal": [
+        {
+          "asset": "AVAX.AVAX",
+          "wasm_marginal_gas": 10570
+        },
+        {
+          "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+          "wasm_marginal_gas": 3287
+        },
+        {
+          "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+          "wasm_marginal_gas": 3312
+        },
+        {
+          "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+          "wasm_marginal_gas": 7744
+        },
+        {
+          "asset": "BTC.BTC",
+          "wasm_marginal_gas": 6180
+        },
+        {
+          "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+          "wasm_marginal_gas": 7764
+        },
+        {
+          "asset": "ETH.ETH",
+          "wasm_marginal_gas": 1689
+        },
+        {
+          "asset": "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+          "wasm_marginal_gas": 3311
+        },
+        {
+          "asset": "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+          "wasm_marginal_gas": 3286
+        },
+        {
+          "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+          "wasm_marginal_gas": 3309
+        },
+        {
+          "asset": "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+          "wasm_marginal_gas": 3273
+        },
+        {
+          "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+          "wasm_marginal_gas": 3274
+        },
+        {
+          "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+          "wasm_marginal_gas": 3268
+        },
+        {
+          "asset": "LTC.LTC",
+          "wasm_marginal_gas": 6155
+        },
+        {
+          "asset": "TRON.TRX",
+          "wasm_marginal_gas": 6094
+        },
+        {
+          "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+          "wasm_marginal_gas": 3205
+        },
+        {
+          "asset": "ZEC.ZEC",
+          "wasm_marginal_gas": 6059
+        }
+      ],
+      "batch_kv_queries": [
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRUUkFESU5H",
+          "gas_used": 1054,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRDSEFJTkdMT0JBTA==",
+          "gas_used": 1066,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL05PREVQQVVTRUNIQUlOR0xPQkFM",
+          "gas_used": 1096,
+          "value_bytes": 5,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cmFnbmFyb2tIZWlnaHQvLw==",
+          "gas_used": 1048,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRBVkFYVFJBRElORw==",
+          "gas_used": 1066,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1NPTFZFTkNZSEFMVEFWQVhDSEFJTg==",
+          "gas_used": 1084,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRBVkFYQ0hBSU4=",
+          "gas_used": 1060,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtQVZBWA==",
+          "gas_used": 1075,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQVZBWC5BVkFY",
+          "gas_used": 1321,
+          "value_bytes": 92,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQVZBWC5VU0RDLTBYQjk3RUY5RUY4NzM0QzcxOTA0RDgwMDJGOEI2QkM2NkREOUM0OEE2RQ==",
+          "gas_used": 1558,
+          "value_bytes": 128,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtVVNEQy0wWEI5N0VGOUVGODczNEM3MTkwNEQ4MDAyRjhCNkJDNjZERDlDNDhBNkU=",
+          "gas_used": 1204,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQVZBWC5VU0RULTBYOTcwMjIzMEE4RUE1MzYwMUY1Q0QyREMwMEZEQkMxM0Q0REY0QThDNw==",
+          "gas_used": 1582,
+          "value_bytes": 136,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUFWQVgtVVNEVC0wWDk3MDIyMzBBOEVBNTM2MDFGNUNEMkRDMDBGREJDMTNENERGNEE4Qzc=",
+          "gas_used": 1204,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRCQVNFVFJBRElORw==",
+          "gas_used": 1066,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1NPTFZFTkNZSEFMVEJBU0VDSEFJTg==",
+          "gas_used": 1084,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRCQVNFQ0hBSU4=",
+          "gas_used": 1060,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUJBU0UtRVRI",
+          "gas_used": 1072,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQkFTRS5VU0RDLTBYODMzNTg5RkNENkVEQjZFMDhGNEM3QzMyRDRGNzFCNTRCREEwMjkxMw==",
+          "gas_used": 1555,
+          "value_bytes": 127,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUJBU0UtVVNEQy0wWDgzMzU4OUZDRDZFREI2RTA4RjRDN0MzMkQ0RjcxQjU0QkRBMDI5MTM=",
+          "gas_used": 1204,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRCVENUUkFESU5H",
+          "gas_used": 1063,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1NPTFZFTkNZSEFMVEJUQ0NIQUlO",
+          "gas_used": 1081,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRCVENDSEFJTg==",
+          "gas_used": 1057,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUJUQy1CVEM=",
+          "gas_used": 1069,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vQlRDLkJUQw==",
+          "gas_used": 1366,
+          "value_bytes": 109,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRFVEhUUkFESU5H",
+          "gas_used": 1063,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1NPTFZFTkNZSEFMVEVUSENIQUlO",
+          "gas_used": 1081,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRFVEhDSEFJTg==",
+          "gas_used": 1057,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1FVEg=",
+          "gas_used": 1069,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkRBSS0wWDZCMTc1NDc0RTg5MDk0QzQ0REE5OEI5NTRFRURFQUM0OTUyNzFEMEY=",
+          "gas_used": 1591,
+          "value_bytes": 141,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1EQUktMFg2QjE3NTQ3NEU4OTA5NEM0NERBOThCOTU0RUVERUFDNDk1MjcxRDBG",
+          "gas_used": 1198,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkVUSA==",
+          "gas_used": 1342,
+          "value_bytes": 101,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkdVU0QtMFgwNTZGRDQwOUUxRDdBMTI0QkQ3MDE3NDU5REZFQTJGMzg3QjZENUNE",
+          "gas_used": 1582,
+          "value_bytes": 137,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1HVVNELTBYMDU2RkQ0MDlFMUQ3QTEyNEJENzAxNzQ1OURGRUEyRjM4N0I2RDVDRA==",
+          "gas_used": 1201,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILkxVU0QtMFg1Rjk4ODA1QTRFOEJFMjU1QTMyODgwRkRFQzdGNjcyOEM2NTY4QkEw",
+          "gas_used": 1543,
+          "value_bytes": 124,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1MVVNELTBYNUY5ODgwNUE0RThCRTI1NUEzMjg4MEZERUM3RjY3MjhDNjU2OEJBMA==",
+          "gas_used": 1201,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILlVTREMtMFhBMEI4Njk5MUM2MjE4QjM2QzFEMTlENEEyRTlFQjBDRTM2MDZFQjQ4",
+          "gas_used": 1579,
+          "value_bytes": 136,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1VU0RDLTBYQTBCODY5OTFDNjIxOEIzNkMxRDE5RDRBMkU5RUIwQ0UzNjA2RUI0OA==",
+          "gas_used": 1201,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILlVTRFAtMFg4RTg3MEQ2N0Y2NjBEOTVENUJFNTMwMzgwRDBFQzBCRDM4ODI4OUUx",
+          "gas_used": 1543,
+          "value_bytes": 124,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1VU0RQLTBYOEU4NzBENjdGNjYwRDk1RDVCRTUzMDM4MEQwRUMwQkQzODgyODlFMQ==",
+          "gas_used": 1201,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILlVTRFQtMFhEQUMxN0Y5NThEMkVFNTIzQTIyMDYyMDY5OTQ1OTdDMTNEODMxRUM3",
+          "gas_used": 1546,
+          "value_bytes": 125,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1VU0RULTBYREFDMTdGOTU4RDJFRTUyM0EyMjA2MjA2OTk0NTk3QzEzRDgzMUVDNw==",
+          "gas_used": 1201,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vRVRILldCVEMtMFgyMjYwRkFDNUU1NTQyQTc3M0FBNDRGQkNGRURGN0MxOTNCQzJDNTk5",
+          "gas_used": 1540,
+          "value_bytes": 123,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUVUSC1XQlRDLTBYMjI2MEZBQzVFNTU0MkE3NzNBQTQ0RkJDRkVERjdDMTkzQkMyQzU5OQ==",
+          "gas_used": 1201,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRMVENUUkFESU5H",
+          "gas_used": 1063,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1NPTFZFTkNZSEFMVExUQ0NIQUlO",
+          "gas_used": 1081,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRMVENDSEFJTg==",
+          "gas_used": 1057,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLUxUQy1MVEM=",
+          "gas_used": 1069,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vTFRDLkxUQw==",
+          "gas_used": 1354,
+          "value_bytes": 105,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRUUk9OVFJBRElORw==",
+          "gas_used": 1066,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1NPTFZFTkNZSEFMVFRST05DSEFJTg==",
+          "gas_used": 1084,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRUUk9OQ0hBSU4=",
+          "gas_used": 1060,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLVRST04tVFJY",
+          "gas_used": 1072,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vVFJPTi5UUlg=",
+          "gas_used": 1279,
+          "value_bytes": 79,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vVFJPTi5VU0RULVRSN05IUUpFS1FYR1RDSThROFpZNFBMOE9UU1pHSkxKNlQ=",
+          "gas_used": 1513,
+          "value_bytes": 121,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLVRST04tVVNEVC1UUjdOSFFKRUtRWEdUQ0k4UThaWTRQTDhPVFNaR0pMSjZU",
+          "gas_used": 1180,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRaRUNUUkFESU5H",
+          "gas_used": 1063,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1NPTFZFTkNZSEFMVFpFQ0NIQUlO",
+          "gas_used": 1081,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL0hBTFRaRUNDSEFJTg==",
+          "gas_used": 1057,
+          "value_bytes": 0,
+          "found": true
+        },
+        {
+          "store": "thorchain",
+          "key": "bWltaXIvL1JBR05BUk9LLVpFQy1aRUM=",
+          "gas_used": 1069,
+          "value_bytes": 0,
+          "found": false
+        },
+        {
+          "store": "thorchain",
+          "key": "cG9vbC8vWkVDLlpFQw==",
+          "gas_used": 1249,
+          "value_bytes": 70,
+          "found": true
+        }
+      ],
+      "all_native_pools_gas": 175222,
+      "all_native_results": [
+        {
+          "asset": "AVAX.AVAX",
+          "balance_asset": "8659244291789",
+          "balance_rune": "119162020148863",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "AVAX.SOL-0XFE6B19286885A4F7F55ADAD09C3CD1F906D2478F",
+          "balance_asset": "1075826730",
+          "balance_rune": "212191019453",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "AVAX.USDC",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+          "balance_asset": "8498215244164",
+          "balance_rune": "13437558822243",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+          "balance_asset": "6220444895216",
+          "balance_rune": "9824552804154",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BASE.ETH",
+          "balance_asset": "1056246111",
+          "balance_rune": "3891535311081",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+          "balance_asset": "6947615837938",
+          "balance_rune": "10993963618440",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BASE.VVV-0XACFE6019ED1A7DC6F7B508C02D1B04EC88CC21BF",
+          "balance_asset": "54395639157",
+          "balance_rune": "2062194413310",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BCH.BCH",
+          "balance_asset": "488269964198",
+          "balance_rune": "213536343074487",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "BSC.BNB",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "BSC.BTCB-0X7130D2A12B9BCBFAE4F2634D864A1EE1CE3EAD9C",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "BSC.BUSD-0XE9E7CEA3DEDCA5984780BAFC599BD69ADD087D56",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "BSC.ETH-0X2170ED0880AC9A755FD29B2688956BD959F933F8",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "BSC.TWT-0X4B0F1812E5DF2A09796481FF14017E6005508003",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "BSC.USDC-0X8AC76A51CC950D9822D68B83FE1AD97B32CD580D",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "BSC.USDT-0X55D398326F99059FF775485246999027B3197955",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "BTC.BTC",
+          "balance_asset": "18423592071",
+          "balance_rune": "2290294980220731",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "DOGE.DOGE",
+          "balance_asset": "976805066465476",
+          "balance_rune": "116388392469312",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.AAAA",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.AAVE-0X7FC66500C84A76AD7E9C93437BFC5AC33E2DDAE9",
+          "balance_asset": "9559695847",
+          "balance_rune": "1984155561957",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.BUSD-0X4FABB145D64652A948D72533023F6E7A623C7C53",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.CELR-0X4F9254C83EB525F9FCF346490BBB3ED28A81C667",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+          "balance_asset": "16294360795190",
+          "balance_rune": "25739356768663",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.DPI-0X1494CA1F11D487C2BBE4543E90080AEBA4BA3C2B",
+          "balance_asset": "1905361760",
+          "balance_rune": "114059442498",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.ETH",
+          "balance_asset": "186301766681",
+          "balance_rune": "686829612030719",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.FOX-0XC770EEFAD204B5180DF6A14EE197D99D808EE52D",
+          "balance_asset": "63082978666313",
+          "balance_rune": "885227788158",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD",
+          "balance_asset": "3438785126299",
+          "balance_rune": "5439271299707",
+          "decimals": 2,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.LENDS-0X2C06BA9E7F0DACCBC1F6A33EA67E85BB68FBEE3A",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.LINK-0X514910771AF9CA656AF840DFF83E8264ECF986CA",
+          "balance_asset": "4856986823",
+          "balance_rune": "92215012438",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0",
+          "balance_asset": "4051280810746",
+          "balance_rune": "6568507712726",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.MKR-0X9F8F72AA9304C8B593D555F12EF6589CC3A579A2",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.QWERTY",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.SNX-0XC011A73EE8576FB46F5E1C5751CA3B9FE0AF2A6F",
+          "balance_asset": "352169909413",
+          "balance_rune": "344718922224",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.TGT-0X108A850856DB3F85D0269A2693D896B394C80325",
+          "balance_asset": "101471057861886",
+          "balance_rune": "1222833201060",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.THOR-0XA5F2211B9B8170F694421F2046281775E8468044",
+          "balance_asset": "743222640690142",
+          "balance_rune": "45125896207506",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.TVK-0XD084B83C305DAFD76AE3E1B4E1F1FE2ECCCB3988",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+          "balance_asset": "230064296748540",
+          "balance_rune": "363544427839491",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1",
+          "balance_asset": "6016980576172",
+          "balance_rune": "9510445287785",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+          "balance_asset": "116709351727871",
+          "balance_rune": "184322944173723",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.VIU-0X519475B31653E46D20CD09F9FDCF3B12BDACB4F5",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.VTHOR-0X815C23ECA83261B6EC689B60CC4A58B54BC24D8D",
+          "balance_asset": "2159377519129",
+          "balance_rune": "606709389478",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+          "balance_asset": "1698214894",
+          "balance_rune": "210351415466729",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.WSTETH-0X7F39C581F595B53C5CB19BD0B3F8DA6C935E2CA0",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.XRUNE-0X69FA0FEE221AD11012BAB0FDB45D444D3D2CE71C",
+          "balance_asset": "10142321759809571",
+          "balance_rune": "5637693024049",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ETH.XRUNEE",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.YCURVE-0XDF5E0E81DFF6FAF3A7E52BA697820C5E32D806A8",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "ETH.YFI-0X0BC529C00C6401AEF6D220BE8C6EA1667F6AD93E",
+          "balance_asset": "141357613",
+          "balance_rune": "635604830212",
+          "decimals": 0,
+          "status": "Staged",
+          "trading_halted": true
+        },
+        {
+          "asset": "GAIA.ATOM",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "LTC.LTC",
+          "balance_asset": "1050242015112",
+          "balance_rune": "91276683609008",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "SOL.SOL",
+          "balance_asset": "0",
+          "balance_rune": "0",
+          "decimals": 0,
+          "status": "Suspended",
+          "trading_halted": true
+        },
+        {
+          "asset": "THOR.RUJI",
+          "balance_asset": "123188720109780",
+          "balance_rune": "31405220336664",
+          "decimals": 8,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "THOR.TCY",
+          "balance_asset": "184844096818057",
+          "balance_rune": "51755970767968",
+          "decimals": 8,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "TRON.TRX",
+          "balance_asset": "65895052585209",
+          "balance_rune": "33212786701162",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+          "balance_asset": "25660304258348",
+          "balance_rune": "40543168967794",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "XRP.XRP",
+          "balance_asset": "56351883695500",
+          "balance_rune": "115046621081376",
+          "decimals": 6,
+          "status": "Available",
+          "trading_halted": false
+        },
+        {
+          "asset": "ZEC.ZEC",
+          "balance_asset": "2221583809",
+          "balance_rune": "4596532247965",
+          "decimals": 0,
+          "status": "Available",
+          "trading_halted": false
+        }
+      ]
+    }
+  },
+  "native_reference": {
+    "AVAX.AVAX": {
+      "halted": false,
+      "gas": 318060,
+      "probe_total_gas": 319060
+    },
+    "AVAX.SOL-0XFE6B19286885A4F7F55ADAD09C3CD1F906D2478F": {
+      "halted": true,
+      "gas": 279238,
+      "probe_total_gas": 280238
+    },
+    "AVAX.USDC": {
+      "halted": true,
+      "gas": 40344,
+      "probe_total_gas": 41344
+    },
+    "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E": {
+      "halted": false,
+      "gas": 321043,
+      "probe_total_gas": 322043
+    },
+    "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7": {
+      "halted": false,
+      "gas": 318362,
+      "probe_total_gas": 319362
+    },
+    "BASE.ETH": {
+      "halted": false,
+      "gas": 316478,
+      "probe_total_gas": 317478
+    },
+    "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913": {
+      "halted": false,
+      "gas": 319614,
+      "probe_total_gas": 320614
+    },
+    "BASE.VVV-0XACFE6019ED1A7DC6F7B508C02D1B04EC88CC21BF": {
+      "halted": false,
+      "gas": 316819,
+      "probe_total_gas": 317819
+    },
+    "BCH.BCH": {
+      "halted": false,
+      "gas": 317937,
+      "probe_total_gas": 318937
+    },
+    "BSC.BNB": {
+      "halted": true,
+      "gas": 270864,
+      "probe_total_gas": 271864
+    },
+    "BSC.BTCB-0X7130D2A12B9BCBFAE4F2634D864A1EE1CE3EAD9C": {
+      "halted": true,
+      "gas": 269329,
+      "probe_total_gas": 270329
+    },
+    "BSC.BUSD-0XE9E7CEA3DEDCA5984780BAFC599BD69ADD087D56": {
+      "halted": true,
+      "gas": 269359,
+      "probe_total_gas": 270359
+    },
+    "BSC.ETH-0X2170ED0880AC9A755FD29B2688956BD959F933F8": {
+      "halted": true,
+      "gas": 269305,
+      "probe_total_gas": 270305
+    },
+    "BSC.TWT-0X4B0F1812E5DF2A09796481FF14017E6005508003": {
+      "halted": true,
+      "gas": 267242,
+      "probe_total_gas": 268242
+    },
+    "BSC.USDC-0X8AC76A51CC950D9822D68B83FE1AD97B32CD580D": {
+      "halted": true,
+      "gas": 269365,
+      "probe_total_gas": 270365
+    },
+    "BSC.USDT-0X55D398326F99059FF775485246999027B3197955": {
+      "halted": true,
+      "gas": 270788,
+      "probe_total_gas": 271788
+    },
+    "BTC.BTC": {
+      "halted": false,
+      "gas": 318114,
+      "probe_total_gas": 319114
+    },
+    "DOGE.DOGE": {
+      "halted": false,
+      "gas": 318222,
+      "probe_total_gas": 319222
+    },
+    "ETH.AAAA": {
+      "halted": true,
+      "gas": 40293,
+      "probe_total_gas": 41293
+    },
+    "ETH.AAVE-0X7FC66500C84A76AD7E9C93437BFC5AC33E2DDAE9": {
+      "halted": false,
+      "gas": 316894,
+      "probe_total_gas": 317894
+    },
+    "ETH.BUSD-0X4FABB145D64652A948D72533023F6E7A623C7C53": {
+      "halted": true,
+      "gas": 41361,
+      "probe_total_gas": 42361
+    },
+    "ETH.CELR-0X4F9254C83EB525F9FCF346490BBB3ED28A81C667": {
+      "halted": true,
+      "gas": 41361,
+      "probe_total_gas": 42361
+    },
+    "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F": {
+      "halted": false,
+      "gas": 318341,
+      "probe_total_gas": 319341
+    },
+    "ETH.DPI-0X1494CA1F11D487C2BBE4543E90080AEBA4BA3C2B": {
+      "halted": true,
+      "gas": 279025,
+      "probe_total_gas": 280025
+    },
+    "ETH.ETH": {
+      "halted": false,
+      "gas": 318033,
+      "probe_total_gas": 319033
+    },
+    "ETH.FOX-0XC770EEFAD204B5180DF6A14EE197D99D808EE52D": {
+      "halted": true,
+      "gas": 279247,
+      "probe_total_gas": 280247
+    },
+    "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD": {
+      "halted": false,
+      "gas": 317074,
+      "probe_total_gas": 318074
+    },
+    "ETH.LENDS-0X2C06BA9E7F0DACCBC1F6A33EA67E85BB68FBEE3A": {
+      "halted": true,
+      "gas": 41349,
+      "probe_total_gas": 42349
+    },
+    "ETH.LINK-0X514910771AF9CA656AF840DFF83E8264ECF986CA": {
+      "halted": true,
+      "gas": 279229,
+      "probe_total_gas": 280229
+    },
+    "ETH.LUSD-0X5F98805A4E8BE255A32880FDEC7F6728C6568BA0": {
+      "halted": false,
+      "gas": 316834,
+      "probe_total_gas": 317834
+    },
+    "ETH.MKR-0X9F8F72AA9304C8B593D555F12EF6589CC3A579A2": {
+      "halted": true,
+      "gas": 41238,
+      "probe_total_gas": 42238
+    },
+    "ETH.QWERTY": {
+      "halted": true,
+      "gas": 40359,
+      "probe_total_gas": 41359
+    },
+    "ETH.SNX-0XC011A73EE8576FB46F5E1C5751CA3B9FE0AF2A6F": {
+      "halted": true,
+      "gas": 277812,
+      "probe_total_gas": 278812
+    },
+    "ETH.TGT-0X108A850856DB3F85D0269A2693D896B394C80325": {
+      "halted": false,
+      "gas": 316702,
+      "probe_total_gas": 317702
+    },
+    "ETH.THOR-0XA5F2211B9B8170F694421F2046281775E8468044": {
+      "halted": false,
+      "gas": 316873,
+      "probe_total_gas": 317873
+    },
+    "ETH.TVK-0XD084B83C305DAFD76AE3E1B4E1F1FE2ECCCB3988": {
+      "halted": true,
+      "gas": 41238,
+      "probe_total_gas": 42238
+    },
+    "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48": {
+      "halted": false,
+      "gas": 319809,
+      "probe_total_gas": 320809
+    },
+    "ETH.USDP-0X8E870D67F660D95D5BE530380D0EC0BD388289E1": {
+      "halted": false,
+      "gas": 316846,
+      "probe_total_gas": 317846
+    },
+    "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7": {
+      "halted": false,
+      "gas": 319524,
+      "probe_total_gas": 320524
+    },
+    "ETH.VIU-0X519475B31653E46D20CD09F9FDCF3B12BDACB4F5": {
+      "halted": true,
+      "gas": 41238,
+      "probe_total_gas": 42238
+    },
+    "ETH.VTHOR-0X815C23ECA83261B6EC689B60CC4A58B54BC24D8D": {
+      "halted": true,
+      "gas": 279151,
+      "probe_total_gas": 280151
+    },
+    "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599": {
+      "halted": false,
+      "gas": 316834,
+      "probe_total_gas": 317834
+    },
+    "ETH.WSTETH-0X7F39C581F595B53C5CB19BD0B3F8DA6C935E2CA0": {
+      "halted": true,
+      "gas": 41382,
+      "probe_total_gas": 42382
+    },
+    "ETH.XRUNE-0X69FA0FEE221AD11012BAB0FDB45D444D3D2CE71C": {
+      "halted": false,
+      "gas": 316858,
+      "probe_total_gas": 317858
+    },
+    "ETH.XRUNEE": {
+      "halted": true,
+      "gas": 40359,
+      "probe_total_gas": 41359
+    },
+    "ETH.YCURVE-0XDF5E0E81DFF6FAF3A7E52BA697820C5E32D806A8": {
+      "halted": true,
+      "gas": 41391,
+      "probe_total_gas": 42391
+    },
+    "ETH.YFI-0X0BC529C00C6401AEF6D220BE8C6EA1667F6AD93E": {
+      "halted": true,
+      "gas": 279127,
+      "probe_total_gas": 280127
+    },
+    "GAIA.ATOM": {
+      "halted": true,
+      "gas": 270873,
+      "probe_total_gas": 271873
+    },
+    "LTC.LTC": {
+      "halted": false,
+      "gas": 318087,
+      "probe_total_gas": 319087
+    },
+    "SOL.SOL": {
+      "halted": true,
+      "gas": 269384,
+      "probe_total_gas": 270384
+    },
+    "THOR.RUJI": {
+      "halted": false,
+      "gas": 309076,
+      "probe_total_gas": 310076
+    },
+    "THOR.TCY": {
+      "halted": false,
+      "gas": 308998,
+      "probe_total_gas": 309998
+    },
+    "TRON.TRX": {
+      "halted": false,
+      "gas": 317712,
+      "probe_total_gas": 318712
+    },
+    "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T": {
+      "halted": false,
+      "gas": 319263,
+      "probe_total_gas": 320263
+    },
+    "XRP.XRP": {
+      "halted": false,
+      "gas": 317637,
+      "probe_total_gas": 318637
+    },
+    "ZEC.ZEC": {
+      "halted": false,
+      "gas": 313160,
+      "probe_total_gas": 314160
+    }
+  },
+  "parent_observations_unchanged": true,
+  "native_halted_count": 28,
+  "scenario_count": 146,
+  "native_source_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+  "sim_binding_commit": "53e263f",
+  "sim_benchmark_commit": "3cc8efd",
+  "contract_candidate_commit": "f1e8b34b",
+  "scope": "Local discarded simulations only; ordinary committed execution retains the original unsupported CustomQuery behavior.",
+  "quality": {
+    "workspace_tests_passed": 445,
+    "workspace_existing_ignored": 3,
+    "kv_cache_unit_tests_passed": 3,
+    "native_named_passes": 87,
+    "native_skips": 0,
+    "workspace_clippy": "passed",
+    "experimental_feature_clippy": "passed",
+    "native_source_hashes": "passed",
+    "public_tss_metadata": "passed"
+  },
+  "pool_bound_retained": 17,
+  "node_health": {
+    "height": 28530568,
+    "catching_up": false,
+    "block_time": "2026-11-04T13:13:20.434355189Z"
+  },
+  "default_wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99",
+  "execution_replays": {
+    "default": {
+      "scenarios": 12,
+      "maximum_job_gas": 1886240,
+      "summary": [
+        {
+          "height": 28528628,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1845549,
+            1797946,
+            1832839,
+            697834,
+            1622359
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "total_rujira_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28528628,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1845549,
+            1797946,
+            1832839,
+            697834,
+            1622359
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "total_rujira_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28528628,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1845549,
+            1797946,
+            1832839,
+            697834,
+            1622364
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "fin_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28528628,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1845549,
+            1797946,
+            1832839,
+            697834,
+            1622364
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "fin_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28528658,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1845565,
+            1797945,
+            1832838,
+            709082,
+            386935
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28528658,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1845565,
+            1797945,
+            1832838,
+            709082,
+            386935
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28528658,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1845565,
+            1797945,
+            1832838,
+            709082,
+            386947
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28528658,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1845565,
+            1797945,
+            1832838,
+            709082,
+            386947
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28529669,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1886240,
+            1803415,
+            1839250,
+            1857559,
+            506085
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28529669,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1886240,
+            1803415,
+            1839250,
+            1857559,
+            506085
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28529669,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1886240,
+            1803415,
+            1839250,
+            1857559,
+            506090
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        },
+        {
+          "height": 28529669,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1886240,
+            1803415,
+            1839250,
+            1857559,
+            506090
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "ed3b010973c02aebbd4be0ea0c13ac708718f4441891f48b16b1ab07fcc1ec99"
+        }
+      ]
+    },
+    "no-halt": {
+      "scenarios": 12,
+      "maximum_job_gas": 1622341,
+      "summary": [
+        {
+          "height": 28528628,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1215782,
+            220704,
+            255806,
+            386649,
+            1622336
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "total_rujira_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "btc-btc": 10,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28528628,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1215782,
+            220704,
+            255806,
+            386649,
+            1622336
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "total_rujira_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "btc-btc": 10,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28528628,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1215782,
+            220704,
+            255806,
+            386649,
+            1622341
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "fin_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "btc-btc": 10,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28528628,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1215782,
+            220704,
+            255806,
+            386649,
+            1622341
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "fin_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "btc-btc": 10,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28528658,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1215800,
+            220703,
+            255805,
+            397891,
+            387079
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28528658,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1215800,
+            220703,
+            255805,
+            397891,
+            387079
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28528658,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1215800,
+            220703,
+            255805,
+            397891,
+            387091
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28528658,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1215800,
+            220703,
+            255805,
+            397891,
+            387091
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28529669,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1256497,
+            224879,
+            263475,
+            285929,
+            506228
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28529669,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1256497,
+            224879,
+            263475,
+            285929,
+            506228
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28529669,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1256497,
+            224879,
+            263475,
+            285929,
+            506233
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        },
+        {
+          "height": 28529669,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1256497,
+            224879,
+            263475,
+            285929,
+            506233
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "btc-btc": 0,
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "a97b39db100d9acf40396ac15e4ee280c8445b0f1736383075ebe68dac50755d"
+        }
+      ]
+    },
+    "validated": {
+      "scenarios": 12,
+      "maximum_job_gas": 1622347,
+      "summary": [
+        {
+          "height": 28528628,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1231786,
+            250939,
+            287382,
+            417699,
+            1622342
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "total_rujira_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28528628,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1231786,
+            250939,
+            287382,
+            417699,
+            1622342
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "total_rujira_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28528628,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1231786,
+            250939,
+            287382,
+            417699,
+            1622347
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "fin_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28528628,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "settled_arbitrage",
+          "job_gas": [
+            1231786,
+            250939,
+            287382,
+            417699,
+            1622347
+          ],
+          "errors": [],
+          "lots": [
+            {
+              "_contract_address": "thor18wkpr24rha007awldxx5hkyxdtnw5jamnuez9e27y6qy9u0tpkrqukal6t",
+              "provider": "thor1g7cqgq389q738jrwnxhuah0u86t2pwnruvsdq70l7yt6egj6q9jq4kfeqf",
+              "offer": "385094693tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t",
+              "ask": "4904btc-btc",
+              "protocol_range_fee_value": "78451.821532298447671507",
+              "fin_surplus_value": "178721.821532298447671507",
+              "total_surplus_value": "257173.643064596895343014",
+              "arb_objective": "fin_surplus",
+              "valuation": "78451.821532298447671507"
+            }
+          ],
+          "native_receipts": [
+            "F94071CBAE8579DDB8A21B3F0F74C2431FCB7D18768667A76D9D5AEFFFB0E1E6"
+          ],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 10
+          },
+          "queue_count": 118,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28528658,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1231813,
+            250938,
+            287381,
+            428994,
+            387082
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28528658,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1231813,
+            250938,
+            287381,
+            428994,
+            387082
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28528658,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1231813,
+            250938,
+            287381,
+            428994,
+            387094
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28528658,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1231813,
+            250938,
+            287381,
+            428994,
+            387094
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 117,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28529669,
+          "objective": "total_rujira_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1269398,
+            253141,
+            290837,
+            329782,
+            506233
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28529669,
+          "objective": "total_rujira_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1269398,
+            253141,
+            290837,
+            329782,
+            506233
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28529669,
+          "objective": "fin_surplus",
+          "repeat": 0,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1269398,
+            253141,
+            290837,
+            329782,
+            506238
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        },
+        {
+          "height": 28529669,
+          "objective": "fin_surplus",
+          "repeat": 1,
+          "classification": "no_certified_profitable_lot",
+          "job_gas": [
+            1269398,
+            253141,
+            290837,
+            329782,
+            506238
+          ],
+          "errors": [],
+          "lots": [],
+          "native_receipts": [],
+          "actor_delta": {
+            "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 0,
+            "btc-btc": 0
+          },
+          "queue_count": 116,
+          "remaining_native_hedges": 0,
+          "remaining_ledger_hedges": 0,
+          "wasm_sha256": "420c647d0b05746bee72f36ccadab96c1ac2fdc15c822246dd82e8d0d75d3c04"
+        }
+      ]
+    }
+  },
+  "financial_parity_with_default": true
+}

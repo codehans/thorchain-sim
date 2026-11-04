@@ -1,0 +1,19 @@
+{
+  "contracts": {
+    "contracts/rujira-thorchain-arb/Cargo.toml": "a64abf811dee4f7abdd4f82c08929b0ff468c3a7c105ef2da0c7f794ff69440e",
+    "contracts/rujira-thorchain-arb/src/kv_pool.rs": "29752c444f67f19bd5c1336a50f2edfbec9382d2823f1b2288c83d7e56282af2",
+    "contracts/rujira-thorchain-arb/src/contract.rs": "17bbdd6d8035530235681e21867b93c07ef5a482000463027773f4dfc89c78d7",
+    "contracts/rujira-thorchain-arb/src/lib.rs": "358543e0f107cf36cc2c6888d6aa3f26d3ff6fb61cfa66f877256591a466abbe",
+    "contracts/rujira-thorchain-arb/src/planner.rs": "f7989edca4d49103169e67c68b48f5939dfcea42e56c789f310f7830053fa2ce",
+    "contracts/rujira-thorchain-arb/src/prepared.rs": "ac6e780251e0eb3dc4c18ba63270d451e10de32837b51c4d7d0793562ec3522f",
+    "Cargo.lock": "09e10c0884c3155ac986b04da228b7b483a1ad4a07d49f0d2eb26ae5abc4e674"
+  },
+  "sim": {
+    "mainnet/thornode/app/app.go": "a2b92e573d6861a7bf7cfdc785464ca1edb14080275fad8d69dc83814a6cd163",
+    "mainnet/thornode/app/simulation.go": "85b28e622545c83ea91c99e5e76f0f7a2d0f81c2056b5d2cb1979dee9d07d02f",
+    "mainnet/thornode/app/simulation_cosmos_kv.go": "6095fda742e4214a497201a4c412e9dd467314cc53133551e5092009b82f8da4",
+    "mainnet/thornode/app/simulation_cosmos_kv_test.go": "a915e7b8066aa58d165d12ea79c1b80d85e8852e2de0722e7cea18df2d82e204",
+    "scripts/build-arb-candidate.sh": "9caf5f0456b5a3dc73cdc3bc4027a7b1eb312a42bc2f4a205045261251f0cece",
+    "scripts/benchmark-cosmos-kv-pools.py": "3e1ab0447427404dfdbed15d0be45b3f9822c1a96017c15a61cc61240c3001c6"
+  }
+}
