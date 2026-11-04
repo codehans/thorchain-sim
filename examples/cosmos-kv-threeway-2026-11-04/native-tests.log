@@ -1,0 +1,702 @@
+python3 scripts/public-tss-metadata.py --profile mainnet --check
+Public TSS metadata matches pinned source.
+cd mainnet/thornode && go test -v -overlay=../../.data/native-ticker-fix-2026-11-04/public-tss-overlay.json -tags mainnet -ldflags '-X gitlab.com/thorchain/thornode/v3/constants.Version=3.21.0 -X gitlab.com/thorchain/thornode/v3/constants.GitCommit=31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5 -X github.com/cosmos/cosmos-sdk/version.Name=RujiraSim -X github.com/cosmos/cosmos-sdk/version.AppName=thornode-sim-mainnet -X github.com/cosmos/cosmos-sdk/version.Version=3.21.0 -X github.com/cosmos/cosmos-sdk/version.Commit=31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5' ./app ./cmd/thornode github.com/CosmWasm/wasmd/x/wasm/keeper -run '^TestSimulation' -count=1
+=== RUN   TestSimulationCosmosKVIsolationMeteringAndMissing
+--- PASS: TestSimulationCosmosKVIsolationMeteringAndMissing (0.09s)
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/-0-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltTrading-1-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltTrading-101-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltChainGlobal-100-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/NodePauseChainGlobal-100-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/NodePauseChainGlobal-99-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltETHTrading-100-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/SolvencyHaltETHChain-100-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltETHChain-100-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/RAGNAROK-ETH-ETH-1-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/RAGNAROK-ETH-USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7-1-false
+=== RUN   TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/-1-true
+--- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags (1.12s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/-0-false (0.08s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltTrading-1-false (0.07s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltTrading-101-false (0.07s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltChainGlobal-100-false (0.07s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/NodePauseChainGlobal-100-false (0.08s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/NodePauseChainGlobal-99-false (0.07s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltETHTrading-100-false (0.08s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/SolvencyHaltETHChain-100-false (0.07s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/HaltETHChain-100-false (0.07s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/RAGNAROK-ETH-ETH-1-false (0.07s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/RAGNAROK-ETH-USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7-1-false (0.08s)
+    --- PASS: TestSimulationCosmosKVHaltParityAndSharedGlobalFlags/-1-true (0.07s)
+=== RUN   TestSimulationCosmosKVNativeStorageParity
+=== RUN   TestSimulationCosmosKVNativeStorageParity/normal
+=== RUN   TestSimulationCosmosKVNativeStorageParity/zero-mimir
+=== RUN   TestSimulationCosmosKVNativeStorageParity/pool-ragnarok
+=== RUN   TestSimulationCosmosKVNativeStorageParity/advanced-disabled
+--- PASS: TestSimulationCosmosKVNativeStorageParity (0.75s)
+    --- PASS: TestSimulationCosmosKVNativeStorageParity/normal (0.16s)
+    --- PASS: TestSimulationCosmosKVNativeStorageParity/zero-mimir (0.13s)
+    --- PASS: TestSimulationCosmosKVNativeStorageParity/pool-ragnarok (0.13s)
+    --- PASS: TestSimulationCosmosKVNativeStorageParity/advanced-disabled (0.13s)
+=== RUN   TestSimulationCosmosKVPreparedNativeSettlement
+=== RUN   TestSimulationCosmosKVPreparedNativeSettlement/markets-1
+=== RUN   TestSimulationCosmosKVPreparedNativeSettlement/markets-2
+--- PASS: TestSimulationCosmosKVPreparedNativeSettlement (1.12s)
+    --- PASS: TestSimulationCosmosKVPreparedNativeSettlement/markets-1 (0.55s)
+    --- PASS: TestSimulationCosmosKVPreparedNativeSettlement/markets-2 (0.57s)
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded
+    simulation_envelope_test.go:296: native job0 gas=538972 error=""
+    simulation_envelope_test.go:296: native job1 gas=804300 error=""
+    simulation_envelope_test.go:296: native job2 gas=568604 error=""
+    simulation_envelope_test.go:296: native job3 gas=197293 error=""
+    simulation_envelope_test.go:296: native job4 gas=1536338 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 raw-unfunded repeat0 gas=7448636 scheduled=3645507 native=3803129 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded
+    simulation_envelope_test.go:296: native job0 gas=538972 error=""
+    simulation_envelope_test.go:296: native job1 gas=804300 error=""
+    simulation_envelope_test.go:296: native job2 gas=568604 error=""
+    simulation_envelope_test.go:296: native job3 gas=197293 error=""
+    simulation_envelope_test.go:296: native job4 gas=1536338 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 raw-funded repeat0 gas=7800514 scheduled=3645507 native=4155007 arb_fills=1 trade_withdrawal_events=1 native_swap_events=3 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded
+    simulation_envelope_test.go:296: native job0 gas=538938 error=""
+    simulation_envelope_test.go:296: native job1 gas=804300 error=""
+    simulation_envelope_test.go:296: native job2 gas=568604 error=""
+    simulation_envelope_test.go:296: native job3 gas=197293 error=""
+    simulation_envelope_test.go:296: native job4 gas=1536238 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 forced-trade-funded repeat0 gas=8712596 scheduled=3645373 native=5067223 arb_fills=1 trade_withdrawal_events=4 native_swap_events=9 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded
+    simulation_envelope_test.go:296: native job0 gas=538938 error=""
+    simulation_envelope_test.go:296: native job1 gas=804300 error=""
+    simulation_envelope_test.go:296: native job2 gas=568604 error=""
+    simulation_envelope_test.go:296: native job3 gas=197293 error=""
+    simulation_envelope_test.go:296: native job4 gas=1536238 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 forced-trade-unfunded repeat0 gas=7488506 scheduled=3645373 native=3843133 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=45
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits
+    simulation_envelope_test.go:296: native job0 gas=538972 error=""
+    simulation_envelope_test.go:296: native job1 gas=804300 error=""
+    simulation_envelope_test.go:296: native job2 gas=568604 error=""
+    simulation_envelope_test.go:296: native job3 gas=197293 error=""
+    simulation_envelope_test.go:296: native job4 gas=1536338 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 expired-limits repeat0 gas=7957923 scheduled=3645507 native=4312416 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready
+    simulation_envelope_test.go:296: native job0 gas=539543 error=""
+    simulation_envelope_test.go:296: native job1 gas=800818 error=""
+    simulation_envelope_test.go:296: native job2 gas=817353 error=""
+    simulation_envelope_test.go:296: native job3 gas=201114 error=""
+    simulation_envelope_test.go:296: native job4 gas=1538298 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 streams-ready repeat0 gas=8702268 scheduled=3897126 native=4805142 arb_fills=1 trade_withdrawal_events=0 native_swap_events=11 remaining=44
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical
+    simulation_envelope_test.go:296: native job0 gas=538651 error=""
+    simulation_envelope_test.go:296: native job1 gas=804300 error=""
+    simulation_envelope_test.go:296: native job2 gas=568604 error=""
+    simulation_envelope_test.go:296: native job3 gas=197293 error=""
+    simulation_envelope_test.go:296: native job4 gas=1535444 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 streams-canonical repeat0 gas=8002553 scheduled=3644292 native=4358261 arb_fills=1 trade_withdrawal_events=1 native_swap_events=39 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical
+    simulation_envelope_test.go:296: native job0 gas=539218 error=""
+    simulation_envelope_test.go:296: native job1 gas=800818 error=""
+    simulation_envelope_test.go:296: native job2 gas=817353 error=""
+    simulation_envelope_test.go:296: native job3 gas=201114 error=""
+    simulation_envelope_test.go:296: native job4 gas=1537461 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 streams-ready-canonical repeat0 gas=8918100 scheduled=3895964 native=5022136 arb_fills=1 trade_withdrawal_events=0 native_swap_events=47 remaining=44
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable
+    simulation_envelope_test.go:296: native job0 gas=540495 error=""
+    simulation_envelope_test.go:296: native job1 gas=810324 error=""
+    simulation_envelope_test.go:296: native job2 gas=444813 error=""
+    simulation_envelope_test.go:296: native job3 gas=197335 error=""
+    simulation_envelope_test.go:296: native job4 gas=576739 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 intersecting-stable repeat0 gas=4955547 scheduled=2569706 native=2385841 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow
+    simulation_envelope_test.go:296: native job0 gas=538972 error=""
+    simulation_envelope_test.go:296: native job1 gas=804300 error=""
+    simulation_envelope_test.go:296: native job2 gas=568604 error=""
+    simulation_envelope_test.go:296: native job3 gas=197293 error=""
+    simulation_envelope_test.go:296: native job4 gas=381235 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 insufficient-escrow repeat0 gas=4121822 scheduled=2490404 native=1631418 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=46
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity
+    simulation_envelope_test.go:296: native job0 gas=925873 error=""
+    simulation_envelope_test.go:296: native job1 gas=901518 error=""
+    simulation_envelope_test.go:296: native job2 gas=668187 error=""
+    simulation_envelope_test.go:296: native job3 gas=399200 error=""
+    simulation_envelope_test.go:296: native job4 gas=367915 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 insufficient-native-capacity repeat0 gas=4585994 scheduled=3262693 native=1323301 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=47
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds
+    simulation_envelope_test.go:296: native job0 gas=495712 error=""
+    simulation_envelope_test.go:296: native job1 gas=717630 error=""
+    simulation_envelope_test.go:296: native job2 gas=503151 error=""
+    simulation_envelope_test.go:296: native job3 gas=196400 error=""
+    simulation_envelope_test.go:296: native job4 gas=1536092 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 staged-opaque-refunds repeat0 gas=6223021 scheduled=3448985 native=2774036 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=10
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected
+    simulation_envelope_test.go:296: native job0 gas=328765 error="Generic error: unbounded native discovery settlement: execute wasm contract failed"
+    simulation_envelope_test.go:296: native job1 gas=142180 error="prepared facts not found: execute wasm contract failed"
+    simulation_envelope_test.go:296: native job2 gas=142180 error="prepared facts not found: execute wasm contract failed"
+    simulation_envelope_test.go:296: native job3 gas=142180 error="prepared facts not found: execute wasm contract failed"
+    simulation_envelope_test.go:296: native job4 gas=151765 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 l1-limit-rejected repeat0 gas=3313293 scheduled=907070 native=2406223 arb_fills=0 trade_withdrawal_events=0 native_swap_events=0 remaining=45
+=== RUN   TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-disjoint
+    simulation_envelope_test.go:296: native job0 gas=918529 error=""
+    simulation_envelope_test.go:296: native job1 gas=901559 error=""
+    simulation_envelope_test.go:296: native job2 gas=668225 error=""
+    simulation_envelope_test.go:296: native job3 gas=399241 error=""
+    simulation_envelope_test.go:296: native job4 gas=1323968 error=""
+    simulation_envelope_test.go:391: SYNTHETIC imported47 l1-limit-disjoint repeat0 gas=8014645 scheduled=4211522 native=3803123 arb_fills=1 trade_withdrawal_events=0 native_swap_events=1 remaining=46
+--- PASS: TestSimulationEnvelopeLiveShapedNativeQueue (6.18s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/raw-unfunded (0.40s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/raw-funded (0.39s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-funded (0.40s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/forced-trade-unfunded (0.39s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/expired-limits (0.39s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready (0.40s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-canonical (0.40s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/streams-ready-canonical (0.48s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/intersecting-stable (0.54s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-escrow (0.53s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/insufficient-native-capacity (0.53s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/staged-opaque-refunds (0.48s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-rejected (0.43s)
+    --- PASS: TestSimulationEnvelopeLiveShapedNativeQueue/l1-limit-disjoint (0.41s)
+=== RUN   TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges
+    simulation_preparation_facts_test.go:90: prepared available-pool Rune=10000000000; completed=11000000000; unchanged Asgard Rune=11000000000; queue/mimir/supply guards unchanged
+--- PASS: TestSimulationPreparedPoolSumCanChangeWithoutCheapGuardChanges (0.05s)
+=== RUN   TestSimulationInstantiate2AndExistingBankTransfersDiscardState
+--- PASS: TestSimulationInstantiate2AndExistingBankTransfersDiscardState (0.13s)
+=== RUN   TestSimulationNativeProbesPreserveProductionAllowlist
+--- PASS: TestSimulationNativeProbesPreserveProductionAllowlist (0.08s)
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain
+    simulation_prepared_fee_test.go:80: memoless module fee changed Pool RUNE 10000000000 -> 11000000023 without adding a swap
+=== RUN   TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard
+--- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit (0.13s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/account (0.04s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/thorchain (0.04s)
+    --- PASS: TestSimulationPreparedFeeModuleCanMutatePoolsThroughMemolessDeposit/asgard (0.05s)
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/single
+    simulation_prepared_native_test.go:215: single height101 job0 gas215287
+    simulation_prepared_native_test.go:215: single height101 job1 gas153687
+    simulation_prepared_native_test.go:215: single height101 job2 gas153687
+    simulation_prepared_native_test.go:215: single height101 job3 gas153687
+    simulation_prepared_native_test.go:215: single height101 job4 gas1084626
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/shared-pool
+    simulation_prepared_native_test.go:215: shared-pool height101 job0 gas215509
+    simulation_prepared_native_test.go:215: shared-pool height101 job1 gas153913
+    simulation_prepared_native_test.go:215: shared-pool height101 job2 gas153913
+    simulation_prepared_native_test.go:215: shared-pool height101 job3 gas153913
+    simulation_prepared_native_test.go:215: shared-pool height101 job4 gas1085559
+    simulation_prepared_native_test.go:215: shared-pool height101 job5 gas219956
+    simulation_prepared_native_test.go:215: shared-pool height101 job6 gas153925
+    simulation_prepared_native_test.go:215: shared-pool height101 job7 gas153925
+    simulation_prepared_native_test.go:215: shared-pool height101 job8 gas153925
+    simulation_prepared_native_test.go:215: shared-pool height101 job9 gas149287
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/wrong-checksum
+=== RUN   TestSimulationPreparedPublicArbConsecutiveJobs/impure-config
+--- PASS: TestSimulationPreparedPublicArbConsecutiveJobs (1.22s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/single (0.31s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/shared-pool (0.38s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/wrong-checksum (0.34s)
+    --- PASS: TestSimulationPreparedPublicArbConsecutiveJobs/impure-config (0.19s)
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/missing-chunk
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/failed-chunk
+=== RUN   TestSimulationPreparedMissingFailedChunkAndCapacityRollback/capacity
+--- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback (0.86s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/missing-chunk (0.34s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/failed-chunk (0.33s)
+    --- PASS: TestSimulationPreparedMissingFailedChunkAndCapacityRollback/capacity (0.18s)
+=== RUN   TestSimulationPreparedSchedulerLeavesPoolKVUnchanged
+--- PASS: TestSimulationPreparedSchedulerLeavesPoolKVUnchanged (0.19s)
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-zero-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-fee
+=== RUN   TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-zero-fee
+--- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients (1.20s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-fee (0.31s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-actor-zero-fee (0.29s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-fee (0.28s)
+    --- PASS: TestSimulationPreparedRejectsNativeModuleFeeRecipients/module-fin-zero-fee (0.32s)
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/empty
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM empty run0: gas=1584079 scheduled=973325 native=610754 execution_ns=16400375 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:973325}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/queued-one
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM queued-one run0: gas=1845789 scheduled=986030 native=859759 execution_ns=17939708 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:986030}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/queued-nine
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM queued-nine run0: gas=3990355 scheduled=1062481 native=2927874 execution_ns=22034125 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1062481}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/budget-rejected
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM budget-rejected run0: gas=4029841 scheduled=1071958 native=2957883 execution_ns=22350500 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1071958}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/shared-pool
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM shared-pool run0: gas=1749002 scheduled=1123244 native=625758 execution_ns=17498333 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:974202} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:149042}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/live-empty
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM live-empty run0: gas=1585649 scheduled=973325 native=612324 execution_ns=16184833 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:973325}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/live-queued49
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM live-queued49 run0: gas=16872469 scheduled=1445378 native=15427091 execution_ns=52158042 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1445378}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/live-budget-rejected
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM live-budget-rejected run0: gas=17009332 scheduled=1454624 native=15554708 execution_ns=46906083 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1454624}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/legacy-rejected
+    simulation_rujira_test.go:199: actual quote present: false
+    simulation_rujira_test.go:268: actual WASM legacy-rejected run0: gas=564948 scheduled=185539 native=379409 execution_ns=8731292 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:185539}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000btc-btc thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy: thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10000000000rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/priority-after-budget
+    simulation_rujira_test.go:199: actual quote present: false
+    simulation_rujira_test.go:268: actual WASM priority-after-budget run0: gas=3301069 scheduled=379242 native=2921827 execution_ns=15828791 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:379242}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000btc-btc thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy: thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10000000000rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/failing-tail
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM failing-tail run0: gas=3950347 scheduled=1076032 native=2874315 execution_ns=23914708 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1076032}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,222175070rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10012345203rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM disjoint run0: gas=3026521 scheduled=2105826 native=920695 execution_ns=26815500 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:982880} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1122946}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,375000000eth-eth,451976799rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10024767443rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint-budget
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM disjoint-budget run0: gas=5301839 scheduled=2282491 native=3019348 execution_ns=35409625 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1072968} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1209523}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:375000000btc-btc,375000000eth-eth,451976799rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10024767443rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/prior-after-budget
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:268: actual WASM prior-after-budget run0: gas=4547328 scheduled=1579252 native=2968076 execution_ns=33775875 jobs=[{Sender:thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:1128234} {Sender:thor1suhgf5svhu4usrurvxzlgn54ksxmn8gljarjtxqnapv8kjnp4nrsw5xx2d Msg:[123 34 97 114 98 34 58 123 125 125] Error: GasUsed:451018}] balances=map[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1000000000rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:437500000btc-btc,8176489685rune thor1xr3rq8yvd7qplsw5yx90ftsr2zdhg4e9z60h5duusgxpv72hud3s3nqdwq:10000000000btc-btc,10000000000eth-eth,10092691816rune]
+=== RUN   TestSimulationRujiraRealFINAndArbNativeSettlement/lifecycle
+    simulation_rujira_test.go:199: actual quote present: true
+    simulation_rujira_test.go:246: actual multiheight lifecycle passed: heights101/102/103, jobs 1/1/0, finalbalancesmap[thor14hj2tavq8fpesdwxxcu44rty3hh90vhujrvcmstl4zr3txmfvw9s3p2nzy:1900000001rune thor163mjuhjznef9y2xt3n9emwvvwj0dcx8sttwrhy:875000000btc-btc,290270399rune thor1nc5tatafv6eyq7llkr2gv50ff9e22mnf70qgjlv737ktmt4eswrqa503qz:10000000000btc-btc,10022123944rune]
+--- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement (5.37s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/empty (0.36s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/queued-one (0.36s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/queued-nine (0.35s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/budget-rejected (0.37s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/shared-pool (0.34s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/live-empty (0.31s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/live-queued49 (0.35s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/live-budget-rejected (0.33s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/legacy-rejected (0.32s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/priority-after-budget (0.34s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/failing-tail (0.33s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint (0.37s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/disjoint-budget (0.36s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/prior-after-budget (0.33s)
+    --- PASS: TestSimulationRujiraRealFINAndArbNativeSettlement/lifecycle (0.56s)
+=== RUN   TestSimulationSequenceCarriesGenuineUploadsAndRunsEveryNativeEndBlock
+--- PASS: TestSimulationSequenceCarriesGenuineUploadsAndRunsEveryNativeEndBlock (0.18s)
+=== RUN   TestSimulationSequenceEndpointRequiresExplicitEnablement
+--- PASS: TestSimulationSequenceEndpointRequiresExplicitEnablement (0.05s)
+=== RUN   TestSimulationEndBlockUsesRealSchedulerQueueAndDiscardsState
+--- PASS: TestSimulationEndBlockUsesRealSchedulerQueueAndDiscardsState (0.19s)
+=== RUN   TestSimulationEndpointsAreDisabledByDefault
+--- PASS: TestSimulationEndpointsAreDisabledByDefault (0.05s)
+=== RUN   TestSimulationPreparationsUseRealMigrationAndSudoWithoutCommitting
+--- PASS: TestSimulationPreparationsUseRealMigrationAndSudoWithoutCommitting (0.12s)
+=== RUN   TestSimulationUploadedCodeMigrationUsesGenuineMetadata
+--- PASS: TestSimulationUploadedCodeMigrationUsesGenuineMetadata (0.31s)
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/app	21.046s
+testing: warning: no tests to run
+PASS
+ok  	gitlab.com/thorchain/thornode/v3/cmd/thornode	1.551s [no tests to run]
+=== RUN   TestSimulationNativeTraceSuccessAndCopyIsolation
+--- PASS: TestSimulationNativeTraceSuccessAndCopyIsolation (0.00s)
+=== RUN   TestSimulationNativeTracePreservesQueryErrorsAndPanics
+=== RUN   TestSimulationNativeTracePreservesQueryErrorsAndPanics/panic_false
+=== RUN   TestSimulationNativeTracePreservesQueryErrorsAndPanics/panic_true
+--- PASS: TestSimulationNativeTracePreservesQueryErrorsAndPanics (0.00s)
+    --- PASS: TestSimulationNativeTracePreservesQueryErrorsAndPanics/panic_false (0.00s)
+    --- PASS: TestSimulationNativeTracePreservesQueryErrorsAndPanics/panic_true (0.00s)
+=== RUN   TestSimulationNativeTraceRequiresBothPrivateContexts
+=== RUN   TestSimulationNativeTraceRequiresBothPrivateContexts/simulation_false_collector_false
+=== RUN   TestSimulationNativeTraceRequiresBothPrivateContexts/simulation_false_collector_true
+=== RUN   TestSimulationNativeTraceRequiresBothPrivateContexts/simulation_true_collector_false
+--- PASS: TestSimulationNativeTraceRequiresBothPrivateContexts (0.00s)
+    --- PASS: TestSimulationNativeTraceRequiresBothPrivateContexts/simulation_false_collector_false (0.00s)
+    --- PASS: TestSimulationNativeTraceRequiresBothPrivateContexts/simulation_false_collector_true (0.00s)
+    --- PASS: TestSimulationNativeTraceRequiresBothPrivateContexts/simulation_true_collector_false (0.00s)
+=== RUN   TestSimulationNativeTraceBoundsDiagnosticMemoryWithoutSkippingQueries
+--- PASS: TestSimulationNativeTraceBoundsDiagnosticMemoryWithoutSkippingQueries (0.00s)
+=== RUN   TestSimulationAddressOverridesAreImmutableAndScoped
+    buffer.go:279: store.go:215: <nil> DBG loadVersion ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="MemoryStoreKey{0x7a015d6b61b0, memory:capability}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b60f0, gov}" ver=0
+    buffer.go:279: store.go:72: <nil> INF Upgrading IAVL storage for faster queries + execution on live state. This may take a while commit=436F6D6D697449447B5B5D3A307D store_key="KVStoreKey{0x7a015d6b60f0, gov}" version=1
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6120, upgrade}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6150, capability}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b60a0, bank}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b60d0, distribution}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6130, evidence}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b60e0, slashing}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b60c0, mint}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6100, params}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6160, feegrant}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6090, acc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="TransientStoreKey{0x7a015d6b61a0, transient_params}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b60b0, staking}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6110, ibc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6170, authz}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6140, transfer}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d6b6180, wasm}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=100000000000stake from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x05:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x05:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{\x02:@ <nil>:- 8-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:\u0093@ <nil>:- 1-0 }#\n"
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=1000denom from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�YY\x18\bN\x16�#\r��*\a�\v|��#" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�YY\x18\bN\x16�#\r��*\a�\v|��#" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�YY\x18\bN\x16�#\r��*\a�\v|��#" node="Node{\x02:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�YY\x18\bN\x16�#\r��*\a�\v|��#" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�YY\x18\bN\x16�#\r��*\a�\v|��#" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�YY\x18\bN\x16�#\r��*\a�\v|��#denom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�YY\x18\bN\x16�#\r��*\a�\v|��#denom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�YY\x18\bN\x16�#\r��*\a�\v|��#denom" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�YY\x18\bN\x16�#\r��*\a�\v|��#denom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�YY\x18\bN\x16�#\r��*\a�\v|��#denom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+--- PASS: TestSimulationAddressOverridesAreImmutableAndScoped (0.17s)
+=== RUN   TestSimulationRejectsMissingDuplicateInvalidFiles
+    buffer.go:279: store.go:215: <nil> DBG loadVersion ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2350, bank}" ver=0
+    buffer.go:279: store.go:72: <nil> INF Upgrading IAVL storage for faster queries + execution on live state. This may take a while commit=436F6D6D697449447B5B5D3A307D store_key="KVStoreKey{0x7a015d5d2350, bank}" version=1
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="MemoryStoreKey{0x7a015d5d24c0, memory:capability}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2410, evidence}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2480, wasm}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2370, mint}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2450, feegrant}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d23c0, gov}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2400, upgrade}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2470, authz}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="TransientStoreKey{0x7a015d5d24a0, transient_params}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d23e0, ibc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2420, transfer}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2390, slashing}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2440, capability}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2340, acc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2380, distribution}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d2360, staking}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d5d23d0, params}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=100000000000stake from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x05:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x05:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{\x02:@ <nil>:- 8-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:\u0093@ <nil>:- 1-0 }#\n"
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=1000denom from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�3C�wB$\vњ*EQ�\n��\\ʚ" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�3C�wB$\vњ*EQ�\n��\\ʚ" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�3C�wB$\vњ*EQ�\n��\\ʚ" node="Node{\x02:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�3C�wB$\vњ*EQ�\n��\\ʚ" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�3C�wB$\vњ*EQ�\n��\\ʚ" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�3C�wB$\vњ*EQ�\n��\\ʚdenom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�3C�wB$\vњ*EQ�\n��\\ʚdenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�3C�wB$\vњ*EQ�\n��\\ʚdenom" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�3C�wB$\vњ*EQ�\n��\\ʚdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+--- PASS: TestSimulationRejectsMissingDuplicateInvalidFiles (0.12s)
+=== RUN   TestSimulationNestedQueriesRepliesAndDiscardedWrites
+    buffer.go:279: store.go:215: <nil> DBG loadVersion ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c370, feegrant}" ver=0
+    buffer.go:279: store.go:72: <nil> INF Upgrading IAVL storage for faster queries + execution on live state. This may take a while commit=436F6D6D697449447B5B5D3A307D store_key="KVStoreKey{0x7a015d59c370, feegrant}" version=1
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c310, params}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c390, wasm}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c2b0, bank}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c350, transfer}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c360, capability}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c340, evidence}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c2e0, distribution}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c320, ibc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c290, acc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c330, upgrade}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="TransientStoreKey{0x7a015d59c3b0, transient_params}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="MemoryStoreKey{0x7a015d59c3c0, memory:capability}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c2d0, mint}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c2c0, staking}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c300, gov}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c2f0, slashing}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015d59c380, authz}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=100000000000stake from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x05:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x05:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{\x02:@ <nil>:- 8-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:\u0093@ <nil>:- 1-0 }#\n"
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=1000denom from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14\x0e1�\x05��.$\x10�>0����\x1c ]�" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14\x0e1�\x05��.$\x10�>0����\x1c ]�" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14\x0e1�\x05��.$\x10�>0����\x1c ]�" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14\x0e1�\x05��.$\x10�>0����\x1c ]�" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14\x0e1�\x05��.$\x10�>0����\x1c ]�" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14\x0e1�\x05��.$\x10�>0����\x1c ]�denom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14\x0e1�\x05��.$\x10�>0����\x1c ]�denom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14\x0e1�\x05��.$\x10�>0����\x1c ]�denom" node="Node{\x00:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14\x0e1�\x05��.$\x10�>0����\x1c ]�denom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14\x0e1�\x05��.$\x10�>0����\x1c ]�denom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=1000denom from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 13-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 12-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 7-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14X��1T�����?�LQ����d�" node="Node{\x03:@ <nil>:- 13-5 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14X��1T�����?�LQ����d�" node="Node{\x02:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14X��1T�����?�LQ����d�" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14X��1T�����?�LQ����d�" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14X��1T�����?�LQ����d�" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14X��1T�����?�LQ����d�denom" node="Node{\x03:@ <nil>:- 12-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14X��1T�����?�LQ����d�denom" node="Node{\x02:@ <nil>:- 7-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14X��1T�����?�LQ����d�denom" node="Node{\x00:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14X��1T�����?�LQ����d�denom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14X��1T�����?�LQ����d�denom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+--- PASS: TestSimulationNestedQueriesRepliesAndDiscardedWrites (0.22s)
+=== RUN   TestSimulationMigrationSelectsAddressOverrideAndPreservesPermissions
+    buffer.go:279: store.go:215: <nil> DBG loadVersion ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693eb0, transfer}" ver=0
+    buffer.go:279: store.go:72: <nil> INF Upgrading IAVL storage for faster queries + execution on live state. This may take a while commit=436F6D6D697449447B5B5D3A307D store_key="KVStoreKey{0x7a015c693eb0, transfer}" version=1
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="TransientStoreKey{0x7a015c92e010, transient_params}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="MemoryStoreKey{0x7a015c92e020, memory:capability}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693ea0, evidence}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693dd0, bank}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693e10, mint}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693e20, distribution}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693e90, upgrade}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693ee0, authz}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693ef0, wasm}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693e70, params}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693e80, ibc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693de0, staking}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693e30, slashing}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693ed0, feegrant}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693e50, gov}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693ec0, capability}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015c693da0, acc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=100000000000stake from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x05:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x05:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{\x02:@ <nil>:- 8-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:\u0093@ <nil>:- 1-0 }#\n"
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=1000denom from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��\x1f�\x05�a\x03Z��gE�ޡ���a" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��\x1f�\x05�a\x03Z��gE�ޡ���a" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��\x1f�\x05�a\x03Z��gE�ޡ���a" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��\x1f�\x05�a\x03Z��gE�ޡ���a" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��\x1f�\x05�a\x03Z��gE�ޡ���a" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��\x1f�\x05�a\x03Z��gE�ޡ���adenom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��\x1f�\x05�a\x03Z��gE�ޡ���adenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��\x1f�\x05�a\x03Z��gE�ޡ���adenom" node="Node{\x00:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��\x1f�\x05�a\x03Z��gE�ޡ���adenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��\x1f�\x05�a\x03Z��gE�ޡ���adenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=1000denom from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 11-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x02:@ <nil>:- 8-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 10-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 7-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��<\x10���v�싔;a�ß��V" node="Node{\x02:@ <nil>:- 11-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��<\x10���v�싔;a�ß��V" node="Node{\x03:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��<\x10���v�싔;a�ß��V" node="Node{\x03:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��<\x10���v�싔;a�ß��V" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14��<\x10���v�싔;a�ß��V" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��<\x10���v�싔;a�ß��Vdenom" node="Node{\x02:@ <nil>:- 10-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��<\x10���v�싔;a�ß��Vdenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��<\x10���v�싔;a�ß��Vdenom" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��<\x10���v�싔;a�ß��Vdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14��<\x10���v�싔;a�ß��Vdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+--- PASS: TestSimulationMigrationSelectsAddressOverrideAndPreservesPermissions (0.10s)
+=== RUN   TestSimulationTraceRetainsGasAndRethrowsPanics
+    buffer.go:279: store.go:215: <nil> DBG loadVersion ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="TransientStoreKey{0x7a015dbfcab0, transient_params}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfc9a0, acc}" ver=0
+    buffer.go:279: store.go:72: <nil> INF Upgrading IAVL storage for faster queries + execution on live state. This may take a while commit=436F6D6D697449447B5B5D3A307D store_key="KVStoreKey{0x7a015dbfc9a0, acc}" version=1
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfc9f0, slashing}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca00, gov}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca10, params}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca70, feegrant}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca40, evidence}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca60, capability}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca90, wasm}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfc9e0, distribution}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfc9b0, bank}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfc9d0, mint}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfc9c0, staking}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca80, authz}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca30, upgrade}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca50, transfer}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="MemoryStoreKey{0x7a015dbfcac0, memory:capability}" ver=0
+    buffer.go:279: store.go:253: <nil> DBG loadVersion commitID hash= key="KVStoreKey{0x7a015dbfca20, ibc}" ver=0
+    buffer.go:279: store.go:86: <nil> DBG Finished loading IAVL tree
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=100000000000stake from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x05:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03stake\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x05:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgstake" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{\x02:@ <nil>:- 8-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="accountNumber\x00\x00\x00\x00\x00\x00\x00\x02" node="Node{a:\u0093@ <nil>:- 1-0 }#\n"
+    buffer.go:279: keeper.go:375: <nil> DBG minted coins from module account amount=1000denom from=mint module=x/bank
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�o\x17���O���Xyf�\x04}��sg" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�o\x17���O���Xyf�\x04}��sgdenom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�5�q�>��Q�1\t�\x0f��^��_" node="Node{\x03:@ <nil>:- 9-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�5�q�>��Q�1\t�\x0f��^��_" node="Node{\x02:@ <nil>:- 6-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�5�q�>��Q�1\t�\x0f��^��_" node="Node{\x02:@ <nil>:- 4-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�5�q�>��Q�1\t�\x0f��^��_" node="Node{\x03:@ <nil>:- 2-1 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x03denom\x00\x14�5�q�>��Q�1\t�\x0f��^��_" node="Node{\x03:@ <nil>:- 1-0 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�5�q�>��Q�1\t�\x0f��^��_denom" node="Node{\x03:@ <nil>:- 8-4 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�5�q�>��Q�1\t�\x0f��^��_denom" node="Node{\x02:@ <nil>:- 5-3 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�5�q�>��Q�1\t�\x0f��^��_denom" node="Node{\x02:@ <nil>:- 3-2 }#\n"
+    buffer.go:279: mutable_tree.go:363: <nil> DBG recursiveRemove key="\x02\x14�5�q�>��Q�1\t�\x0f��^��_denom" node="Node{\x02:1@ <nil>:- 1-0 }#\n"
+--- PASS: TestSimulationTraceRetainsGasAndRethrowsPanics (0.07s)
+PASS
+ok  	github.com/CosmWasm/wasmd/x/wasm/keeper	1.833s

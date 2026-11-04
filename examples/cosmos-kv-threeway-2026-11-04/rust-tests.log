@@ -1,0 +1,903 @@
+   Compiling proc-macro2 v1.0.95
+   Compiling unicode-ident v1.0.13
+   Compiling libc v0.2.183
+   Compiling version_check v0.9.5
+   Compiling serde v1.0.219
+   Compiling autocfg v1.3.0
+   Compiling typenum v1.17.0
+   Compiling crossbeam-utils v0.8.20
+   Compiling semver v1.0.23
+   Compiling syn v1.0.109
+   Compiling paste v1.0.15
+   Compiling generic-array v0.14.7
+   Compiling num-traits v0.2.19
+   Compiling rayon-core v1.12.1
+   Compiling ahash v0.8.11
+   Compiling rustc_version v0.4.1
+   Compiling crossbeam-epoch v0.9.18
+   Compiling quote v1.0.37
+   Compiling thiserror v1.0.63
+   Compiling crossbeam-deque v0.8.5
+   Compiling syn v2.0.101
+   Compiling curve25519-dalek v4.1.3
+   Compiling serde_json v1.0.128
+   Compiling schemars v0.8.22
+   Compiling getrandom v0.2.15
+   Compiling num-integer v0.1.46
+   Compiling cpufeatures v0.2.14
+   Compiling rand_core v0.6.4
+   Compiling unicode-xid v0.2.5
+   Compiling num-bigint v0.4.6
+   Compiling rmp v0.8.14
+   Compiling ff v0.13.0
+   Compiling rayon v1.10.0
+   Compiling anyhow v1.0.98
+   Compiling heapless v0.7.17
+   Compiling group v0.13.0
+   Compiling flex-error v0.4.4
+   Compiling thiserror v2.0.12
+   Compiling socket2 v0.6.3
+   Compiling mio v1.1.1
+   Compiling shlex v1.3.0
+   Compiling find-msvc-tools v0.1.9
+   Compiling rustversion v1.0.22
+   Compiling httparse v1.10.1
+   Compiling indexmap v1.9.3
+   Compiling cc v1.2.57
+   Compiling socket2 v0.5.10
+   Compiling rustls v0.22.4
+   Compiling rustix v1.0.5
+   Compiling getrandom v0.3.2
+   Compiling errno v0.3.11
+   Compiling wait-timeout v0.2.1
+   Compiling rand_xorshift v0.3.0
+   Compiling serde_derive_internals v0.29.1
+   Compiling axum-core v0.3.4
+   Compiling axum v0.6.20
+   Compiling ring v0.17.14
+   Compiling ark-serialize-derive v0.4.2
+   Compiling ark-ff-macros v0.4.2
+   Compiling derivative v2.2.0
+   Compiling ark-ff-asm v0.4.2
+   Compiling tempfile v3.19.1
+   Compiling zeroize_derive v1.4.2
+   Compiling serde_derive v1.0.219
+   Compiling zerocopy-derive v0.7.35
+   Compiling thiserror-impl v1.0.63
+   Compiling schemars_derive v0.8.22
+   Compiling derive_more-impl v1.0.0
+   Compiling cosmwasm-derive v2.2.2
+   Compiling cosmwasm-schema-derive v2.2.2
+   Compiling zeroize v1.8.1
+   Compiling prost-derive v0.13.5
+   Compiling zerocopy v0.7.35
+   Compiling der v0.7.9
+   Compiling crypto-common v0.1.6
+   Compiling block-buffer v0.10.4
+   Compiling crypto-bigint v0.5.5
+   Compiling digest v0.10.7
+   Compiling subtle-encoding v0.5.1
+   Compiling ppv-lite86 v0.2.20
+   Compiling signature v2.2.0
+   Compiling hmac v0.12.1
+   Compiling sec1 v0.7.3
+   Compiling sha2 v0.10.8
+   Compiling rfc6979 v0.4.0
+   Compiling rand_chacha v0.3.1
+   Compiling hashbrown v0.13.2
+   Compiling hashbrown v0.14.5
+   Compiling ed25519 v2.2.3
+   Compiling derive_more v1.0.0
+   Compiling thiserror-impl v2.0.12
+   Compiling rand v0.8.5
+   Compiling tokio-macros v2.6.1
+   Compiling rustls-pki-types v1.14.0
+   Compiling elliptic-curve v0.13.8
+   Compiling tracing-attributes v0.1.31
+   Compiling ark-std v0.4.0
+   Compiling ecdsa v0.16.9
+   Compiling primeorder v0.13.6
+   Compiling ed25519-zebra v4.0.3
+   Compiling pin-project-internal v1.1.11
+   Compiling ark-serialize v0.4.2
+   Compiling p256 v0.13.2
+   Compiling k256 v0.13.3
+   Compiling async-trait v0.1.89
+   Compiling webpki-roots v1.0.6
+   Compiling ark-ff v0.4.2
+   Compiling async-stream-impl v0.3.6
+   Compiling webpki-roots v0.26.11
+   Compiling rustls-webpki v0.102.8
+   Compiling tracing v0.1.44
+   Compiling rustls-pemfile v2.2.0
+   Compiling pin-project v1.1.11
+   Compiling rusty-fork v0.3.0
+   Compiling async-stream v0.3.6
+   Compiling proptest v1.6.0
+   Compiling bytes v1.7.1
+   Compiling serde-json-wasm v1.0.1
+   Compiling rmp-serde v1.3.0
+   Compiling serde_bytes v0.11.15
+   Compiling prost v0.13.5
+   Compiling tokio v1.50.0
+   Compiling http v0.2.12
+   Compiling prost v0.12.6
+   Compiling postcard v1.1.1
+   Compiling http-body v0.4.6
+   Compiling tendermint-proto v0.40.1
+   Compiling cosmwasm-schema v2.2.2
+   Compiling tokio-util v0.7.18
+   Compiling tokio-io-timeout v1.2.1
+   Compiling tokio-rustls v0.25.0
+   Compiling tokio-stream v0.1.18
+   Compiling ark-poly v0.4.2
+   Compiling h2 v0.3.27
+   Compiling tower v0.4.13
+   Compiling ark-ec v0.4.2
+   Compiling ark-bls12-381 v0.4.0
+   Compiling hyper v0.14.32
+   Compiling cosmwasm-crypto v2.2.2
+   Compiling cosmwasm-std v2.2.2
+   Compiling hyper-timeout v0.4.1
+   Compiling cosmos-sdk-proto v0.26.1
+   Compiling cw-storage-plus v2.0.0
+   Compiling cw-utils v2.0.0
+   Compiling rujira-cosmos-kv v0.1.0 (/local/dev/rujira/rujira/packages/rujira-cosmos-kv)
+   Compiling tonic v0.11.0
+   Compiling cw2 v2.0.0
+   Compiling cw-multi-test v2.4.0
+   Compiling rujira-account v0.0.0 (/local/dev/rujira/rujira/contracts/rujira-account)
+   Compiling rujira-rs v0.0.2 (/local/dev/rujira/rujira/packages/rujira-rs)
+   Compiling rujira-rs-testing v0.1.0 (/local/dev/rujira/rujira/packages/rujira-rs-testing)
+   Compiling rujira-thorchain-arb v0.1.0 (/local/dev/rujira/rujira/contracts/rujira-thorchain-arb)
+   Compiling rujira-ghost-mint v1.0.0 (/local/dev/rujira/rujira/contracts/rujira-ghost-mint)
+   Compiling rujira-ghost-credit v1.0.4 (/local/dev/rujira/rujira/contracts/rujira-ghost-credit)
+   Compiling rujira-revenue v2.0.1 (/local/dev/rujira/rujira/contracts/rujira-revenue)
+   Compiling rujira-demo v0.0.0 (/local/dev/rujira/rujira/contracts/rujira-demo)
+   Compiling rujira-brune v3.2.0 (/local/dev/rujira/rujira/contracts/rujira-brune)
+   Compiling rujira-template v0.0.0 (/local/dev/rujira/rujira/contracts/rujira-template)
+   Compiling rujira-merge v1.0.4 (/local/dev/rujira/rujira/contracts/rujira-merge)
+   Compiling rujira-ghost-vault v1.1.2 (/local/dev/rujira/rujira/contracts/rujira-ghost-vault)
+   Compiling rujira-fin v2.2.2 (/local/dev/rujira/rujira/contracts/rujira-fin)
+   Compiling rujira-staking v2.1.0 (/local/dev/rujira/rujira/contracts/rujira-staking)
+   Compiling rujira-thorchain-swap v1.4.0 (/local/dev/rujira/rujira/contracts/rujira-thorchain-swap)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 33.85s
+     Running unittests src/lib.rs (target/debug/deps/rujira_account-f8668345adbbd5fc)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_arb_kernel-4c9a787928071529)
+
+running 8 tests
+test tests::fact_spans_cover_every_supported_pool_once_including_empty_tails ... ok
+test tests::facts_need_every_chunk_in_order_at_one_height ... ok
+test tests::next_block_releases_route_authority_but_not_at_an_older_height ... ok
+test tests::failed_claim_does_not_consume_unclaimed_route_legs ... ok
+test tests::full_width_inventory_does_not_overflow ... ok
+test tests::payouts_and_withdrawals_preserve_native_input_backing ... ok
+test tests::restored_fact_progress_is_bounded ... ok
+test tests::two_hop_routes_conflict_on_either_pool ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_brune-3e98b02d360e93a7)
+
+running 51 tests
+test config::tests::validation_target_utilization_bounds ... ok
+test config::tests::validation_min_node_fee_bounds ... ok
+test config::tests::validation_mint_cap_bounds ... ok
+test config::tests::validation_ok ... ok
+test config::tests::validation_revenue_smear_bounds ... ok
+test config::tests::validation_nodes_cache_ttl_bounds ... ok
+test config::tests::validation_range_bounds ... ok
+test config::tests::validation_quarantine_bounds ... ok
+test config::tests::validation_max_effective_bond_bounds ... ok
+test nodes::tests::bonded_capacity_weight_and_list ... ok
+test nodes::tests::churning_out_sums_leaving_bonds ... ok
+test nodes::tests::churn_out_candidate_respects_thresholds ... ok
+test nodes::tests::add_node_and_nodes_response ... ok
+test nodes::tests::allocate_bond_skips_fully_bonded_nodes ... ok
+test nodes::tests::from_response_builds_node ... ok
+test nodes::tests::allocate_bond_emits_messages ... ok
+test contract::tests::instantiation ... ok
+test contract::tests::sudo_whitelists_node ... ok
+test nodes::tests::from_response_capacity_zero_when_node_saturated ... ok
+test nodes::tests::from_response_caps_capacity_by_max_effective_bond ... ok
+test nodes::tests::from_response_requires_provider ... ok
+test nodes::tests::from_response_ready_status_is_not_counted_as_bondable_capacity ... ok
+test nodes::tests::from_response_keeps_current_status_separate_from_preflight ... ok
+test nodes::tests::request_bond_returns_empty_when_no_candidate ... ok
+test nodes::tests::from_response_standby_capacity_requires_ready_or_min_bond_only_preflight ... ok
+test nodes::tests::request_bond_selects_churn_out_candidate ... ok
+test nodes::tests::sort_nodes_orders_by_overbond ... ok
+test nodes::tests::unbond_failed_preflight_releases_stranded_standby_bond ... ok
+test nodes::tests::unbond_ignores_non_unbond_statuses ... ok
+test nodes::tests::weight_uses_max_of_min_fee_and_node_fee ... ok
+test range::tests::quote_return_stops_at_total_range_liquidity ... ok
+test range::tests::quote_steps_walk_down_the_range ... ok
+test revenue::tests::allocate_accumulates_fee_rate ... ok
+test revenue::tests::allocate_ignores_zero_amount_or_zero_smear ... ok
+test revenue::tests::allocate_increases_pending_and_fee_rate_time ... ok
+test revenue::tests::distribute_pays_full_when_elapsed_matches_pending ... ok
+test revenue::tests::distribute_caps_to_pending ... ok
+test revenue::tests::distribute_partial_keeps_fee_rate ... ok
+test range::tests::quote_return_matches_full_and_partial_step_fills ... ok
+test revenue::tests::distribute_zero_elapsed_sends_zero ... ok
+test state::tests::nodes_cache_persists_until_ttl ... ok
+test state::tests::allocate_quarantines_non_min_bond_preflight_failures ... ok
+test tests::e2e::unreachable_26143775 ... ignored, requires live gRPC network access
+test state::tests::quarantined_node_has_no_capacity_until_expiry ... ok
+test state::tests::repeated_cold_quote_loads_each_node_once ... ok
+test state::tests::refresh_nodes_execute_persists_cache_until_ttl ... ok
+test state::tests::leave_excludes_redeemed_payout_from_revenue ... ok
+test tests::e2e::brune_fin_staking_e2e ... ok
+test nodes::tests::allocate_bond_allocates_floor_amount ... ok
+test tests::e2e::oob_memory_26086832 ... ok
+test state::tests::allocate_preserves_minted_bonded_liquid_invariant ... ok
+
+test result: ok. 50 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-867611b4558b299c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_cosmos_kv-69eefba265c94a84)
+
+running 2 tests
+test tests::protobuf_corruption_is_not_missing_state ... ok
+test tests::point_reads_preserve_missing_empty_and_query_errors ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_demo-779e5bee5e63e5ab)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-305e08a788182797)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_fin-16560e5c7c3e7893)
+
+running 148 tests
+test arb_lot::testing::protocol_range_fees_in_base_units_use_the_shared_reference_price ... ok
+test arb_lot::testing::protocol_range_fees_change_scores_without_changing_arb_profit_or_lp_claims ... ok
+test contract::tests::failed_market_maker_commit_does_not_block_execution ... ok
+test arb_lot::testing::stalled_zero_slices_exhaust_the_probe_budget_without_mutating_storage_or_prototypes ... ok
+test arb_lot::testing::cached_ranges_preserve_native_index_ties_and_exclude_empty_reserve_sentinels ... ok
+test contract::tests::instantiation ... ok
+test contract::tests::test_limit_order_and_oracle_order_same_price_different_direction ... ok
+test contract::tests::query_book ... ok
+test contract::tests::test_first_partial_then_full ... ok
+test contract::tests::update_config ... ok
+test market_maker::context::test::test_compile_overflow_small_amounts ... ok
+test contract::tests::swap ... ok
+test market_maker::tests::test_market_maker_commit_fallback_for_unused_maker_only ... ok
+test market_maker::tests::test_market_maker_commit_fallback_without_swap ... ok
+test market_maker::tests::test_market_maker_commit_no_fee ... ok
+test market_maker::tests::test_market_market_item_swap ... ok
+test contract::tests::test_only_full_distribution ... ok
+test market_maker::tests::test_iterator ... ok
+test market_makers::tests::conflicting_duplicate_flags_and_invalid_addresses_leave_configuration_unchanged ... ok
+test market_makers::tests::legacy_store_addresses_remain_user_liquidity_without_arb_permission ... ok
+test market_makers::tests::pre_user_arb_selects_only_flagged_makers_and_their_commits ... ok
+test order_pool::order::tests::query_all_orders_empty ... ok
+test order_pool::order::tests::query_order ... ok
+test mock::tests::test_fin_setup ... ok
+test order_pool::order::tests::query_all_orders ... ok
+test order_pool::order::tests::query_orders_by_owner ... ok
+test order_pool::order::tests::query_orders_by_owner_cursor_pagination ... ok
+test order_pool::order_manager::tests::test_multiple_orders ... ok
+test order_pool::order_manager::tests::test_out_of_funds ... ok
+test order_pool::order_manager::tests::test_tick_validation ... ok
+test order_pool::order_manager::tests::test_simple_success ... ok
+test order_pool::pool_key::tests::pool_key ... ok
+test order_pool::tests::oracle_pool_load_requires_oracle_price ... ok
+test order_pool::tests::pool_bid_pool_replacement ... ok
+test order_pool::tests::pools_map ... ok
+test order_pool::tests::side_iter_omits_oracle_pools_without_price ... ok
+test ranges::context::tests::protocol_fee_accessor_matches_actual_rounded_payout_and_excludes_fractional_dust ... ok
+test order_pool::tests::side_iter ... ok
+test ranges::iter::tests::filter_builds_curve_handles_only_for_eligible_ranges ... ok
+test ranges::tests::arb_probe_rollback_gap ... ok
+test order_pool::order_manager::tests::test_moving_orders ... ok
+test ranges::tests::arb_range_consumed_at_most_one_side ... ok
+test ranges::tests::arb_two_sided_range_conserves_denom_split ... ok
+test ranges::tests::cl_pricing ... ok
+test ranges::tests::multiindex_moves_zero_liquidity_ranges ... ok
+test ranges::tests::range_offer_commit_changes ... ok
+test ranges::tests::range_offer_iter_commit_changes ... ok
+test arb_lot::testing::order_pool_raw_reads_are_bounded_even_without_an_oracle ... ok
+test market_maker::context::test::compile_never_panics_two_entries ... ok
+test ranges::tests::range_offer_iter_dual ... ok
+test market_maker::context::test::compile_never_panics_many_entries ... ok
+test ranges::tests::range_offer_iter_terminates ... ok
+test ranges::tests::range_offer_iter_sparse ... ok
+test ranges::tests::range_offer_iter_simple ... ok
+test ranges::tests::range_offer_swap_overfill ... ok
+test ranges::tests::range_offer_swap_overfill_base ... ok
+test ranges::tests::range_offer_swap_partial_fill_base ... ok
+test ranges::tests::range_offer_swap_partial_fill ... ok
+test ranges::tests::range_offer_swap_rounds_input_up_for_small_fill ... ok
+test ranges::tests::range_swap_allocates_fees ... ok
+test ranges::tests::range_offer_swap_rounds_input_up_to_prevent_self_arb ... ok
+test ranges::tests::range_withdraw ... ok
+test ranges::tests::range_withdraw_zeroes_subatomic ... ok
+test ranges::tests::rejected_limit_tier_does_not_mutate_accepted_range_state ... ok
+test ranges::tests::scl_deposit_tracks_base_quote ... ok
+test ranges::tests::scl_multiple_ranges_aggregate ... ok
+test ranges::tests::scl_price_stays_in_bounds ... ok
+test ranges::tests::scl_skew_changes_distribution ... ok
+test ranges::tests::scl_swap_updates_reserves_and_price ... ok
+test ranges::tests::scl_swap_via_iterator ... ok
+test ranges::tests::scl_withdraw_preserves_price_ratio ... ok
+test ranges::tests::scl_withdraw_returns_correct_amounts ... ok
+test ranges::tests::scl_zero_skew_matches_cl ... ok
+test ranges::tests::single_swap_equals_n_tier_swaps ... ok
+test ranges::tests::no_over_bidding_per_range_both_sides ... ok
+test arb_lot::testing::range_read_limits_apply_before_filtering_and_capacity_uses_only_selected_rows ... ok
+test ranges::tests::skew_distribution_stays_valid ... ok
+test ranges::tests::test_range_commit_fee ... ok
+test scheduling::tests::delivery_callback_self_sender_cannot_schedule_and_endblock_needs_one_use_recurrence ... ok
+test scheduling::tests::preparation_reply_parses_native_and_legacy_execute_responses_and_preserves_metadata ... ok
+test scheduling::tests::public_cannot_supply_prepared_context_before_any_configuration_query ... ok
+test settlement::tests::callback_requires_exact_provider_funds_phase_and_height_and_is_single_use ... ok
+test scheduling::tests::public_and_recurring_requests_share_the_native_target_key_and_cleanup_is_bounded ... ok
+test settlement::tests::pending_settlement_blocks_reentrant_economic_calls_but_preserves_public_arb_scheduling ... ok
+test ranges::tests::range_swap_invariants ... ok
+test testing::arb_lots::bounded_search_compares_sizes_and_retains_only_the_refined_winner ... ok
+test testing::arb_lots::accepted_range_lot_receives_inventory_before_paying_range_fees ... ok
+test testing::arb_lots::both_objectives_include_protocol_range_fees_and_pay_them_exactly_once ... ok
+test testing::arb_lots::capacity_preserves_range_min_boundaries_fractional_carry_and_fee_exclusion ... ok
+test testing::arb_lots::capacity_excludes_filled_order_claims_and_bank_donations ... ok
+test testing::arb_lots::dedicated_provider_is_invisible_to_user_book_simulation_and_swaps ... ok
+test testing::arb_lots::continued_quotes_forward_context_unchanged_but_commit_only_the_exact_plan ... ok
+test testing::arb_lots::endblock_excludes_pre_user_maker_hooks_even_when_enabled ... ok
+test testing::arb_lots::exact_lot_accumulates_multiple_tiers_and_pays_surplus_before_completion ... ok
+test ranges::tests::single_swap_equals_n_tier_swaps_prop ... ok
+test testing::arb_lots::final_registration_capacity_failure_rolls_back_all_preparation_jobs ... ok
+test testing::arb_lots::inconsistent_native_economic_metadata_reverts_every_speculative_fill ... ok
+test testing::arb_lots::fin_only_objective_skips_a_lot_whose_entire_income_stays_with_provider ... ok
+test testing::arb_lots::execution_or_completion_rejection_rolls_back_the_whole_fin_call ... ok
+test testing::arb_lots::missing_fact_chunk_prevents_later_fin_execution_without_partial_fill ... ok
+test testing::arb_lots::insufficient_coverage_skips_entire_lot_without_consuming_a_partial_tier ... ok
+test testing::arb_lots::no_lot_skips_provider_writes_and_recurrence_keeps_interval_and_objective ... ok
+test testing::arb_lots::no_quote_endblock_keeps_internal_crosses_for_the_next_user_prelude ... ok
+test testing::arb_lots::omitted_settlement_callback_rolls_back_even_if_provider_sends_the_ask ... ok
+test testing::arb_lots::prepared_fact_jobs_precede_fin_atomically_and_both_quote_queries_keep_the_id ... ok
+test testing::arb_lots::pre_user_maker_funding_settles_before_a_later_endblock_exact_lot ... ok
+test testing::arb_lots::public_caller_objective_changes_the_scheduled_lot_without_persisting_config ... ok
+test testing::arb_lots::quote_continuation_cannot_override_execution_rejection ... ok
+test testing::arb_lots::selection_counts_provider_fees_and_retained_reserve_in_total_surplus ... ok
+test testing::arb_lots::rejected_candidate_does_not_leak_speculative_range_mutations ... ok
+test testing::arb_lots::smaller_scale_fallback_can_find_a_lot_when_all_coarse_sizes_fail ... ok
+test testing::arb_lots::standard_scheduler_provider_is_rejected_before_any_quote_or_fill ... ok
+test testing::exports::tests::height_25952787_stall ... ignored, requires live gRPC network access
+test testing::arb_lots::stronger_opposite_direction_beats_first_feasible_direction ... ok
+test testing::arb_lots::settlement_callback_preserves_objective_and_recurring_schedule_atomically ... ok
+test testing::ranges::test_composite_range_lifecycle ... ok
+test testing::ranges::test_range_negative_skew ... ok
+test testing::ranges::test_range_positive_skew ... ok
+test testing::scheduling::failed_direct_swap_keeps_book_and_balances_unchanged ... ok
+test testing::scheduling::failed_registration_rolls_back_recurring_configuration ... ok
+test testing::scheduling::legacy_config_defaults_to_internal_only_arbitrage ... ok
+test testing::scheduling::provider_roles_block_user_access_and_generic_exact_lot_commits ... ok
+test testing::scheduling::public_arb_only_schedules_and_scheduler_executes_in_same_block ... ok
+test testing::scheduling::public_objective_roundtrips_to_execution_and_its_enabled_recurrence ... ok
+test testing::scheduling::public_requests_coalesce_across_callers_and_objectives_and_expire_without_execution ... ok
+test testing::scheduling::public_scheduling_does_not_load_liquidity_and_rejects_funds_or_continuations ... ok
+test testing::scheduling::recurring_schedule_is_scheduler_owned_and_stops_after_end_schedule ... ok
+test testing::scheduling::scheduler_excludes_ordinary_makers_even_when_pre_user_arbitrage_is_enabled ... ok
+test testing::scheduling::unmarked_makers_preserve_direct_user_callbacks_and_unused_funds ... ok
+test arb_lot::testing::thousands_of_empty_positions_add_no_book_reads_and_keep_deposits_and_fees ... ok
+test testing::user_arbitrage::failed_maker_or_reentrant_user_call_rolls_back_prelude_original_funds_and_book ... ok
+test testing::user_arbitrage::honest_maker_preserves_new_deposit_and_self_recipient_fees_have_zero_bank_effect ... ok
+test testing::user_arbitrage::maker_success_without_payment_cannot_consume_a_deposit_parked_in_a_new_order ... ok
+test testing::user_arbitrage::pre_user_maker_settles_before_original_swap_order_and_range_with_original_funds ... ok
+test testing::user_arbitrage::unmarked_maker_remains_user_liquidity_without_pre_user_arbitrage ... ok
+test user_arbitrage::tests::continuation_uses_stored_sender_and_funds_and_locks_until_the_whole_subtree_finishes ... ok
+test user_arbitrage::tests::expected_bank_floors_handle_zero_net_maker_legs_and_self_payments_without_overflow ... ok
+test user_arbitrage::tests::forged_continuation_fails_before_reading_configuration ... ok
+test user_arbitrage::tests::no_compiled_maker_leg_needs_no_bank_query ... ok
+test ranges::tests::scl_slices_never_exceed_reserves ... ok
+test arb_lot::testing::later_candidates_cannot_change_prior_context_or_prototypes_on_either_side ... ok
+test ranges::tests::scl_range_offer_iter_invariants ... ok
+test arb_lot::testing::immutable_book_matches_storage_trades_rounding_events_and_committed_state ... ok
+test ranges::tests::range_offer_iter_invariants ... ok
+test testing::arb_lots::capacity_bounds_sliced_mixed_liquidity_without_expanding_range_prices ... ok
+test testing::exports::tests::height_27395277_btc_usdc_simulation ... ok
+test testing::exports::tests::height_27475885_btc_usdc_arb_dust_is_bounded ... ok
+test testing::solvency_prop::e2e_solvency ... ok
+
+test result: ok. 147 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 10.95s
+
+     Running unittests src/bin/range_offer_microbench.rs (target/debug/deps/range_offer_microbench-2646cc88bb97b395)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-2ae60f41ed95ba92)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_ghost_credit-e016614151db6251)
+
+running 1 test
+test config::tests::validation ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-a9070029f04b4ede)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_ghost_mint-cc00d75eee009fc0)
+
+running 3 tests
+test config::tests::validation ... ok
+test state::tests::test_distribute_interest_mint_path ... ok
+test state::tests::test_distribute_interest_no_mint_path ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-3e8c07eda5c7dc23)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_ghost_vault-fb8e2cae8a1a016c)
+
+running 7 tests
+test config::tests::validation ... ok
+test state::tests::repay_does_not_burn_more_than_actor_shares ... ok
+test state::tests::test_distribute_interest_mint_path ... ok
+test state::tests::test_distribute_interest_no_mint_path ... ok
+test mock::tests::test_ghost_vault_setup ... ok
+test contract::tests::lifecycle ... ok
+test contract::tests::query_error_26047981 ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-f16305d14a474f4d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_merge-1809a38faacbc6c4)
+
+running 6 tests
+test config::tests::validation ... ok
+test state::tests::test_deposit_pre_decay ... ok
+test state::tests::test_allocation_after_withdrawal ... ok
+test state::tests::test_decaying_deposits ... ok
+test contract::tests::instantiation ... ok
+test contract::tests::executions ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-385d094be2d3021b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_revenue-db18515b694cc8fc)
+
+running 6 tests
+test contract::tests::instantiation ... ok
+test contract::tests::authorization ... ok
+test contract::tests::distribution_clamps_to_elapsed_limit ... ok
+test contract::tests::distribution_continues_when_action_errors ... ok
+test contract::tests::distribution_without_clamp_when_under_limit ... ok
+test contract::tests::cranking ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-1e50991ad0404511)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_rs-d7eac7172cd242e9)
+
+running 69 tests
+test asset::tests::memo ... ok
+test asset::tests::bridge ... ok
+test asset::tests::l1 ... ok
+test asset::tests::secured_denom ... ok
+test account_pool::tests::test_lifecycle ... ok
+test bid_pool::pool::tests::test_resizing_increase_full ... ok
+test bid_pool::pool::tests::test_full_after_partials_claims_integer_offer_only ... ok
+test bid_pool::pool::tests::test_resizing_decrease ... ok
+test bid_pool::pool::tests::test_resizing_increase_partial ... ok
+test decimal_dyn::tests::multiplication_promotes_on_compact_overflow ... ok
+test decimal_dyn::tests::multiplication_stays_compact_when_possible ... ok
+test bid_pool::pool::tests::test_distribution ... ok
+test decimal_dyn::tests::try_into_decimal_checks_full_values ... ok
+test coin::tests::encoding ... ok
+test decimal_scaled::tests::add ... ok
+test decimal_scaled::tests::decompose ... ok
+test decimal_scaled::tests::div ... ok
+test decimal_scaled::tests::extreme_values ... ok
+test decimal_scaled::tests::fraction ... ok
+test decimal_scaled::tests::handle_overflow ... ok
+test decimal_scaled::tests::from ... ok
+test decimal_scaled::tests::multiplication ... ok
+test decimal_scaled::tests::sub ... ok
+test decimal_scaled::tests::to_uint_floor ... ok
+test decimal_scaled::tests::truncate ... ok
+test exchange::arb::tests::test_arber_advances_base_after_zero_second_leg ... ok
+test exchange::arb::tests::test_arber_keeps_quote_after_zero_first_leg_on_small_base ... ok
+test exchange::swap::tests::vec_swappable_capacity_cap_same_price ... ok
+test exchange::arb::tests::test_arber_skips_zero_value_items ... ok
+test exchange::arb::tests::test_arber_zero_profit_terminates ... ok
+test exchange::arb::tests::test_arber ... ok
+test exchange::swap::tests::vec_swappable_proportional_weighted_same_price ... ok
+test exchange::swap::tests::vec_swappable_proportional_even_split_same_price ... ok
+test exchange::swap::tests::vec_swappable_rounding_behaviour_same_price ... ok
+test exchange::swap::tests::vec_swappable_zero_liquidity_is_ignored_same_price ... ok
+test exchange::swap::tests::vec_swappable_three_pools_clean_division_same_price ... ok
+test exchange::arb::tests::test_aribtrage ... ok
+test exchange::swapper::tests::test_swap_stops_after_terminal_zero_fill ... ok
+test exchange::swapper::tests::test_swap_execution ... ok
+test exchange::swapper::tests::test_swap_skips_zero_fill_tier ... ok
+test interfaces::fin::market_maker::config_tests::old_addresses_and_unmarked_objects_never_implicitly_enable_arb ... ok
+test interfaces::fin::tick::tests::decimal ... ok
+test interfaces::ghost::credit::interface::test::validate_self_reference ... ok
+test interfaces::ghost::credit::interface::test::validate_transitive_reference ... ok
+test exchange::swapper::tests::test_swap_variants ... ok
+test interfaces::ghost::interest::test::interest_curves ... ok
+test interfaces::ghost::credit::interface::test::validate_transitive_validation ... ok
+test interfaces::thorchain_arb::tests::quote_continuations_are_optional_on_legacy_wire_messages ... ok
+test msg::deposit::tests::encoding ... ok
+test msg::secured_asset::tests::encoding ... ok
+test native_balance_plus::test::test_native_balance_plus ... ok
+test query::oracle_price::tests::price_parsing ... ok
+test msg::swap::tests::encoding ... ok
+test share_pool::tests::inflation_protection ... ok
+test share_pool::tests::lifecycle ... ok
+test share_pool::tests::overflow ... ok
+test signed_decimal256::tests::test_basic_arithmetic ... ok
+test signed_decimal256::tests::test_division ... ok
+test signed_decimal256::tests::test_from_signed_decimal ... ok
+test signed_decimal256::tests::test_multiplication_signs ... ok
+test signed_decimal256::tests::test_negation ... ok
+test signed_decimal256::tests::test_to_decimal ... ok
+test signed_decimal256::tests::test_zero_operations ... ok
+test utils::tests::module_address_scheduler_thor_prefix ... ok
+test bid_pool::pool::tests::test_scaling ... ok
+test share_pool::tests::replicate_inflation_attack ... ok
+test share_pool::tests::mint_zero_share_error ... ok
+test account_pool::tests::test_long_run ... ok
+test merge_n_by_iter::test::test_ordering_is_correct ... ok
+
+test result: ok. 69 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.50s
+
+     Running tests/swap_queue_wire.rs (target/debug/deps/swap_queue_wire-9c8aab9dde84679e)
+
+running 3 tests
+test unknown_queue_version_remains_detectable ... ok
+test legacy_payload_does_not_invent_advanced_state ... ok
+test decodes_native_queue_progress_and_tiebreak_index ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_rs_testing-00a7567c536bce97)
+
+running 2 tests
+test thorchain::tests::query_live_swap_quote ... ignored, requires live gRPC network access
+test mock::tests::query_pool ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_staking-3aaa365f52c8d1be)
+
+running 8 tests
+test config::tests::validation ... ok
+test state::tests::test_distribution ... ok
+test contract::tests::set_fee ... ok
+test contract::tests::lifecycle_without_fee ... ok
+test contract::tests::lifecycle_with_10_percent_fee ... ok
+test contract::tests::swap_sends_back_funds ... ok
+test contract::tests::lifecycle_with_5_percent_fee ... ok
+test contract::tests::callback_ignores_same_tx_revenue_send ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-8c699d3b182356cb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_template-bc23419572be8d92)
+
+running 2 tests
+test config::tests::validation ... ok
+test contract::tests::instantiation ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-7795d6fd1978d6b2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_thorchain_arb-52f0f29e725750df)
+
+running 117 tests
+test math::tests::clp_floor_and_decimal_rounding ... ok
+test math::tests::execution_drains_liquidity_fee_in_rune_after_pool_update ... ok
+test math::tests::half_up_share_and_ceil_price ... ok
+test math::tests::pinned_thornode_get_swap_calc_vectors ... ok
+test math::tests::wide_products_and_round_even ... ok
+test native_queue::tests::interval_zero_is_rapid_and_either_double_swap_leg_can_block_repetition ... ok
+test contract::migration_tests::arb_upgrade_refuses_an_in_progress_admission_without_mutating_it ... ok
+test bounded_queue::tests::native_trade_ticker_fee_vectors_preserve_anchor_equality ... ok
+test contract::migration_tests::wrong_predecessors_and_wrong_migration_messages_cannot_reinitialize_state ... ok
+test contract::tests::parameter_updates_cannot_interrupt_an_active_admission ... ok
+test contract::migration_tests::migration_wire_preserves_legacy_config_and_requires_a_truly_empty_arb_message ... ok
+test native_queue::tests::market_attempts_and_limit_successes_have_distinct_completion_rules ... ok
+test native_queue::tests::progress_retains_deployed_intermediate_rune_wire_field ... ok
+test native_queue::tests::remainder_tracks_successes_and_remaining_target_uses_half_up ... ok
+test contract::migration_tests::arb_upgrade_preserves_all_durable_state_and_nonce_while_discarding_old_caches ... ok
+test planner::tests::native_budget_matches_pinned_queue_algorithm ... ok
+test planner::tests::causal_footprint_includes_transitive_counterflow_legs ... ok
+test planner::tests::budget_must_cover_complete_queue_and_ties_use_full_identity ... ok
+test planner::tests::hypothetical_rune_deposit_is_credited_once_before_admission ... ok
+test planner::tests::a_required_native_prefix_fits_without_clearing_the_uncommitted_tail ... ok
+test contract::migration_tests::swap_conversion_requires_drained_debt_queue_and_settlement ... ok
+test planner::tests::native_bank_must_fund_fees_and_local_rune_settlement ... ok
+test planner::tests::native_token_inputs_are_deposited_and_outputs_use_asgard_inventory ... ok
+test planner::tests::native_token_candidate_funds_asgard_and_spends_the_attached_offer ... ok
+test planner::tests::prepared_queue_is_rebuilt_after_snapshot_changes ... ok
+test planner::tests::priority_floor_differs_from_address_bound_execution_floor ... ok
+test planner::tests::release_ragnarok_guard_checks_thor_gas_asset_for_secured_only_pairs ... ok
+test planner::tests::projection_scores_initial_pools_then_drains_fees_between_opposing_swaps ... ok
+test planner::tests::unsupported_or_failed_native_effects_reject_entire_projection ... ok
+test planner::tests::projection_updates_both_legs_and_accounts_for_secured_payouts ... ok
+test planner::tests::prepared_queue_preserves_duplicate_and_required_prefix_rejection ... ok
+test prepared::testing::account_fin_and_actor_fee_recipients_are_pool_neutral_and_config_bound_again_at_use ... ok
+test prepared::testing::clearing_prepared_caches_preserves_the_monotonic_nonce ... ok
+test native_queue::tests::retained_live_rows_match_deployed_native_next_size_and_completion ... ok
+test prepared::testing::completing_trade_stream_is_scored_once_and_sealed_quote_never_weakens_receipt_backing ... ok
+test prepared::testing::certified_pool_mode_still_reads_current_backing_halts_and_bank_resources ... ok
+test prepared::testing::collection_is_bounded_complete_same_height_and_replay_safe ... ok
+test prepared::testing::disabled_preparation_is_compatible_and_never_appends_fact_jobs ... ok
+test prepared::testing::base_queue_hash_accepts_exactly_one_new_receipt_and_rejects_foreign_changes ... ok
+test prepared::testing::certified_cohort_pools_are_exact_while_unprepared_pool_observations_stay_fresh ... ok
+test prepared::testing::native_deposit_module_fee_destinations_are_rejected_before_any_jobs_even_with_zero_fees ... ok
+test prepared::testing::old_foreign_mask_encoding_decodes_without_loss ... ok
+test prepared::testing::prepared_fee_updates_reject_pool_writing_recipients_even_with_zero_fee ... ok
+test prepared::testing::oversized_native_pool_union_is_rejected_before_any_pool_query ... ok
+test prepared::testing::native_full_trade_ticker_reaches_sealed_scoring_without_normalizing_the_queue ... ok
+test prepared::testing::ready_facts_are_bound_to_live_code_registry_pair_provider_config_and_nonce ... ok
+test prepared::testing::legacy_fact_cache_and_masks_upgrade_to_dynamic_membership ... ok
+test prepared::testing::configuration_updates_invalidate_existing_prepared_facts_and_jobs ... ok
+test prepared::testing::trusted_code_pure_config_pair_and_registration_are_required_again_at_use ... ok
+test queue_envelope::tests::actual_protobuf_capture_is_advanced_and_accepts_disjoint_btc_eth_routes ... ok
+test queue_envelope::tests::alternate_trade_ticker_keeps_other_asset_validation_strict ... ok
+test prepared::testing::public_wrong_epoch_missing_failed_and_mixed_chunks_never_become_ready ... ok
+test queue_envelope::tests::all_owned_hedges_remain_exact_and_raw_count_limits_admission ... ok
+test queue_envelope::tests::discovery_settlement_and_progress_are_constrained ... ok
+test queue_envelope::tests::disjoint_native_token_streams_retain_their_pool_escrow ... ok
+test bounded_queue::tests::quoted_lower_bound_covers_pool_and_intermediate_input_uncertainty ... ok
+test queue_envelope::tests::native_trade_ticker_variants_keep_the_route_and_original_queue_commitment ... ok
+test queue_envelope::tests::market_completion_boundary_and_interval_match_native_readiness ... ok
+test queue_envelope::tests::opaque_escrow_is_checked_and_never_saturates_before_virtual_credit ... ok
+test queue_envelope::tests::candidate_route_is_checked_against_phase_dependent_opaque_footprint ... ok
+test queue_envelope::tests::aggregate_envelope_rejects_l1_limit_refunds_and_honors_native_wasm_halt_boundary ... ok
+test queue_envelope::tests::unknown_owned_or_unbounded_native_effects_fail_closed ... ok
+test prepared::testing::counted_failure_cache_restores_the_exact_previous_projector_view ... ok
+test queue_envelope::tests::opaque_funding_must_preexist_virtual_rune_credit_and_exact_native_debits ... ok
+test queue_envelope::tests::snapshot_loads_actual_queue_and_projects_disjoint_candidate_without_pricing_opaque_rows ... ok
+test routes::tests::native_tokens_use_their_own_pool_claims ... ok
+test routes::tests::shared_rune_bridge_is_not_a_shared_pool ... ok
+test routes::tests::unknown_pool_is_not_silently_dropped_from_a_plan ... ok
+test queue_envelope::tests::opaque_capacity_counts_raw_entries_and_preserves_actual_prior_owned_hedges ... ok
+test queue_envelope::tests::unprepared_escrow_adds_native_pools_missing_from_the_network_aggregate ... ok
+test testing::admission::fin_settlement_and_provider_fee_precede_last_native_admission ... ok
+test quotes::tests::continuation_rejects_wrong_context_malformed_wire_and_oversized_payloads ... ok
+test quotes::tests::continuation_preserves_raw_queue_and_prices_second_round_without_native_reads ... ok
+test testing::admission::final_receipt_maturity_without_complete_accepts_a_realized_native_hedge ... ok
+test testing::admission::funded_admission_and_completion_read_the_foreign_native_queue_only_twice ... ok
+test queue_envelope::tests::snapshot_hash_binds_opaque_progress_depths_parameters_and_raw_bank ... ok
+test testing::admission::last_message_settlement_needs_one_authoritative_queue_read_and_records_maturity ... ok
+test testing::admission::callback_failure_and_reentry_roll_back_prepaid_funds_and_release_both_locks ... ok
+test testing::admission::final_settlement_guard_preserves_prior_owned_hedges ... ok
+test testing::admission::forged_optimistic_quote_continuation_never_authorizes_native_admission ... ok
+test testing::admission::post_admission_payout_depletion_rolls_back_rune_deposit_and_releases_claim ... ok
+test testing::admission::untracked_owned_inputs_cannot_be_mistaken_for_free_payout_inventory ... ok
+test testing::admission::later_native_admission_cannot_redirect_an_earlier_hedge ... ok
+test planner::tests::prepared_queue_matches_uncached_projection_across_amounts_ids_and_both_directions ... ok
+test testing::admission::settlement_pool_mutation_is_seen_by_final_native_guard_and_rolls_everything_back ... ok
+test testing::admission::stale_quote_cannot_spend_payout_inventory_removed_before_admission ... ok
+test testing::admission::wrong_admission_charges_roll_back_native_transfer_and_prepaid_settlement ... ok
+test testing::alternative_quotes_share_valuation_deduplicate_amounts_and_keep_exact_economics ... ok
+test testing::existing_native_secured_input_reservations_are_not_spendable_inventory ... ok
+test testing::delivery_transaction_and_wrong_fin_cannot_execute_an_arb_lot ... ok
+test testing::disjoint_route_commit_preserves_earlier_hedge_and_rune_is_not_a_pool_claim ... ok
+test testing::appended_denoms_preserve_pool_bits_claims_and_outstanding_hedges ... ok
+test testing::invalid_parameter_updates_leave_configuration_and_claims_unchanged ... ok
+test testing::admission_failure_or_corrupt_receipt_releases_claims_and_native_bank_effects ... ok
+test testing::invalid_denoms_append_atomically_and_pool_capacity_is_preserved ... ok
+test testing::final_complete_failure_rolls_back_native_registration_payout_fees_and_claim ... ok
+test testing::external_request_retries_next_block_only_after_funded_native_maturity ... ok
+test testing::native_minimum_above_projected_clp_output_cannot_claim_or_move_funds ... ok
+test testing::real_actor_admits_one_native_swap_pays_and_certifies_fin ... ok
+test testing::pending_or_unfunded_old_hedges_do_not_disappear_when_height_advances ... ok
+test testing::parameter_updates_are_partial_and_new_quotes_use_updated_limits_and_fees ... ok
+test testing::migration::arb_upgrade_keeps_live_hedges_funded_and_claimed_until_native_settlement ... ok
+test testing::scoped_snapshot::actor_creation_and_migration_reject_preexisting_actor_originated_queue_entries ... ok
+test testing::parameter_updates_revalidate_existing_hedges_without_releasing_claims ... ok
+test testing::scoped_snapshot::native_token_routes_load_asgard_inventory_without_secured_backing ... ok
+test testing::receipt_revalidation_accepts_a_stale_fingerprint_with_unchanged_funded_economics ... ok
+test testing::scoped_snapshot::post_admission_scoping_uses_all_queued_routes_without_external_seeds ... ok
+test testing::rune_deposit_credits_humanized_asgard_module_exactly_once ... ok
+test testing::scoped_snapshot::scoped_quotes_require_only_used_pools_but_keep_all_configured_bank_inventory ... ok
+test testing::receipt_revalidation_rolls_back_overclaims_depth_violations_and_wrong_charges ... ok
+test testing::admission::corrupt_actual_receipts_roll_back_native_transfer_queue_claim_and_all_payouts ... ok
+test testing::scoped_snapshot::real_quote_admission_and_completion_ignore_unused_pools_but_preserve_their_bank_floor ... ok
+test testing::scoped_snapshot::scoped_quote_still_checks_every_prior_hedge_route_and_its_readiness ... ok
+test testing::admission::malformed_lot_pairs_units_and_exact_obligations_are_rejected_without_side_effects ... ok
+test testing::shared_pool_second_fin_is_unquoted_and_stale_commit_is_rejected ... ok
+test bounded_queue::tests::withdrawal_and_failure_join_contains_native_effects_and_fee_drains ... ok
+test prepared::testing::fact_cache_roundtrips_binary_and_previous_json_without_losing_fields ... ok
+
+test result: ok. 117 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.27s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-de2c237303d03478)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/rujira_thorchain_swap-a0b9a0c0269e5978)
+
+running 19 tests
+test config::tests::validation ... ok
+test inventory::tests::reserves_remaining_native_secured_inputs_and_fails_closed ... ok
+test mock::tests::test_thorchain_swap_setup ... ok
+test contract::tests::migration_adds_default_spread_bps ... ok
+test contract::tests::instantiation ... ok
+test contract::tests::spread_bps_configures_quote_width ... ok
+test contract::tests::small_swap_rounding_error ... ok
+test testing::complete_swap ... ok
+test testing::endblock_native_issuance_requires_guard_as_last_message ... ok
+test testing::quote_continuations_cannot_reuse_withdrawn_inventory ... ok
+test testing::insufficient_inventory_rolls_back_the_offer_and_payout ... ok
+test testing::repayment_preserves_secured_inputs_held_for_native_queue ... ok
+test testing::withdrawals_preserve_native_commitments ... ok
+test contract::tests::quote ... ok
+test testing::registered_vault_credit_extends_funded_quote_capacity ... ok
+test testing::quotes_exclude_credit_that_cannot_meet_the_minimum_loan ... ok
+test testing::borrowing_swap_and_repayment ... ok
+test testing::funded_inventory_is_used_before_optional_vault_credit ... ok
+test testing::debt_blocks_vault_removal_and_surplus_withdrawal ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/bin/schema.rs (target/debug/deps/schema-92913d872e74a788)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_account
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_arb_kernel
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_brune
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_cosmos_kv
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_demo
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_fin
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_ghost_credit
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_ghost_mint
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_ghost_vault
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_merge
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_revenue
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_rs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_rs_testing
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_staking
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_template
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_thorchain_arb
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests rujira_thorchain_swap
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

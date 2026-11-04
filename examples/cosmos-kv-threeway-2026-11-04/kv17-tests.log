@@ -1,0 +1,40 @@
+warning: associated function `new` is never used
+  --> packages/rujira-rs/src/merge_n_by_iter.rs:16:12
+   |
+10 | / impl<I, F> MergeNByIter<I, F>
+11 | | where
+12 | |     I: Iterator,
+13 | |     I::Item: Clone,
+14 | |     F: Fn(&I::Item, &I::Item) -> Ordering,
+   | |__________________________________________- associated function in this implementation
+15 |   {
+16 |       pub fn new<IntoIter>(iterators: impl IntoIterator<Item = IntoIter>, cmp_fn: F) -> Self
+   |              ^^^
+   |
+   = note: `#[warn(dead_code)]` on by default
+
+warning: methods `sent` and `received` are never used
+ --> packages/rujira-rs/src/native_balance_plus.rs:5:8
+  |
+3 | pub trait NativeBalancePlus {
+  |           ----------------- methods in this trait
+4 |     /// Returns the decrease in coins between self and new
+5 |     fn sent(&self, new: &Self) -> Self;
+  |        ^^^^
+6 |     /// Returns the increase in coins between self and new
+7 |     fn received(&self, new: &Self) -> Self;
+  |        ^^^^^^^^
+
+warning: `rujira-rs` (lib) generated 2 warnings
+   Compiling rujira-thorchain-arb v0.1.0 (/local/dev/rujira/rujira/contracts/rujira-thorchain-arb)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.99s
+     Running unittests src/lib.rs (target/debug/deps/rujira_thorchain_arb-3478339407815ad6)
+
+running 5 tests
+test prepared::kv_spans::complete_pool_partition_with_no_count_cap ... ok
+test kv_pool::tests::global_halt_applies_to_all_later_pools_without_more_reads ... ok
+test kv_pool::tests::cache_is_scoped_to_height_and_cohort ... ok
+test kv_pool::tests::native_height_boundaries_and_malformed_values ... ok
+test native_store::tests::kv_bank_codec_accepts_both_sdk_formats_and_rejects_corruption ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 117 filtered out; finished in 0.00s

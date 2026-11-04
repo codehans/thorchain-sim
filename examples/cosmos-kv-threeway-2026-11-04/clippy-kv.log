@@ -1,0 +1,30 @@
+warning: associated function `new` is never used
+  --> packages/rujira-rs/src/merge_n_by_iter.rs:16:12
+   |
+10 | / impl<I, F> MergeNByIter<I, F>
+11 | | where
+12 | |     I: Iterator,
+13 | |     I::Item: Clone,
+14 | |     F: Fn(&I::Item, &I::Item) -> Ordering,
+   | |__________________________________________- associated function in this implementation
+15 |   {
+16 |       pub fn new<IntoIter>(iterators: impl IntoIterator<Item = IntoIter>, cmp_fn: F) -> Self
+   |              ^^^
+   |
+   = note: `#[warn(dead_code)]` on by default
+
+warning: methods `sent` and `received` are never used
+ --> packages/rujira-rs/src/native_balance_plus.rs:5:8
+  |
+3 | pub trait NativeBalancePlus {
+  |           ----------------- methods in this trait
+4 |     /// Returns the decrease in coins between self and new
+5 |     fn sent(&self, new: &Self) -> Self;
+  |        ^^^^
+6 |     /// Returns the increase in coins between self and new
+7 |     fn received(&self, new: &Self) -> Self;
+  |        ^^^^^^^^
+
+warning: `rujira-rs` (lib) generated 2 warnings
+    Checking rujira-thorchain-arb v0.1.0 (/local/dev/rujira/rujira/contracts/rujira-thorchain-arb)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.36s
