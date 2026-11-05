@@ -1,0 +1,249 @@
+{
+  "upstream": {
+    "develop": "d76a95e8769ea4f85e9509b77f4dc9c26e6bd6fd",
+    "merge_request": "https://gitlab.com/thorchain/thornode/-/merge_requests/5320",
+    "merged_commit": "0f5869f98199fe5bd600ddb43fc657845a2dd031",
+    "binding": "thornode/app/wasm_cosmos_kv.go",
+    "binding_sha256": "6fe4cf637b342dcdf7a181ca1a10bcda2ebca8366ff9b08df03237c0e0600f0e",
+    "unchanged_native_source_files": 23,
+    "version_labels_tested": [
+      "3.20.0",
+      "3.22.0"
+    ],
+    "build_tags": [
+      "mainnet"
+    ],
+    "sim_source_commit": "e75d5ccf976605f1c94bbcdc2a52c0ec5f056e10"
+  },
+  "contract": {
+    "starting_commit": "098125fb5de327077b74b4cf397ce568316fa95b",
+    "features": [
+      "native-kv"
+    ],
+    "artifacts": {
+      "arb-retained.wasm": {
+        "sha256": "c3ce80e9e9ae96a0230955ae84295a51ed1e8abc4f15ea099e89cbd228425a5e",
+        "bytes": 975116
+      },
+      "arb-native-queries.wasm": {
+        "sha256": "1ad8509dcbfb41868b0402112107deb59731e542f7d48be991f2309ba376f75e",
+        "bytes": 951357
+      },
+      "profile-retained.wasm": {
+        "sha256": "fec7e9667d88d432dafe4584a35cfc1d3ff7cb5da7e0f6cc1fb5ff559938c08b",
+        "bytes": 1020250
+      },
+      "profile-before.wasm": {
+        "sha256": "ed9caf324f6d8566fdff48899457bc99afdfea985d06ef0ebfad2abe7939bae7",
+        "bytes": 1022544
+      }
+    },
+    "reproducible_optimized_build": true,
+    "retained": [
+      "pool values plus fresh halt reconstruction with cohort cache",
+      "Mimir",
+      "secured-asset backing including bank supply"
+    ],
+    "removed": [
+      "individual raw bank balance reads and legacy balance codecs"
+    ],
+    "native_queries": [
+      "bank balances and all-balances",
+      "bulk swap queue",
+      "network aggregate"
+    ],
+    "additional_changes": [
+      "HaltTCYTrading parity with native swap handler",
+      "skip halt-cache storage on empty fact chunks"
+    ],
+    "iterator_machinery": false,
+    "default_feature_changed": false,
+    "requires_chain_release_with_cosmos_kv": true,
+    "source_commit": "1c91ed1d10d083c97c7b6643a37fb06c3d299470",
+    "artifact_manifest_commit": "05fa7f0d777fe5f70b0bef4cebde73fa7bce5480"
+  },
+  "measurement": {
+    "synthetic_fixture": true,
+    "gas_units": "SDK gas",
+    "query_gas": "Entire actual WASM smart query, including VM and serialization costs",
+    "scheduled_gas": "Actual native scheduler job gas in discarded synthetic state",
+    "control": "Same-source default/native-query build; not deployed mainnet code",
+    "probes": {
+      "pool-one": {
+        "native": 146594,
+        "direct": 75088,
+        "direct_before_cleanup": 75088,
+        "kv_reads": 9,
+        "gas_saved": 71506,
+        "saved_percent": 48.7783
+      },
+      "pools-17": {
+        "native": 1469030,
+        "direct": 160656,
+        "direct_before_cleanup": 160654,
+        "kv_reads": 77,
+        "gas_saved": 1308374,
+        "saved_percent": 89.0638
+      },
+      "mimir-existing": {
+        "native": 66901,
+        "direct": 65910,
+        "direct_before_cleanup": 65910,
+        "kv_reads": 1,
+        "gas_saved": 991,
+        "saved_percent": 1.4813
+      },
+      "mimir-missing": {
+        "native": 65818,
+        "direct": 65871,
+        "direct_before_cleanup": 65871,
+        "kv_reads": 1,
+        "gas_saved": -53,
+        "saved_percent": -0.0805
+      },
+      "backing": {
+        "native": 69110,
+        "direct": 68285,
+        "direct_before_cleanup": 68285,
+        "kv_reads": 3,
+        "gas_saved": 825,
+        "saved_percent": 1.1937
+      },
+      "balance-existing": {
+        "native": 66084,
+        "direct": 66084,
+        "direct_before_cleanup": 66088,
+        "kv_reads": 0,
+        "gas_saved": 0,
+        "saved_percent": 0.0
+      },
+      "balance-missing": {
+        "native": 66025,
+        "direct": 66025,
+        "direct_before_cleanup": 66025,
+        "kv_reads": 0,
+        "gas_saved": 0,
+        "saved_percent": 0.0
+      },
+      "balance-module": {
+        "native": 66032,
+        "direct": 66032,
+        "direct_before_cleanup": 66038,
+        "kv_reads": 0,
+        "gas_saved": 0,
+        "saved_percent": 0.0
+      }
+    },
+    "scenarios": [
+      {
+        "case": "single",
+        "blocks": 2,
+        "control_jobs": [
+          217300,
+          153687,
+          153687,
+          153687,
+          1084512
+        ],
+        "direct_jobs": [
+          173413,
+          153687,
+          153687,
+          153687,
+          1064579
+        ],
+        "control_total": 1762873,
+        "direct_total": 1699053,
+        "control_peak": 1084512,
+        "direct_peak": 1064579,
+        "events_identical": true,
+        "balances_identical": true
+      },
+      {
+        "case": "shared-pool",
+        "blocks": 2,
+        "control_jobs": [
+          217523,
+          153913,
+          153913,
+          153913,
+          1085446,
+          221951,
+          153925,
+          153925,
+          153925,
+          149287
+        ],
+        "direct_jobs": [
+          173640,
+          153913,
+          153913,
+          153913,
+          1065514,
+          178320,
+          153925,
+          153925,
+          153925,
+          149287
+        ],
+        "control_total": 2597721,
+        "direct_total": 2490275,
+        "control_peak": 1085446,
+        "direct_peak": 1065514,
+        "events_identical": true,
+        "balances_identical": true
+      }
+    ],
+    "scheduled_summary": {
+      "control": {
+        "jobs": 15,
+        "total": 4360594,
+        "average": 290706.26666666666,
+        "maximum": 1085446
+      },
+      "direct": {
+        "jobs": 15,
+        "total": 4189328,
+        "average": 279288.5333333333,
+        "maximum": 1065514
+      }
+    }
+  },
+  "validation": {
+    "workspace_rust": {
+      "passed": 449,
+      "failed": 0,
+      "ignored": 3
+    },
+    "targeted_kv_unit_tests": 4,
+    "workspace_kv_wrapper_tests": 2,
+    "native_final_future_label": {
+      "passed": 102,
+      "failed": 0,
+      "skipped": 0
+    },
+    "native_final_source_label": {
+      "passed": 102,
+      "failed": 0,
+      "skipped": 0
+    },
+    "native_direct_query_tests_and_subtests": 35,
+    "matched_control_tests_and_subtests": 20,
+    "matched_direct_tests_and_subtests": 20,
+    "fmt": "pass",
+    "default_clippy": "pass",
+    "native_kv_library_clippy": "pass",
+    "upstream_source_parity": "pass",
+    "matched_endblock_events_and_balances_identical": true,
+    "parent_state_invariance": "asserted by native tests",
+    "develop_executable_build": "pass",
+    "local_user_path_scan": "pass, including compressed artifacts and base64 payloads"
+  },
+  "limitations": [
+    "Synthetic funded native fixtures; these are not exact observed mainnet gas or evidence of economic completeness.",
+    "The native-KV build requires a THORNode release containing the merged binding. The default build remains compatible with releases without it.",
+    "Missing Mimir keys cost 53 more gas in the microbenchmark; existing Mimir keys save 991. The retained query category and matched full workloads save gas overall.",
+    "The pre-existing all-feature Rust integration harness uses a gRPC-only custom-query router: at the starting revision native-kv produced 63 passing and 59 failing tests. It was not used as a passing gate or weakened. KV execution is checked by actual current-develop native WASM integration, dedicated KV unit tests, and upstream binding tests.",
+    "The source version file still labels develop 3.20.0. Native suites were run with that label and with 3.22.0 gates."
+  ]
+}

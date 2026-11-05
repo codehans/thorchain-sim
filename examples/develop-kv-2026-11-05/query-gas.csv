@@ -1,0 +1,9 @@
+probe,native,direct_before_cleanup,direct_retained,gas_saved,saved_percent
+pool-one,146594,75088,75088,71506,48.7783
+pools-17,1469030,160654,160656,1308374,89.0638
+mimir-existing,66901,65910,65910,991,1.4813
+mimir-missing,65818,65871,65871,-53,-0.0805
+backing,69110,68285,68285,825,1.1937
+balance-existing,66084,66088,66084,0,0.0
+balance-missing,66025,66025,66025,0,0.0
+balance-module,66032,66038,66032,0,0.0
