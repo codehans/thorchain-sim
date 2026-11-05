@@ -5,11 +5,11 @@ This independent repository contains two pinned THORNode forks and their matchin
 | Profile | Node source | wasmd / wasmvm | Purpose |
 | --- | --- | --- | --- |
 | `mainnet` | `mainnet/thornode`, deployed `3.21.0`, `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
-| `develop` | `thornode`, `0cfb286d` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
+| `develop` | `thornode`, `d76a95e8` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
 
 Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json) and [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json). Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not used. Runtime data, caches and binaries are ignored by Git.
 
-The mainnet 3.21.0 profile uses the release's actual scheduler, queue and secured-asset implementations. A zero-delay schedule is due at `H`, as on the development profile; historical mainnet 3.20.3 used `H+1`. The development fork remains separately pinned and is not the mainnet sync binary.
+The mainnet 3.21.0 profile uses the release's actual scheduler, queue and secured-asset implementations. A zero-delay schedule is due at `H`, as on the development profile; historical mainnet 3.20.3 used `H+1`. The development fork remains separately pinned and is not the mainnet sync binary. It includes the production point-only `cosmos_kv` binding merged in THORNode !5320. Its simulation trace wrapper delegates to that unchanged binding. Pool/halt and storage codecs are validated through actual contract WASM; the development validation also exercises the 3.22.0 release gates.
 
 The mainnet pin comes from the public node's
 [`application_version.git_commit`](https://gateway.liquify.com/chain/thorchain_api/cosmos/base/tendermint/v1beta1/node_info),
@@ -32,8 +32,8 @@ actual embedded Go build settings before stopping the old process.
 A Go 1.26 toolchain, C toolchain, Python 3.12+, curl and the platform's wasmvm support are required.
 
 ```sh
-GOTOOLCHAIN=go1.26.9 make build
-GOTOOLCHAIN=go1.26.9 make test-mainnet test check-upstream
+GOTOOLCHAIN=go1.26.10 make build
+GOTOOLCHAIN=go1.26.10 make test-mainnet test check-upstream
 ```
 
 `make build-mainnet` and `make build-develop` build individual profiles. Both build and test from the THORNode modules, whose resolved Sonic dependency is v1.15.1 and supports the required Go1.26 toolchain. Testing a standalone WASMD module uses its different pinned dependency graph: the development WASMD v1.14.0 Sonic dependency excludes Go1.26. For its isolated native-trace tests, use `cd wasmd && GOPROXY=off GOTOOLCHAIN=go1.25.13 go test -ldflags=-checklinkname=0 ./x/wasm/keeper -run '^TestSimulationNativeTrace' -count=1`. The corresponding mainnet standalone tests passed with Go1.26.9 and the same linker flag. These standalone commands do not build or sync a node; the normal `make` targets remain the full-profile checks. With a populated Go dependency cache, add `GOPROXY=off` to run without module downloads. The node binaries do not need the private THORChain signing library: the unchanged public TSS round constants, threshold helper and public-key conversion helper are copied from each pinned source into `common/tssmeta`. `scripts/public-tss-metadata.py --check [--profile mainnet]` verifies exact source equality. No signer is built or run.

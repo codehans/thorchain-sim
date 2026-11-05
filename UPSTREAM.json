@@ -1,9 +1,9 @@
 {
   "thornode": {
     "repository": "https://gitlab.com/thorchain/thornode",
-    "commit": "0cfb286dda9ebe202cae378a51347806cfe2e088",
+    "commit": "d76a95e8769ea4f85e9509b77f4dc9c26e6bd6fd",
     "license": "thornode/LICENSE",
-    "import": "git archive; excludes uncommitted changes"
+    "import": "GitLab develop archive; simulation hooks reapplied"
   },
   "wasmd": {
     "repository": "https://github.com/CosmWasm/wasmd",
@@ -15,11 +15,18 @@
   },
   "runtime": {
     "go": "1.26.0",
-    "toolchain": "go1.26.9",
+    "toolchain": "go1.26.10",
     "wasmvm": "v2.2.9",
-    "cosmos_sdk": "v0.53.0"
+    "cosmos_sdk": "v0.53.0",
+    "build_tags": "mainnet"
   },
   "profile": "develop",
   "sync_compatible_with_current_mainnet": false,
-  "consensus_version_label": "3.20.0"
+  "consensus_version_label": "3.20.0",
+  "cosmos_kv": {
+    "merge_request": 5320,
+    "commit": "0f5869f98199fe5bd600ddb43fc657845a2dd031",
+    "production_binding": "app/wasm_cosmos_kv.go",
+    "observer": "simulation tracing delegates to the unchanged production binding"
+  }
 }
