@@ -1,0 +1,86 @@
+{
+  "actor_balances": {
+    "btc-btc": 1000003,
+    "tcy": 260000000000,
+    "tron-usdt-tr7nhqjekqxgtci8q8zy4pl8otszgjlj6t": 50000000000
+  },
+  "actor_owned_queue_entries": 0,
+  "arb_sha256": "ee08be2a05b817bfdd1685180fd1664d7ce4f4fc9ad43dbb86011e7e5395706e",
+  "broadcasts": false,
+  "caught_up": true,
+  "code_id": 210,
+  "cohort_counts": [
+    {
+      "count": 2118,
+      "successful_fact_jobs": 0,
+      "successful_fin_jobs": 1
+    },
+    {
+      "count": 30,
+      "successful_fact_jobs": 4,
+      "successful_fin_jobs": 0
+    },
+    {
+      "count": 135,
+      "successful_fact_jobs": 4,
+      "successful_fin_jobs": 1
+    }
+  ],
+  "contract_changes": false,
+  "counterfactual_replay_used": false,
+  "delta": {
+    "arb_lots": 0,
+    "native_actor_legs": 0,
+    "native_receipts": 0,
+    "public_fin_arb_calls": 2288,
+    "schedule_additions": 11415,
+    "successful_fact_jobs": 660,
+    "successful_fin_arb_jobs": 2253
+  },
+  "diagnostic_counts": [
+    {
+      "actor": "arb",
+      "category": "pool_bound",
+      "count": 1250
+    },
+    {
+      "actor": "arb",
+      "category": "consequential_cohort_mismatch",
+      "count": 6354
+    },
+    {
+      "actor": "fin",
+      "category": "gas_exhaustion",
+      "count": 30
+    },
+    {
+      "actor": "arb",
+      "category": "gas_exhaustion",
+      "count": 850
+    },
+    {
+      "actor": "arb",
+      "category": "noncanonical_envelope_asset",
+      "count": 9
+    },
+    {
+      "actor": "arb",
+      "category": "unbounded_native_discovery_settlement",
+      "count": 9
+    }
+  ],
+  "economic_completeness_established": false,
+  "last_crank": {
+    "height": 28544071,
+    "time": "2026-11-05T12:13:59.396682024Z"
+  },
+  "ledger_receipts_absent_from_queue": true,
+  "maturity_covered": true,
+  "new_blocks": 12406,
+  "observed_at_utc": "2026-11-05T12:14:14.014003+00:00",
+  "observed_through_height": 28544072,
+  "observed_through_time_utc": "2026-11-05T12:14:05.71037926Z",
+  "previous_scan_height": 28531666,
+  "previous_scan_time_utc": "2026-11-04T15:05:05.977138744Z",
+  "remaining_ledger_entries": 1
+}
