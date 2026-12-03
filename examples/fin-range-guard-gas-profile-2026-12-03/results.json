@@ -1,0 +1,50 @@
+{
+  "release_commit": "6dd2f748c19d3035337d0491ad7128a1f62d9f46",
+  "release_wasm_sha256": "4071095e013f1867e07c2a8b0902e84e1fb93559a0535a8cbbf9c950f37e4fef",
+  "diagnostic_no_guard_wasm_sha256": "e0c220c88a999c3c10dc3e34efd69ef193d74ab2e805d09f9443921983dfff57",
+  "export_height": 28618200,
+  "simulated_height": 28618201,
+  "offer_usdc_atoms": 10000000000,
+  "cases": {
+    "aged_crossing": {
+      "price": "80123.7",
+      "guarded_gas": 7524979,
+      "diagnostic_no_guard_gas": 1942399,
+      "increase": 5582580,
+      "maker_btc_atoms_both": 134624,
+      "increase_wasm_vm": 5504404,
+      "increase_host_storage": 78176,
+      "additional_iterator_next": 32,
+      "additional_primary_reads": 32,
+      "additional_offer_builds": 719,
+      "additional_range_contributions": 12989,
+      "additional_curve_slice_cache_misses": 11356,
+      "additional_stale_second_legs": 719,
+      "path_gas_approximate": {
+        "build_offer": 4386940,
+        "scl_slice_within_build_offer": 3972494,
+        "amount_multiplication_within_build_offer": 329059,
+        "first_leg_range_mutation": 737216,
+        "iterator_advance": 134535,
+        "pair_clone_and_checkpoint": 115755,
+        "second_leg_rollback": 63540,
+        "first_leg_cost_and_plan": 109729
+      }
+    },
+    "fresh_resting": {
+      "price": "70000.1",
+      "guarded_gas": 6156355,
+      "diagnostic_no_guard_gas": 573892,
+      "increase": 5582463,
+      "maker_btc_atoms_both": 0,
+      "increase_wasm_vm": 5504287,
+      "increase_host_storage": 78176,
+      "additional_iterator_next": 32,
+      "additional_primary_reads": 32,
+      "additional_offer_builds": 719,
+      "additional_range_contributions": 12989,
+      "additional_curve_slice_cache_misses": 11356,
+      "additional_stale_second_legs": 719
+    }
+  }
+}
