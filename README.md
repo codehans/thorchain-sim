@@ -42,6 +42,8 @@ The tests execute real WASM and native queue handlers. They cover two contracts 
 
 The actual FIN and arbitrage actor corpus accepts `RUJIRA_FIN_WASM` and `RUJIRA_ARB_WASM` paths; it skips that optional corpus when neither is supplied. [benchmarks/README.md](benchmarks/README.md) documents measured gas, exact artifacts, backed native settlement, overlapping routes, native-budget rejection and legacy-queue rejection.
 
+Optional [Rujira contract gas fixtures](benchmarks/rujira-contract-gas/README.md) measure mixed FIN and THORChain Swap transactions, plus Ghost Credit and Vault transactions including internal reads. They accept explicit Wasm paths and write local gas logs; no contract binary or mainnet state is committed.
+
 The development VM preserves its upstream limits of **100 locals per function and 10,000 declared locals in total**. Earlier Rust optimization-level `3` FIN builds exceed the per-function limit. Build the contracts with Rust 1.81 and the repository's `wasm` profile (`opt-level = "s"`), then optimize the final FIN with **Binaryen 123 `-Oz`**. The final guarded FIN raw build has 10,380 total locals (maximum 80 per function), so that raw file fails the development total limit. The optimized FIN has 6,963 total and a maximum of 95 per function and passes both actual native VMs. The unoptimized final actor has 7,885 total and a maximum of 66 per function and also passes both. VM limits are unchanged.
 
 ```sh
