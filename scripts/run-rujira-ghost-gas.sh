@@ -14,6 +14,7 @@ fin_wasm="${6:-}"
 if [[ -n "$fin_wasm" ]]; then fin_wasm="$(realpath "$fin_wasm")"; fi
 mkdir -p "$output_dir"
 output_dir="$(realpath "$output_dir")"
+require_empty_rujira_output_dir "$output_dir"
 wasm_files=("$account_wasm" "$vault_wasm" "$credit_wasm")
 if [[ -n "$fin_wasm" ]]; then wasm_files+=("$fin_wasm"); fi
 write_rujira_benchmark_metadata "$repo" "$output_dir" "$go_bin" "${wasm_files[@]}"

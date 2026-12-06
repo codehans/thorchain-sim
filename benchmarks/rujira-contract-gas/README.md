@@ -25,7 +25,7 @@ scripts/run-rujira-ghost-gas.sh \
   "$artifacts/fin.wasm"
 ```
 
-The last FIN argument in the Ghost command is optional. Without it, the FIN collateral cases are skipped. To run a subset, set `RUJ_PERF_CASES=normal,stress32` for FIN or `RUJ_GHOST_CASES=credit-fin-check-64,credit-fin-borrow-64` for Ghost. The script prints gas rows; `metadata.txt` and per-case or `all.log` preserve the evidence. Run the scripts once with deployed Wasm and again with candidate Wasm, using different output directories and the same simulator revision.
+The last FIN argument in the Ghost command is optional. Without it, the FIN collateral cases are skipped. To run a subset, set `RUJ_PERF_CASES=normal,stress32` for FIN or `RUJ_GHOST_CASES=credit-fin-check-64,credit-fin-borrow-64` for Ghost. The script prints gas rows; `metadata.txt` and per-case or `all.log` preserve the evidence. Use a new or empty output directory for each run; the scripts reject a nonempty directory so old logs cannot be attributed to new artifacts. Run once with deployed Wasm and again with candidate Wasm, using the same simulator revision.
 
 Compare gas and the recorded outcomes with `python3 scripts/compare-rujira-gas.py fin /results/deployed/fin /results/candidate/fin` or substitute `ghost` and the Ghost directories. It marks changed balances, claims or range state as `REVIEW` and exits with code 2. A difference may be an intended rounding change; inspect the saved JSON lines before deciding. Candidate-only cases appear as unmatched. Unknown case names fail instead of silently running no tests.
 

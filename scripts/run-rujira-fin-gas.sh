@@ -11,6 +11,7 @@ output_dir="${3:?output directory required}"
 go_bin="${4:-go}"
 mkdir -p "$output_dir"
 output_dir="$(realpath "$output_dir")"
+require_empty_rujira_output_dir "$output_dir"
 write_rujira_benchmark_metadata "$repo" "$output_dir" "$go_bin" "$fin_wasm" "$swap_wasm"
 
 cd "$repo/mainnet/thornode"
