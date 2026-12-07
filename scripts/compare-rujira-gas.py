@@ -17,7 +17,7 @@ def read_metadata(directory: Path) -> dict[str, str]:
 
 
 def collect(directory: Path, suite: str) -> dict[str, dict]:
-    logs = [directory / "all.log"] if suite == "ghost" else sorted(directory.glob("*.log"))
+    logs = [directory / "all.log"] if suite in ("ghost", "brune") else sorted(directory.glob("*.log"))
     if not logs or any(not log.is_file() for log in logs):
         raise ValueError(f"missing {suite} test logs in {directory}")
     rows = {}
@@ -28,6 +28,13 @@ def collect(directory: Path, suite: str) -> dict[str, dict]:
                 if match:
                     rows.setdefault(match[1], {})["gas"] = int(match[2])
                 match = re.search(r"GHOST_OUTCOME case=([^ ]+) json=(\{.*\})", line)
+                if match:
+                    rows.setdefault(match[1], {})["outcome"] = json.loads(match[2])
+            elif suite == "brune":
+                match = re.search(r"BRUNE_GAS case=([^ ]+) .*?gas=(\d+)", line)
+                if match:
+                    rows.setdefault(match[1], {})["gas"] = int(match[2])
+                match = re.search(r"BRUNE_OUTCOME case=([^ ]+) json=(\{.*\})", line)
                 if match:
                     rows.setdefault(match[1], {})["outcome"] = json.loads(match[2])
             else:
@@ -66,7 +73,7 @@ def differing_paths(before, after, prefix="") -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("suite", choices=("fin", "ghost"))
+    parser.add_argument("suite", choices=("fin", "ghost", "brune"))
     parser.add_argument("before", type=Path)
     parser.add_argument("after", type=Path)
     args = parser.parse_args()
