@@ -13,6 +13,7 @@ mkdir -p "$output_dir"
 output_dir="$(realpath "$output_dir")"
 require_empty_rujira_output_dir "$output_dir"
 write_rujira_benchmark_metadata "$repo" "$output_dir" "$go_bin" "$fin_wasm" "$swap_wasm"
+printf 'suite=fin\ncases=%s\n' "${RUJ_PERF_CASES:-all}" >> "$output_dir/metadata.txt"
 
 cd "$repo/mainnet/thornode"
 all_cases=(normal stress32 stress128 reverse reverse32 reverse128 swap-queue0 swap-queue9 swap-queue49 swap-reverse)

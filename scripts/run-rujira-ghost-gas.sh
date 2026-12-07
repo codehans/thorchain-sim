@@ -18,6 +18,7 @@ require_empty_rujira_output_dir "$output_dir"
 wasm_files=("$account_wasm" "$vault_wasm" "$credit_wasm")
 if [[ -n "$fin_wasm" ]]; then wasm_files+=("$fin_wasm"); fi
 write_rujira_benchmark_metadata "$repo" "$output_dir" "$go_bin" "${wasm_files[@]}"
+printf 'suite=ghost\ncases=%s\n' "${RUJ_GHOST_CASES:-all}" >> "$output_dir/metadata.txt"
 
 cd "$repo/mainnet/thornode"
 RUJ_GHOST_ACCOUNT_WASM="$account_wasm" \

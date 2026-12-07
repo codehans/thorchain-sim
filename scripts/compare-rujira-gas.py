@@ -76,21 +76,37 @@ def main() -> int:
     parser.add_argument("suite", choices=("fin", "ghost", "brune"))
     parser.add_argument("before", type=Path)
     parser.add_argument("after", type=Path)
+    parser.add_argument(
+        "--allow-candidate-only-fin-collateral",
+        action="store_true",
+        help="permit new Ghost credit-fin-* cases without a deployed baseline",
+    )
     args = parser.parse_args()
     before_meta, after_meta = read_metadata(args.before), read_metadata(args.after)
-    for key in ("simulator_commit", "go_version", "legacy_locals"):
-        if before_meta.get(key) != after_meta.get(key):
-            print(f"WARNING: {key} differs: {before_meta.get(key)} vs {after_meta.get(key)}")
+    incompatible = False
+    for key in ("simulator_commit", "go_version", "legacy_locals", "suite", "cases"):
+        before_value, after_value = before_meta.get(key), after_meta.get(key)
+        if before_value != after_value or (key in ("simulator_commit", "go_version", "legacy_locals") and not before_value):
+            print(f"INCOMPATIBLE: {key}: {before_value!r} vs {after_value!r}")
+            incompatible = True
+    if args.allow_candidate_only_fin_collateral and args.suite != "ghost":
+        parser.error("candidate-only FIN collateral cases apply only to the ghost suite")
     before_rows, after_rows = collect(args.before, args.suite), collect(args.after, args.suite)
     print("| Case | Before gas | After gas | Change | Outcome |")
     print("| --- | ---: | ---: | ---: | --- |")
-    changed = False
+    changed = incompatible
     for name in sorted(before_rows.keys() | after_rows.keys()):
         old, new = before_rows.get(name, {}), after_rows.get(name, {})
         old_gas, new_gas = old.get("gas"), new.get("gas")
         delta = f"{(new_gas / old_gas - 1) * 100:+.1f}%" if old_gas and new_gas is not None else "—"
         if not old or not new:
-            verdict = "unmatched case"
+            if (not old and new and args.allow_candidate_only_fin_collateral
+                    and args.suite == "ghost" and name.startswith("credit-fin-")
+                    and new.get("gas") is not None and "outcome" in new):
+                verdict = "candidate only; no deployed baseline"
+            else:
+                verdict = "INCOMPLETE: unmatched case"
+                changed = True
         elif old_gas is None or new_gas is None:
             verdict = "missing gas"
             changed = True

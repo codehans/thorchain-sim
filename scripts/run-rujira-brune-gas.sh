@@ -13,6 +13,7 @@ mkdir -p "$output_dir"
 output_dir="$(realpath "$output_dir")"
 require_empty_rujira_output_dir "$output_dir"
 write_rujira_benchmark_metadata "$repo" "$output_dir" "$go_bin" "$brune_wasm" "$fin_wasm"
+printf 'suite=brune\ncases=%s\n' "${RUJ_BRUNE_CASES:-all}" >> "$output_dir/metadata.txt"
 
 cd "$repo/mainnet/thornode"
 RUJ_BRUNE_WASM="$brune_wasm" RUJ_BRUNE_FIN_WASM="$fin_wasm" \
