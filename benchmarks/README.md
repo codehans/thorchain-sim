@@ -1,5 +1,7 @@
 # Actual WASM replay measurements
 
+The [optional Rujira contract gas fixtures](rujira-contract-gas/README.md) compare FIN, THORChain Swap, Ghost Credit and Ghost Vault Wasm on synthetic funded state. Their dated assessments and deployed baselines are maintained in [Rujira security-reports/performance](https://gitlab.com/team-rujira/security-reports/-/tree/main/performance).
+
 The latest [protocol-fee scoring report](endblock-fee-score-2026-10-19/README.md) records six completed real-book replays with FIN `eb6294aa`, counting actual rounded protocol range fees in both objectives without another payment. FIN costs 1,874,613 gas for total surplus and 1,874,544 for FIN surplus; all five independent jobs total 5,772,387 and 5,772,318. Every job fits the unchanged two-million cap. Both-profile core/public checks and the actual nonzero fee decomposition are included. The preceding [certified EndBlock report](endblock-certified-2026-10-19/README.md) remains unchanged with the same state, selected lot and financial outcomes.
 
 The preceding paired-callback 15-scenario core report is [final-settlement-2026-10-19](final-settlement-2026-10-19/README.md), compared strictly against [reserve-cap](reserve-cap-2026-10-19/README.md). The preceding [owned-admission report](owned-admission-2026-10-19/README.md) remains recorded, with both pinned native profiles, exact artifact hashes and complete compressed responses. The preceding [continuation](continuation-2026-10-19/README.md) and [receipt](receipt-2026-10-19/README.md) reports preserve their own comparisons.

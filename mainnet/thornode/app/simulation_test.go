@@ -18,6 +18,8 @@ import (
 	tmproto "github.com/cometbft/cometbft/proto/tendermint/types"
 	dbm "github.com/cosmos/cosmos-db"
 	"github.com/cosmos/cosmos-sdk/runtime"
+	servertypes "github.com/cosmos/cosmos-sdk/server/types"
+	simtestutil "github.com/cosmos/cosmos-sdk/testutil/sims"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	authtypes "github.com/cosmos/cosmos-sdk/x/auth/types"
 	"github.com/stretchr/testify/require"
@@ -28,15 +30,47 @@ import (
 )
 
 func simulationFixture(t *testing.T) (*THORChainApp, sdk.Context) {
+	return simulationFixtureWithOptions(t, false)
+}
+
+type simulationPerformanceOptions struct {
+	servertypes.AppOptions
+}
+
+func (o simulationPerformanceOptions) Get(key string) interface{} {
+	if key == performanceLegacyLocalsOption {
+		return true
+	}
+	return o.AppOptions.Get(key)
+}
+
+func simulationPerformanceFixture(t *testing.T) (*THORChainApp, sdk.Context) {
+	t.Helper()
+	return simulationFixtureWithOptions(t, os.Getenv("RUJ_PERF_LEGACY_LOCALS") == "1")
+}
+
+func simulationFixtureWithOptions(t *testing.T, legacyLocals bool) (*THORChainApp, sdk.Context) {
+	return simulationFixtureWithNode(t, legacyLocals, nil)
+}
+
+func simulationFixtureWithNode(t *testing.T, legacyLocals bool, initialNode *thortypes.NodeAccount) (*THORChainApp, sdk.Context) {
 	t.Helper()
 	sdk.GetConfig().SetBech32PrefixForAccount("thor", "thorpub")
 	sdk.GetConfig().SetBech32PrefixForValidator("thorv", "thorvpub")
 	sdk.GetConfig().SetBech32PrefixForConsensusNode("thorc", "thorcpub")
-	app := NewChainApp(log.NewNopLogger(), dbm.NewMemDB(), nil, true, NewTestAppOptionsWithFlagHome(t.TempDir()), nil)
+	appOptions := NewTestAppOptionsWithFlagHome(t.TempDir())
+	if legacyLocals {
+		appOptions = simulationPerformanceOptions{AppOptions: appOptions}
+	}
+	app := NewChainApp(log.NewNopLogger(), dbm.NewMemDB(), nil, true, appOptions, nil)
 	ctx := app.NewUncachedContext(false, tmproto.Header{Height: 100, Time: time.Date(2026, 10, 19, 12, 0, 0, 0, time.UTC), ChainID: "sim-test"})
 	genesis := app.BasicModuleManager.DefaultGenesis(app.appCodec)
 	nativeGenesis := thorchain.DefaultGenesisState()
-	nativeGenesis.NodeAccounts = thortypes.NodeAccounts{thortypes.GetRandomValidatorNode(thortypes.NodeStatus_Active)}
+	if initialNode == nil {
+		nativeGenesis.NodeAccounts = thortypes.NodeAccounts{thortypes.GetRandomValidatorNode(thortypes.NodeStatus_Active)}
+	} else {
+		nativeGenesis.NodeAccounts = thortypes.NodeAccounts{*initialNode}
+	}
 	nativeGenesis.Vaults = []thortypes.Vault{thortypes.GetRandomVault()}
 	genesis[thortypes.ModuleName] = app.legacyAmino.MustMarshalJSON(nativeGenesis)
 	data, err := json.Marshal(genesis)
@@ -51,6 +85,19 @@ func simulationFixture(t *testing.T) (*THORChainApp, sdk.Context) {
 	// Synthetic setup permits deployment; replayed chain policy is never changed.
 	app.ThorchainKeeper.SetMimir(ctx, "WasmDeployEnabled", 1)
 	return app, ctx
+}
+
+func TestSimulationPerformanceLegacyLocalsIsFixtureOnly(t *testing.T) {
+	t.Setenv("RUJ_PERF_LEGACY_LOCALS", "1")
+	ordinary := performanceVMConfig(NewTestAppOptionsWithFlagHome(t.TempDir()))
+	require.Nil(t, ordinary.WasmLimits.MaxFunctionLocals)
+	fixture := performanceVMConfig(simulationPerformanceOptions{AppOptions: NewTestAppOptionsWithFlagHome(t.TempDir())})
+	require.NotNil(t, fixture.WasmLimits.MaxFunctionLocals)
+	require.Equal(t, uint32(200), *fixture.WasmLimits.MaxFunctionLocals)
+	nodeOptions := NewTestAppOptionsWithFlagHome(t.TempDir()).(simtestutil.AppOptionsMap)
+	nodeOptions[TestApp] = false
+	node := performanceVMConfig(simulationPerformanceOptions{AppOptions: nodeOptions})
+	require.Nil(t, node.WasmLimits.MaxFunctionLocals)
 }
 func simulationStateDigest(app *THORChainApp, ctx sdk.Context) string {
 	names := make([]string, 0, len(app.keys))
