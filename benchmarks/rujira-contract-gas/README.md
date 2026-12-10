@@ -1,0 +1,42 @@
+# Optional Rujira contract gas fixtures
+
+These native Go fixtures measure contract execution SDK gas in the **mainnet THORChain v3.21.0** profile. They use synthetic funded state and explicit Wasm files. Nothing is broadcast to a chain. The fixtures and runner live here; dated deployed baselines, artifact hashes and review conclusions live in [security-reports/performance](https://gitlab.com/team-rujira/security-reports/-/tree/main/performance). Running this suite is optional and is not a CI or merge gate.
+
+| Suite | Coverage | Metric |
+| --- | --- | --- |
+| [Mixed FIN and Swap](../../mainnet/thornode/app/simulation_mixed_liquidity_test.go) | Forward and reverse FIN swaps across fixed limits, oracle orders, two differently configured CCL ranges and the THORChain Swap maker; 0/32/128 extra levels; Swap settlement with 0/9/49 queued native swaps | FIN contract execution SDK gas. Separately, Swap execution plus native EndBlock gas. |
+| [Ghost Credit and Vault](../../mainnet/thornode/app/simulation_ghost_gas_test.go) | Vault deposit, withdrawal, borrowing and repayment at low/high utilization; Credit create, borrow, repay, send, liquidation and repeated health checks; eight configured vaults; 0/1/32/64 FIN collateral positions and 4/8 registered FIN markets | Contract execution SDK gas, including all internal Vault, Account and FIN reads. Stress rows sum 32 separate executions. |
+| [bRUNE](../../mainnet/thornode/app/simulation_brune_gas_test.go) | FIN public buys and sells through the bRUNE maker, one or 69 registered nodes, one or many bid tiers, 32 repeated buys, a better competing order, cold and warm node refresh, a rejected active-node leave, and sales during and after a modeled bond return | Whole transaction SDK gas, including FIN and bRUNE contract work, native bond or unbond attempts and internal node reads. The churn cases model a leaving-node state change and returned bond; they do not execute a full network churn cycle. |
+
+Setup, Wasm upload, instantiation and post-execution state queries are outside the measured interval. The direct FIN and Ghost numbers exclude ante handling and native EndBlock. The mixed fixture also reports maker quote gas. Compare only the same metric and scenario between builds. The logs include final balances, debt and collateral values, and FIN range state; a cheaper execution with a different economic outcome needs review. The bRUNE fixture uses deterministic validator identities. Rerun each fixture to check gas repeatability; elapsed time depends on the machine.
+
+## Run
+
+Build or obtain each Wasm separately and supply absolute paths. The scripts record the simulator commit, Go version, Wasm SHA-256 hashes and whether the legacy upload setting was used. They save full Go test logs in a chosen output directory. With no Wasm paths, ordinary `go test ./app` skips these optional benchmarks.
+
+```bash
+go_bin=/absolute/path/to/go
+artifacts=/absolute/path/to/wasm
+scripts/run-rujira-fin-gas.sh \
+  "$artifacts/fin.wasm" "$artifacts/thorchain-swap.wasm" \
+  /absolute/results/fin "$go_bin"
+scripts/run-rujira-ghost-gas.sh \
+  "$artifacts/account.wasm" "$artifacts/vault.wasm" \
+  "$artifacts/credit.wasm" /absolute/results/ghost "$go_bin" \
+  "$artifacts/fin.wasm"
+scripts/run-rujira-brune-gas.sh \
+  "$artifacts/brune.wasm" "$artifacts/fin.wasm" \
+  /absolute/results/brune "$go_bin"
+```
+
+The last FIN argument in the Ghost command is optional. Without it, the FIN collateral cases are skipped. To run a subset, set `RUJ_PERF_CASES=normal,stress32` for FIN, `RUJ_GHOST_CASES=credit-fin-check-64,credit-fin-borrow-64` for Ghost, or `RUJ_BRUNE_CASES=buy-69-nodes,sell-many-tiers` for bRUNE. The script prints gas rows; `metadata.txt` and per-case or `all.log` preserve the evidence. Use a new or empty output directory for each run; the scripts reject a nonempty directory so old logs cannot be attributed to new artifacts. Run once with deployed Wasm and again with candidate Wasm, using the same simulator revision.
+
+Compare gas and the recorded outcomes with `python3 scripts/compare-rujira-gas.py fin /results/deployed/fin /results/candidate/fin` or substitute `ghost` or `brune` and the corresponding directories. The comparator exits with code 2 for changed outcomes, missing cases, missing gas or outcome rows, or different simulator, Go, upload setting or case selection. Gas changes are reported for review; they do not themselves fail the command. For Ghost's new FIN collateral cases only, pass `--allow-candidate-only-fin-collateral` to mark `credit-fin-*` rows without a deployed counterpart as candidate only. Unknown case names fail instead of silently running no tests. Check comparator behavior with `python3 -m unittest scripts/test_compare_rujira_gas.py`.
+
+## Historical Wasm upload
+
+The simulator normally keeps the native VM's **100-locals-per-function** fresh-upload limit. Some already deployed historical binaries cannot be freshly uploaded under that limit. For a **local performance comparison only**, set `RUJ_PERF_LEGACY_LOCALS=1` on both runs to allow 200 locals per function. Only these optional test fixtures pass that setting to their app instance; the normal node path retains the native limit. This changes static upload validation in the benchmark, not execution gas metering or the Wasm bytes. The runners record the setting. Do not treat a gas run under this setting as proof that a new artifact can be stored on chain. Validate the selected release Wasm again with the setting unset.
+
+The FIN collateral Ghost fixture measures a proposed later feature; the deployed Credit binary has no matching case. Compare its 0/1/32/64 positions and 4/8 markets against the **same candidate** with fewer positions or markets. This suite does not measure live account distribution, external API query load, EndBlock capacity for Ghost, or a full mainnet state snapshot. Keep the dated release judgment in security-reports.
+
+The bRUNE fixture uses exact supplied Wasm but synthetic nodes, balances and FIN state. Its 69-node case matches the observed number of registered live nodes at the baseline date, not their bond amounts or status distribution. Synthetic validator keys and addresses are fixed for repeatable gas. Validators are funded before measurement so the native first-bond account creation payment does not distort the run. `buy` cases assert bRUNE minting and native bonding. `sell` cases use a bonded Standby node, assert a real FIN fill and record the unbond attempt; deployed code leaves that bond unchanged because the native zero-coin unbond is rejected (RUJ-0012). `sell-active-node-only` measures a rejected native leave and transaction rollback. The 32-buy stress row sums gas from separate transactions and also logs the largest single transaction. `maker-not-selected` uses a better fixed order. Cold and warm refresh cases isolate the cost of bRUNE's internal node reads. `churn-state-refresh` sets one node's leaving flag; `sell-while-churning` measures a sale before bond return; `sell-after-bond-return` models a native bond return and measures the next sale. These are state probes, not a native EndBlock churn test. Run successful leave, EndBlock churn and bond-return coverage when a fixed bRUNE release build is selected. Do not compare these synthetic cases with on-chain transaction gas without accounting for the different state.
