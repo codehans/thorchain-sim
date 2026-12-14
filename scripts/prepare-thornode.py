@@ -77,8 +77,11 @@ def prepare(profile, spec, source):
             check=True,
         )
         clone = stage / "thornode"
-        if git("rev-parse", "HEAD", cwd=clone) != spec["commit"]:
-            raise ValueError(f"{profile}: private branch moved away from its pinned commit")
+        if subprocess.run(
+            ["git", "-C", str(clone), "merge-base", "--is-ancestor", spec["commit"], "HEAD"],
+            check=False,
+        ).returncode != 0:
+            raise ValueError(f"{profile}: private branch does not contain its pinned commit")
         subprocess.run(["git", "-C", str(clone), "remote", "set-url", "origin", PRIVATE_REMOTE], check=True)
         subprocess.run(["git", "-C", str(clone), "checkout", "--quiet", "--detach", spec["commit"]], check=True)
         os.replace(clone, checkout)

@@ -9,7 +9,7 @@
     },
     "mainnet": {
       "branch": "sim/rujira-mainnet-3.21-2026-12",
-      "commit": "b8e2d01f1f7375b2dfcf259515573bdd884f00c7",
+      "commit": "bfc91c840950932978eb16ad5bf3ffc1d8bc3bc0",
       "wasmd": "mainnet/wasmd",
       "link": "mainnet/thornode"
     }
