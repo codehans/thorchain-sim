@@ -4,7 +4,7 @@ This repository contains simulator tooling and two public `wasmd` forks. THORNod
 
 | Profile | Node source | wasmd / wasmvm | Purpose |
 | --- | --- | --- | --- |
-| `mainnet` | private `c48e4f99` based on deployed `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
+| `mainnet` | private `bfc91c84` based on deployed `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
 | `develop` | private `54d707b5` based on `d76a95e8` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
 
 Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json), [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json), and [THORNODE_SOURCE.json](THORNODE_SOURCE.json). `make prepare` clones the private, pinned branches into ignored `.data/private-sources`; a developer without access to the private repository cannot prepare or build the node. Set `THORNODE_PRIVATE_SOURCE` to an existing local clone only if its origin is that same private repository. Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not modified. Runtime data, caches and binaries are ignored by Git.

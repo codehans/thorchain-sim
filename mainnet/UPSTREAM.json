@@ -2,7 +2,7 @@
   "profile": "mainnet",
   "thornode": {
     "repository": "git@gitlab.com:thorchain/thornode-private.git",
-    "commit": "c48e4f99f0e39003db1afd4e2e0701af74f7cffc",
+    "commit": "bfc91c840950932978eb16ad5bf3ffc1d8bc3bc0",
     "base_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
     "license": "private THORNode checkout/LICENSE",
     "import": "authenticated private simulator branch based on deployed commit",
