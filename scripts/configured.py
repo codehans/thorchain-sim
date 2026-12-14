@@ -323,7 +323,7 @@ def main():
     if args.action == "build":
         build(config, args.source or config["repository"], test=args.test)
     else:
-        run(config, args.args)
+        run(config, args.args[1:] if args.args[:1] == ["--"] else args.args)
 
 
 if __name__ == "__main__":

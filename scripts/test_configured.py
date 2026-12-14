@@ -4,6 +4,7 @@ import json
 import shutil
 import tempfile
 import unittest
+import sys
 from pathlib import Path
 from unittest.mock import patch
 
@@ -53,6 +54,12 @@ class ConfiguredBuildTests(unittest.TestCase):
         configured.binary_manifest_path(config).write_text(json.dumps(manifest))
         with self.assertRaisesRegex(ValueError, "different version"):
             configured.run(config, [])
+
+    def test_native_start_flags_pass_through_the_wrapper_boundary(self):
+        with patch.object(sys, "argv", ["configured.py", "run", "--", "--log_level", "debug"]):
+            with patch.object(configured, "run") as runner:
+                configured.main()
+        self.assertEqual(["--log_level", "debug"], runner.call_args.args[1])
 
 
 if __name__ == "__main__":
