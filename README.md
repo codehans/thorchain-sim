@@ -2,9 +2,25 @@
 
 This repository contains simulator tooling and two public `wasmd` forks. THORNode source is fetched only from `thorchain/thornode-private` using each developer's own GitLab access. It runs local WASM against a contract's existing address and storage, and replays the actual scheduler and native EndBlock queues inside discarded state. Nothing is broadcast by a simulation query.
 
+## Configured build and run
+
+[`SIM_CONFIG.json`](SIM_CONFIG.json) is the default build and run configuration. It selects the THORNode release, a private simulator hook ref, the public wasmd release and local hook source, build tags, binary, and dedicated node home. Change this file or set `RUJIRA_SIM_CONFIG` to another JSON file with the same fields. A new THORNode release needs a configuration change only when the selected private hook patch applies cleanly and its compatibility tests pass. An incompatible upstream API is rejected during patching or compilation; it must receive a reviewed shim update in the private repository.
+
+The build tool authenticates through each developer's access to `thorchain/thornode-private`. It clones the selected release into ignored `.data`, calculates the simulator patch from two refs in that *private* repository, and applies it to the disposable clone. The [version-neutral Go module](harness/go.mod) supplies endpoint names and alias handling; the private shim connects it to THORNode's app, keepers, scheduler and CLI. Public wasmd comes from Go's verified module cache; only simulator hook files are overlaid onto it, and changed upstream hook sites fail closed. This public repository contains the reusable module and build tool, not THORNode source or the private shim. A local clone is accepted via `THORNODE_PRIVATE_SOURCE` only when its `origin` is the same private repository. The private repository's generated native libraries, if required, are built in the disposable clone.
+
+```sh
+python3 scripts/configured.py build
+python3 scripts/configured.py build --test # also run the composed simulator tests
+scripts/run-node.sh
+```
+
+For another release, copy `SIM_CONFIG.json` to an ignored file under `.data`, set `ref`, `version`, `hooks_base`, and `hooks_ref` to compatible private refs, and select its `wasmd_version`, `wasmd_hooks_base`, `wasmd_hooks`, `native_library`, `build_tags`, and dedicated `node_home`. Then run `RUJIRA_SIM_CONFIG=.data/my-version.json python3 scripts/configured.py build` and `RUJIRA_SIM_CONFIG=.data/my-version.json scripts/run-node.sh`. The run command checks the binary's build manifest against that exact configuration before starting. It does not prepare a snapshot or modify an existing node home. Keep different chain versions in separate homes; never start a newer binary against an old database without the chain's actual upgrade path.
+
+The sections below record the earlier fixed 3.21 and development profiles and their replay evidence. Their `make build-mainnet` and `make build-develop` targets remain available for those historical profiles. `make build` now builds the configured version.
+
 | Profile | Node source | wasmd / wasmvm | Purpose |
 | --- | --- | --- | --- |
-| `mainnet` | private `bfc91c84` based on deployed `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
+| `mainnet` | private `bfc91c84` based on deployed `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Reproduce historical 3.21 mainnet state |
 | `develop` | private `54d707b5` based on `d76a95e8` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
 
 Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json), [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json), and [THORNODE_SOURCE.json](THORNODE_SOURCE.json). `make prepare` clones the private, pinned branches into ignored `.data/private-sources`; a developer without access to the private repository cannot prepare or build the node. Set `THORNODE_PRIVATE_SOURCE` to an existing local clone only if its origin is that same private repository. Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not modified. Runtime data, caches and binaries are ignored by Git.
@@ -74,7 +90,7 @@ scripts/run-node.sh
 
 Use the exact snapshot path printed by `fetch-snapshot.py`. Downloads resume by verified byte ranges. The downloader selects the latest pruned mainnet snapshot with a published SHA-256 from Liquify, the provider used by the pinned upstream `scripts/test-sync.sh`; it verifies both size and SHA-256 before creating the `.verified` marker. The snapshot listing and checksum are saved alongside the archive. The installer only accepts regular files/directories under `data/` and `wasm/`, rejects traversal and links, skips consensus signing state/WAL, and refuses to overwrite an existing application database. Keep the archive unchanged after verification.
 
-Bootstrap retrieves chunked genesis over HTTPS from the Liquify RPC named in upstream configuration, checks `thorchain-1`, records its SHA-256, and retains a public header at snapshot height plus one. Peer configuration comes from the pinned upstream state-sync peer. It refuses to prepare the node if the public release has changed from `3.21.0`; update the profile before syncing a later release.
+Bootstrap retrieves chunked genesis over HTTPS from the Liquify RPC named in upstream configuration, checks `thorchain-1`, records its SHA-256, and retains a public header at snapshot height plus one. Peer configuration comes from the pinned upstream state-sync peer. It refuses to prepare the node if the public release differs from the configured version; update the configuration before syncing a later release.
 
 ### Existing database across the 3.21 upgrade
 
@@ -115,7 +131,7 @@ curl -fsS http://127.0.0.1:26657/status
 
 `catching_up: false` means the node has caught up; a successful hash check establishes the checked committed height even while it is catching up. Both commands are read-only. Keep the RPC private: simulation requests deliberately allow selecting local files and injecting arbitrary senders into discarded state.
 
-To stop, interrupt the node process. To choose a different dedicated home, pass `bootstrap-mainnet.py --home /absolute/path` and set `RUJIRA_SIM_HOME` for `run-node.sh`. The wrapper accepts additional native start flags. It does not run the upstream `render-config` command, whose paths target `~/.thornode`.
+To stop, interrupt the node process. To choose a different dedicated home, set `node_home` in a separate simulator configuration and pass that configuration to bootstrap and run with `RUJIRA_SIM_CONFIG`. The wrapper accepts additional native start flags. It does not run the upstream `render-config` command, whose paths target `~/.thornode`.
 
 ## Query a local WASM file
 
