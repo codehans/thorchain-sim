@@ -2,6 +2,8 @@
 /data/
 /.data/
 /results/
+/thornode
+/mainnet/thornode
 *.prof
 .DS_Store
 __pycache__/

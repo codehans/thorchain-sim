@@ -1,13 +1,13 @@
 # Rujira simulation node
 
-This independent repository contains two pinned THORNode forks and their matching `x/wasm` sources. It runs local WASM against a contract's existing address and storage, and replays the actual scheduler and native EndBlock queues inside discarded state. Nothing is broadcast by a simulation query.
+This repository contains simulator tooling and two public `wasmd` forks. THORNode source is fetched only from `thorchain/thornode-private` using each developer's own GitLab access. It runs local WASM against a contract's existing address and storage, and replays the actual scheduler and native EndBlock queues inside discarded state. Nothing is broadcast by a simulation query.
 
 | Profile | Node source | wasmd / wasmvm | Purpose |
 | --- | --- | --- | --- |
-| `mainnet` | `mainnet/thornode`, deployed `3.21.0`, `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
-| `develop` | `thornode`, `d76a95e8` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
+| `mainnet` | private `c48e4f99` based on deployed `31bc1ae3` | `mainnet/wasmd`, `v0.54.10` / `v2.2.9` | Sync current `thorchain-1` and query its state |
+| `develop` | private `54d707b5` based on `d76a95e8` | `wasmd`, `v0.54.10` / `v2.2.9` | Test the upcoming native execution model |
 
-Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json) and [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json). Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not used. Runtime data, caches and binaries are ignored by Git.
+Exact provenance and licenses are in [UPSTREAM.json](UPSTREAM.json), [mainnet/UPSTREAM.json](mainnet/UPSTREAM.json), and [THORNODE_SOURCE.json](THORNODE_SOURCE.json). `make prepare` clones the private, pinned branches into ignored `.data/private-sources`; a developer without access to the private repository cannot prepare or build the node. Set `THORNODE_PRIVATE_SOURCE` to an existing local clone only if its origin is that same private repository. Each node uses a Go `replace` pointing to its matching adjacent wasmd fork. The original checkouts and `~/.thornode` are not modified. Runtime data, caches and binaries are ignored by Git.
 
 The mainnet 3.21.0 profile uses the release's actual scheduler, queue and secured-asset implementations. A zero-delay schedule is due at `H`, as on the development profile; historical mainnet 3.20.3 used `H+1`. The development fork remains separately pinned and is not the mainnet sync binary. It includes the production point-only `cosmos_kv` binding merged in THORNode !5320. Its simulation trace wrapper delegates to that unchanged binding. Pool/halt and storage codecs are validated through actual contract WASM; the development validation also exercises the 3.22.0 release gates.
 
@@ -31,7 +31,10 @@ actual embedded Go build settings before stopping the old process.
 
 A Go 1.26 toolchain, C toolchain, Python 3.12+, curl and the platform's wasmvm support are required.
 
+The first build needs authenticated Git access to `git@gitlab.com:thorchain/thornode-private.git`. `make prepare` can be run separately; build and test targets run it when needed. Preparation verifies the exact private commits and refuses a different remote or a dirty checkout.
+
 ```sh
+make prepare
 GOTOOLCHAIN=go1.26.10 make build
 GOTOOLCHAIN=go1.26.10 make test-mainnet test check-upstream
 ```

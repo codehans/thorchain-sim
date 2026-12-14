@@ -1,0 +1,17 @@
+{
+  "repository": "git@gitlab.com:thorchain/thornode-private.git",
+  "profiles": {
+    "develop": {
+      "branch": "sim/rujira-develop-2026-12",
+      "commit": "54d707b57a993e10596407502579396b6e085b3d",
+      "wasmd": "wasmd",
+      "link": "thornode"
+    },
+    "mainnet": {
+      "branch": "sim/rujira-mainnet-3.21-2026-12",
+      "commit": "c48e4f99f0e39003db1afd4e2e0701af74f7cffc",
+      "wasmd": "mainnet/wasmd",
+      "link": "mainnet/thornode"
+    }
+  }
+}

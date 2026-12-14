@@ -1,10 +1,11 @@
 {
   "profile": "mainnet",
   "thornode": {
-    "repository": "https://gitlab.com/thorchain/thornode",
-    "commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
-    "license": "thornode/LICENSE",
-    "import": "GitLab repository archive of deployed commit",
+    "repository": "git@gitlab.com:thorchain/thornode-private.git",
+    "commit": "c48e4f99f0e39003db1afd4e2e0701af74f7cffc",
+    "base_commit": "31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5",
+    "license": "private THORNode checkout/LICENSE",
+    "import": "authenticated private simulator branch based on deployed commit",
     "release": "3.21.0",
     "published_tag": "v3.21.0",
     "published_tag_commit": "909528f18d62dea894cddd7461d58f1b003371e7",

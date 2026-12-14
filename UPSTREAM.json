@@ -1,9 +1,10 @@
 {
   "thornode": {
-    "repository": "https://gitlab.com/thorchain/thornode",
-    "commit": "d76a95e8769ea4f85e9509b77f4dc9c26e6bd6fd",
-    "license": "thornode/LICENSE",
-    "import": "GitLab develop archive; simulation hooks reapplied"
+    "repository": "git@gitlab.com:thorchain/thornode-private.git",
+    "commit": "54d707b57a993e10596407502579396b6e085b3d",
+    "base_commit": "d76a95e8769ea4f85e9509b77f4dc9c26e6bd6fd",
+    "license": "private THORNode checkout/LICENSE",
+    "import": "authenticated private simulator branch"
   },
   "wasmd": {
     "repository": "https://github.com/CosmWasm/wasmd",
