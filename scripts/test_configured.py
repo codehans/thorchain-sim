@@ -1,0 +1,59 @@
+"""Safety checks for composing private THORNode and public WASM sources."""
+
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import configured
+
+
+class ConfiguredBuildTests(unittest.TestCase):
+    def setUp(self):
+        self.scratch = Path(tempfile.mkdtemp(dir=configured.ROOT / ".data"))
+
+    def tearDown(self):
+        shutil.rmtree(self.scratch)
+
+    def test_public_checkout_cannot_supply_private_source(self):
+        with self.assertRaisesRegex(ValueError, "thornode-private"):
+            configured.authorized_source(str(configured.ROOT),
+                                         "git@gitlab.com:thorchain/thornode-private.git")
+
+    def test_wasmd_hooks_preserve_new_upstream_code_and_reject_changed_sites(self):
+        base = self.scratch / "base"
+        target = self.scratch / "target"
+        hooks = self.scratch / "hooks"
+        for root, content in ((base, "original"), (target, "original"), (hooks, "hook")):
+            keeper = root / "x/wasm/keeper"
+            keeper.mkdir(parents=True)
+            (keeper / "keeper.go").write_text(content)
+            (root / "go.mod").write_text("module github.com/CosmWasm/wasmd\n")
+        (target / "x/wasm/new-release.go").write_text("new upstream behavior")
+        config = {"wasmd_hooks_base": "base", "wasmd_version": "target",
+                  "wasmd_hooks": str(hooks)}
+        with patch.object(configured, "module_source", side_effect=lambda version: self.scratch / version):
+            configured.prepare_wasmd(config, self.scratch / "combined")
+            self.assertEqual("hook", (self.scratch / "combined/x/wasm/keeper/keeper.go").read_text())
+            self.assertEqual("new upstream behavior",
+                             (self.scratch / "combined/x/wasm/new-release.go").read_text())
+            (target / "x/wasm/keeper/keeper.go").write_text("changed upstream behavior")
+            with self.assertRaisesRegex(ValueError, "changed a hook site"):
+                configured.prepare_wasmd(config, self.scratch / "rejected")
+
+    def test_run_rejects_binary_built_for_another_version(self):
+        config = configured.read_config(configured.DEFAULT_CONFIG).copy()
+        config["binary"] = str(self.scratch / "thornode-sim")
+        binary = Path(config["binary"])
+        binary.write_bytes(b"not executed")
+        manifest = configured.manifest_for(config, "a" * 40, "b" * 40)
+        manifest["version"] = "3.21.0"
+        configured.binary_manifest_path(config).write_text(json.dumps(manifest))
+        with self.assertRaisesRegex(ValueError, "different version"):
+            configured.run(config, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

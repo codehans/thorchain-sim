@@ -4,12 +4,14 @@ import argparse
 import base64
 import hashlib
 import json
+import os
 from pathlib import Path, PurePosixPath
 import re
 import subprocess
 import tarfile
 import time
 import urllib.request
+from configured import read_config, inside_root, DEFAULT_CONFIG
 
 ROOT = Path(__file__).resolve().parent.parent
 RPC = "https://gateway.liquify.com/chain/thorchain_rpc"
@@ -46,16 +48,18 @@ def update_toml(path, section, key, value):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--home", type=Path, default=ROOT / ".data" / "mainnet" / "node")
+    parser.add_argument("--config", type=Path, default=Path(os.environ.get("RUJIRA_SIM_CONFIG", DEFAULT_CONFIG)))
+    parser.add_argument("--home", type=Path)
     parser.add_argument("--snapshot", type=Path)
     args = parser.parse_args()
-    home = args.home.resolve()
+    sim_config = read_config(args.config)
+    home = (args.home or inside_root(sim_config["node_home"])).resolve()
     if home == Path.home() / ".thornode":
         raise SystemExit("Use a dedicated simulator home; ~/.thornode is never modified")
-    binary = ROOT / "bin" / "thornode-sim-mainnet"
+    binary = inside_root(sim_config["binary"])
     version = read_json(API + "/thorchain/version")
-    if version["current"] != "3.21.0":
-        raise SystemExit(f"Mainnet is now {version['current']}; update the release profile before syncing")
+    if version["current"] != sim_config["version"]:
+        raise SystemExit(f"Mainnet is now {version['current']}; configured release is {sim_config['version']}")
     if not (home / "config" / "config.toml").exists():
         subprocess.run([str(binary), "init", "rujira-sim", "--chain-id", "thorchain-1", "--home", str(home)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     genesis_path = home / "config" / "genesis.json"
@@ -82,7 +86,7 @@ def main():
             raise SystemExit("Genesis has the wrong chain ID")
         genesis_path.write_bytes(genesis)
         provenance_path.write_text(json.dumps({"genesis_source": RPC + "/genesis_chunked", "genesis_sha256": hashlib.sha256(genesis).hexdigest(),
-            "chain_id": "thorchain-1", "release": version, "p2p_source": "mainnet/thornode/config/default.yaml", "persistent_peer": STATE_SYNC_PEER}, indent=2) + "\n")
+            "chain_id": "thorchain-1", "release": version, "p2p_source": "configured private THORNode", "persistent_peer": STATE_SYNC_PEER}, indent=2) + "\n")
     config = home / "config" / "config.toml"
     update_toml(config, "rpc", "laddr", '"tcp://127.0.0.1:26657"')
     update_toml(config, "p2p", "laddr", '"tcp://127.0.0.1:26656"')

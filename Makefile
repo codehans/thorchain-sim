@@ -5,13 +5,15 @@ MAINNET_COMMIT := 31bc1ae34ee6486e8ae7a2aca4e2db5a0a6ca5a5
 DEVELOP_LDFLAGS := -X gitlab.com/thorchain/thornode/v3/constants.Version=3.20.0 -X gitlab.com/thorchain/thornode/v3/constants.GitCommit=$(DEVELOP_COMMIT) -X github.com/cosmos/cosmos-sdk/version.Name=RujiraSim -X github.com/cosmos/cosmos-sdk/version.AppName=thornode-sim -X github.com/cosmos/cosmos-sdk/version.Version=3.20.0 -X github.com/cosmos/cosmos-sdk/version.Commit=$(DEVELOP_COMMIT)
 MAINNET_LDFLAGS := -X gitlab.com/thorchain/thornode/v3/constants.Version=3.21.0 -X gitlab.com/thorchain/thornode/v3/constants.GitCommit=$(MAINNET_COMMIT) -X github.com/cosmos/cosmos-sdk/version.Name=RujiraSim -X github.com/cosmos/cosmos-sdk/version.AppName=thornode-sim-mainnet -X github.com/cosmos/cosmos-sdk/version.Version=3.21.0 -X github.com/cosmos/cosmos-sdk/version.Commit=$(MAINNET_COMMIT)
 
-.PHONY: prepare prepare-develop prepare-mainnet build build-develop build-mainnet test test-mainnet check-upstream
+.PHONY: prepare prepare-develop prepare-mainnet build build-configured build-develop build-mainnet test test-mainnet check-upstream
 prepare: prepare-mainnet prepare-develop
 prepare-develop:
 	python3 scripts/prepare-thornode.py --profile develop
 prepare-mainnet:
 	python3 scripts/prepare-thornode.py --profile mainnet
-build: build-mainnet build-develop
+build: build-configured
+build-configured:
+	python3 scripts/configured.py build
 build-develop: prepare-develop
 	mkdir -p bin
 	cd thornode && $(GO) build $(GOFLAGS) -tags mainnet -trimpath -ldflags '$(DEVELOP_LDFLAGS)' -o ../bin/thornode-sim ./cmd/thornode

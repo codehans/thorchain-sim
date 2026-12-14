@@ -1,0 +1,18 @@
+{
+  "repository": "git@gitlab.com:thorchain/thornode-private.git",
+  "ref": "v3.22.0",
+  "version": "3.22.0",
+  "hooks_base": "e4179616ff359fe21b9b0fe5bf66a748189a5fbf",
+  "hooks_ref": "081d3711dbbff4791f40de672015fe176683d51d",
+  "wasmd_version": "v0.54.12",
+  "wasmd_hooks_base": "v0.54.10",
+  "wasmd_hooks": "mainnet/wasmd",
+  "build_tags": ["mainnet"],
+  "native_library": "lib/libzec.a",
+  "native_build": ["make", "zec-lib"],
+  "binary": ".data/configured/bin/thornode-sim",
+  "node_home": ".data/configured/mainnet-3.22/node",
+  "cache_dir": ".data/configured/mainnet-3.22/wasm-cache",
+  "rpc_listen": "tcp://127.0.0.1:26657",
+  "run_args": ["--api.enable=false", "--grpc.enable=false", "--ebifrost.enable=false"]
+}
