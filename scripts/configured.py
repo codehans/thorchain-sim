@@ -74,6 +74,8 @@ def read_config(path):
         or not all(isinstance(x, str) and x for x in config["native_build"])
     ):
         raise ValueError("native_build must be an argument list")
+    if config.get("rust_toolchain") and not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", config["rust_toolchain"]):
+        raise ValueError("rust_toolchain must be a pinned installed Rust release")
     return config
 
 
@@ -107,6 +109,7 @@ def manifest_for(config, source_commit, hook_commit):
             "source_commit": source_commit, "hooks_base": config["hooks_base"],
             "hooks_ref": config["hooks_ref"], "hooks_commit": hook_commit,
             "build_tags": config["build_tags"],
+            "rust_toolchain": config.get("rust_toolchain"),
             "wasmd_version": config["wasmd_version"],
             "wasmd_hooks_base": config["wasmd_hooks_base"],
             "wasmd_hooks": config["wasmd_hooks"],
@@ -242,6 +245,10 @@ def build(config, source_argument, test=False):
                         raise ValueError(f"native library missing in private checkout: {library}")
                     native_env = env.copy()
                     native_env.setdefault("ZEC_SKIP_BINDGEN", "1")
+                    if config.get("rust_toolchain"):
+                        cargo = command("rustup", "which", "cargo", "--toolchain",
+                                        config["rust_toolchain"], capture=True).decode().strip()
+                        native_env["PATH"] = str(Path(cargo).parent) + os.pathsep + native_env.get("PATH", "")
                     try:
                         command(*config["native_build"], cwd=checkout, env=native_env, capture=True)
                     except subprocess.CalledProcessError as exc:
@@ -294,8 +301,8 @@ def run(config, arguments):
         raise ValueError("configured simulator binary is missing; build it first")
     manifest = json.loads(binary_manifest_path(config).read_text())
     for key in ("ref", "version", "hooks_base", "hooks_ref", "build_tags",
-                "wasmd_version", "wasmd_hooks_base", "wasmd_hooks"):
-        if manifest.get(key) != config[key]:
+                "wasmd_version", "wasmd_hooks_base", "wasmd_hooks", "rust_toolchain"):
+        if manifest.get(key) != config.get(key):
             raise ValueError(f"binary was built with a different {key}; rebuild before running")
     if manifest.get("harness_sha256") != harness_digest():
         raise ValueError("the version-neutral harness changed; rebuild before running")

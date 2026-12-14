@@ -10,6 +10,7 @@
   "build_tags": ["mainnet"],
   "native_library": "lib/libzec.a",
   "native_build": ["make", "zec-lib"],
+  "rust_toolchain": "1.95.0",
   "binary": ".data/configured/bin/thornode-sim",
   "node_home": ".data/configured/mainnet-3.22/node",
   "cache_dir": ".data/configured/mainnet-3.22/wasm-cache",

@@ -8,6 +8,8 @@ This repository contains simulator tooling and two public `wasmd` forks. THORNod
 
 The build tool authenticates through each developer's access to `thorchain/thornode-private`. It clones the selected release into ignored `.data`, calculates the simulator patch from two refs in that *private* repository, and applies it to the disposable clone. The [version-neutral Go module](harness/go.mod) supplies endpoint names and alias handling; the private shim connects it to THORNode's app, keepers, scheduler and CLI. Public wasmd comes from Go's verified module cache; only simulator hook files are overlaid onto it, and changed upstream hook sites fail closed. This public repository contains the reusable module and build tool, not THORNode source or the private shim. A local clone is accepted via `THORNODE_PRIVATE_SOURCE` only when its `origin` is the same private repository. The private repository's generated native libraries, if required, are built in the disposable clone.
 
+The 3.22 configuration selects an installed Rust toolchain for its Zcash static library. Install that configured toolchain with `rustup` before the first build; later builds reuse a local source keyed library cache.
+
 ```sh
 python3 scripts/configured.py build
 python3 scripts/configured.py build --test # also run the composed simulator tests
