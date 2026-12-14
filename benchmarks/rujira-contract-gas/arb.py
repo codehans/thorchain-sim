@@ -106,7 +106,7 @@ def render(report, version, diagnostic):
     return "\n".join(lines) + "\n"
 
 
-def artifacts(manifest, dest):
+def artifacts(manifest, dest, contracts=("fin", "arb")):
     """Stage only local copies, then measure exactly the hashed bytes."""
     inputs = json.loads(manifest.read_text())
     paths = {}
@@ -115,7 +115,7 @@ def artifacts(manifest, dest):
         if not entry["source"].strip():
             raise ValueError(f"{build}: missing revision or code IDs")
         paths[build] = {}
-        for contract in ("fin", "arb"):
+        for contract in contracts:
             info = entry[contract]
             path = manifest.parent / info["path"]
             staged = dest / f"{build}-{contract}.wasm"
