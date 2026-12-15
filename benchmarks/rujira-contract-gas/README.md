@@ -17,6 +17,8 @@ python3 scripts/configured.py build --source /absolute/thornode-private-checkout
 
 The configured source clone must contain the release and shim refs selected by `SIM_CONFIG.json`. The output directory must not exist yet. If a build changes an economic outcome, the comparison is written and the command exits with code 2 for review. The separate historical runners below remain for fixed 3.21 profiles.
 
+On WSL mounted drives, keep Go's linker scratch directory on a Linux filesystem, for example `GOTMPDIR=/tmp`; the linker cannot set timestamps on some mounted-drive files. The Go toolchain also needs read access to THORNode's pinned private modules. Keep private source, credentials and Wasm outside this repository.
+
 | Suite | Coverage | Metric |
 | --- | --- | --- |
 | [THORChain Arb](arb.md) | Public FIN Arb calls, both trade directions, queued swaps, shared and independent pools, and batches of up to 20 markets | Per-job gas, all scheduled work, peak block, total window and extra gas over the same blocks without Arb |
