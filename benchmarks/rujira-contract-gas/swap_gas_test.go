@@ -9,6 +9,7 @@ import (
 	"strconv"
 	"strings"
 	"testing"
+	"time"
 
 	storetypes "cosmossdk.io/store/types"
 	wasmkeeper "github.com/CosmWasm/wasmd/x/wasm/keeper"
@@ -346,5 +347,49 @@ func measureSwapQuotes(t *testing.T, app *THORChainApp, ctx sdk.Context, fin, ma
 		t.Logf("SWAP_GAS %s", swapJSON(t, map[string]any{"case": fmt.Sprintf("book-%d", n),
 			"status": "ok", "gas": metered.GasMeter().GasConsumed(), "base": len(book.Base), "quote": len(book.Quote),
 			"levels": fmt.Sprintf("%x", sha256.Sum256(buf))}))
+	}
+	measureBookLatency(t, app, ctx, fin)
+}
+
+// Measure warm FIN book reads and the same tier-bound fallback sequence as the
+// API. This wall time is local simulator time; it does not include API or network
+// latency. Separate log rows keep nondeterministic time out of gas comparisons.
+func measureBookLatency(t *testing.T, app *THORChainApp, ctx sdk.Context, fin sdk.AccAddress) {
+	for _, requested := range []int{20, 255} {
+		var expected [32]byte
+		for repetition := 1; repetition <= 7; repetition++ {
+			limit := requested
+			var elapsed int64
+			var gas uint64
+			var attempts []int
+			for {
+				metered := ctx.WithGasMeter(storetypes.NewGasMeter(200_000_000))
+				msg := swapJSON(t, map[string]any{"book": map[string]int{"limit": limit}})
+				started := time.Now()
+				buf, err := app.WasmKeeper.QuerySmart(metered, fin, msg)
+				elapsed += time.Since(started).Nanoseconds()
+				gas += metered.GasMeter().GasConsumed()
+				attempts = append(attempts, limit)
+				if err != nil {
+					require.Contains(t, err.Error(), "market maker quote tier bound reached")
+					require.Greater(t, limit, 1)
+					limit /= 2
+					continue
+				}
+				var book struct{ Base, Quote []json.RawMessage }
+				require.NoError(t, json.Unmarshal(buf, &book))
+				digest := sha256.Sum256(buf)
+				if repetition > 1 {
+					require.Equal(t, expected, digest)
+				}
+				expected = digest
+				t.Logf("BOOK_LATENCY %s", swapJSON(t, map[string]any{
+					"requested": requested, "repetition": repetition, "attempts": attempts,
+					"elapsed_ns": elapsed, "gas": gas, "base": len(book.Base),
+					"quote": len(book.Quote), "book_sha256": fmt.Sprintf("%x", digest),
+				}))
+				break
+			}
+		}
 	}
 }
