@@ -22,7 +22,7 @@ Each market schedules four preparation jobs and one FIN job. With ten scheduler 
 
 ## Run locally
 
-Use a clean simulator checkout with Go, GNU Make, Python 3 and access to the private simulator profile. For a configured release, use the [shared configured command](README.md#configured-arb-and-swap-comparison). Supply a local manifest with paths relative to that file or absolute paths. Obtain each SHA-256 independently from the chain code record or the candidate build manifest.
+Use a clean simulator checkout with Go, GNU Make, Python 3 and access to the private simulator profile. For a configured release, use the [shared configured command](README.md#configured-comparisons). Supply a local manifest with paths relative to that file or absolute paths. Obtain each SHA-256 independently from the chain code record or the candidate build manifest.
 
 ```json
 {

@@ -1,0 +1,30 @@
+# FIN performance
+
+Run 16 cases against deployed and candidate FIN and THORChain Swap Wasm. Each build uses the same synthetic market and THORNode runtime. The [Swap suite](swap.md) covers trades that actually consume Swap liquidity.
+
+| Workload | What changes | What the fixture checks |
+| --- | --- | --- |
+| Overlapping CCL positions | 2, 10, 50, 100 or 200 LPs share the same 200 BTC and 400 RUNE. The trader spends 1 RUNE. | Every position gives up BTC, receives RUNE and earns a fee. The runner compares a digest of those balances across builds. |
+| Internal arbitrage | The oracle moves from 2 to 2.06, crossing a fixed ask at 2.02. Both runs place the same resting bid at 1.90. | Only the crossed book produces an arbitrage event, trades and proceeds. The incoming order stays unfilled. |
+| Book depth | Request 20, 100 or 255 levels per side from the same 255-level fixed book. | Both sides must return exactly the requested number of distinct, funded levels. The runner compares response sizes and hashes. |
+| Small swap | Spend 100 RUNE at the same best ask with 1, 32, 128 or 255 fixed levels per side. | Exactly one fixed trade fills. Payment, receipt and fees match the one-level case. |
+| Unused Swap maker | Repeat that trade with the maker disabled and enabled. | The funded maker has a quote. Only the enabled run queries it. The fixed order wins and the trader receives the same amount. |
+
+## Run locally
+
+Add `--fin` to the [configured comparison](README.md#configured-comparisons) or use the standalone command below. Supply the [Swap manifest](swap.md#run-locally) with the two source labels and independently verified FIN and Swap hashes. This suite ignores any Vault entry.
+
+```bash
+export CARGO_TARGET_DIR=/absolute/large-disk/cargo-target
+python3 scripts/configured.py build --source /absolute/thornode-private-checkout \
+  --post-build python3 benchmarks/rujira-contract-gas/fin.py \
+  --version 3.22.0 /absolute/swap-inputs.json /absolute/new-results-directory
+```
+
+Set `--version` to the version selected in `SIM_CONFIG.json`. Use a new results directory outside this repository. Open `comparison.md` for the table or `comparison.json` for individual outcomes. The run writes build pins to `metadata.json` and raw timings to each build's logs. Review any changed outcome before comparing gas. The runner exits with code 2 for those rows.
+
+## Reading the numbers
+
+- The market uses artificial prices of 1 for RUNE and 2 for BTC before the oracle move. The 100 RUNE trade represents $100 at the fixture price. All balances are synthetic.
+- Each observation starts from a fresh copy of the same state. SDK gas includes internal reads during FIN execution or the direct book query. Funding, order setup, post-trade checks, transaction signing and EndBlock work are excluded. The 100 million gas ceiling is a local measurement limit.
+- Each independent run discards one warm-up per case and takes ten samples. Gas and outcomes must repeat across both runs. The median and nearest-rank p95 use all 20 timed samples per build. Local timings depend on machine load and exclude API, network and client processing.

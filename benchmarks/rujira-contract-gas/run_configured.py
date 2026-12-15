@@ -15,6 +15,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--arb-manifest", type=Path, required=True)
     parser.add_argument("--swap-manifest", type=Path, required=True)
+    parser.add_argument("--fin", action="store_true",
+                        help="also measure FIN scaling with the FIN and Swap in --swap-manifest")
     parser.add_argument("--brune-manifest", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
@@ -23,6 +25,8 @@ def main():
     out.mkdir(parents=True, exist_ok=False)
     review = False
     suites = [("arb", args.arb_manifest), ("swap", args.swap_manifest)]
+    if args.fin:
+        suites.append(("fin", args.swap_manifest))
     if args.brune_manifest:
         suites.append(("brune", args.brune_manifest))
     for suite, manifest in suites:

@@ -25,7 +25,7 @@ For the vault cases the maker starts without the output asset. One vault holds 2
 
 ## Run locally
 
-For a configured release, use the [shared configured command](README.md#configured-arb-and-swap-comparison). Build or obtain all Wasm files separately. The JSON manifest contains `baseline` and `candidate`, each with a source label and a path and independently verified SHA-256 per contract. Paths can be absolute or relative to the manifest.
+For a configured release, use the [shared configured command](README.md#configured-comparisons). Build or obtain all Wasm files separately. The JSON manifest contains `baseline` and `candidate`, each with a source label and a path and independently verified SHA-256 per contract. Paths can be absolute or relative to the manifest.
 
 ```json
 {

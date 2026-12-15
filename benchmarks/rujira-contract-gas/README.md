@@ -2,9 +2,11 @@
 
 These native Go fixtures measure contract execution SDK gas in a pinned THORNode simulator profile. They use synthetic funded state and explicit Wasm files. Nothing is broadcast to a chain. The fixtures and runner live here; dated deployed baselines, artifact hashes and review conclusions live in [security-reports/performance](https://gitlab.com/team-rujira/security-reports/-/tree/main/performance). Running this suite is optional and is not a CI or merge gate.
 
-## Configured Arb, Swap and bRUNE comparison
+## Configured comparisons
 
-The [configured build](../../scripts/configured.py) composes the selected private THORNode source and shim in a temporary checkout. `--post-build` runs the [Arb and Swap comparisons](run_configured.py), plus bRUNE when `--brune-manifest` is supplied, before that checkout is removed. Use absolute Wasm manifest and result paths outside the Git tree. Both builds in each manifest run on the same configured THORNode version and source. The result metadata records its exact source, shim and Wasmd pins.
+The [configured build](../../scripts/configured.py) composes the selected private THORNode source and shim in a temporary checkout. The [runner](run_configured.py) compares Arb and Swap before that checkout is removed. Include `--fin` to run the [five FIN workloads](fin.md) with the same Swap manifest. Include `--brune-manifest` to measure bRUNE.
+
+Use absolute Wasm manifest and result paths outside the Git tree. Both builds in each manifest run on the same configured THORNode version and source. The result metadata records its exact source, shim and Wasmd pins.
 
 ```bash
 export CARGO_TARGET_DIR=/absolute/large-disk/cargo-target
@@ -12,6 +14,7 @@ python3 scripts/configured.py build --source /absolute/thornode-private-checkout
   --post-build python3 benchmarks/rujira-contract-gas/run_configured.py \
   --arb-manifest /absolute/arb-inputs.json \
   --swap-manifest /absolute/swap-inputs.json \
+  --fin \
   --brune-manifest /absolute/brune-inputs.json \
   --out /absolute/new-results-directory
 ```
@@ -22,6 +25,7 @@ On WSL mounted drives, keep Go's linker scratch directory on a Linux filesystem,
 
 | Suite | Coverage | Metric |
 | --- | --- | --- |
+| [FIN performance](fin.md) | Overlapping CCL positions, internal arbitrage after an oracle move, fully populated books, small swaps and unused Swap quotes | SDK gas, local median and p95 time, fills, fees, LP balances, book depth and maker query count |
 | [THORChain Arb](arb.md) | Public FIN Arb calls, both trade directions, queued swaps, shared and independent pools, and batches of up to 20 markets | Per-job gas, all scheduled work, peak block, total window and extra gas over the same blocks without Arb |
 | [THORChain Swap comparison](swap.md) | Replays the mixed cases below, adds reverse queue loads, deep quotes and book reads, maker-only trades, a two-pool route, a burst of buys and Ghost Vault borrowing | FIN execution, native settlement, maker quote and execution, and next-block repayment gas |
 | [bRUNE comparison](brune.md) | Deployed and candidate bRUNE Wasm with the same FIN Wasm: maker fills and non-selected quotes, 1/69 nodes, 32 trades in one or successive blocks, real native LEAVE refund and post-return sale, and revenue recognition then payment after a quiet period | Whole FIN trade gas, native LEAVE gas, peak trade, total burst, pending rewards and staking payment |
