@@ -226,6 +226,8 @@ def build(config, source_argument, test=False, post_build=None):
         target = resolve_ref(checkout, config["ref"])
         hook_commit = resolve_ref(checkout, config["hooks_ref"])
         command("git", "-C", str(checkout), "checkout", "--quiet", "--detach", target)
+        # Refresh stat data before applying the shim on mounted filesystems.
+        command("git", "-C", str(checkout), "update-index", "--refresh")
         patch = command("git", "diff", "--binary", config["hooks_base"], hook_commit,
                         cwd=checkout, capture=True)
         command("git", "merge-base", "--is-ancestor", config["hooks_base"], hook_commit, cwd=checkout)
