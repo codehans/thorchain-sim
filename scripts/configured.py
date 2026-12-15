@@ -267,7 +267,21 @@ def build(config, source_argument, test=False, post_build=None):
                                         config["rust_toolchain"], capture=True).decode().strip()
                         native_env["PATH"] = str(Path(cargo).parent) + os.pathsep + native_env.get("PATH", "")
                     try:
-                        command(*config["native_build"], cwd=checkout, env=native_env, capture=True)
+                        if (native_env.get("CARGO_TARGET_DIR")
+                                and config["native_build"] == ["make", "zec-lib"]):
+                            # THORNode's ZEC build script assumes Cargo's default
+                            # target directory. Keep the Cargo cache on the selected
+                            # drive, then place the library where the Go build needs it.
+                            native_env["RUSTFLAGS"] = "-C prefer-dynamic=no"
+                            command("cargo", "build", "--release", "--no-default-features",
+                                    "--features", "uniffi", cwd=checkout / "chain/zec",
+                                    env=native_env, capture=True)
+                            target_lib = Path(native_env["CARGO_TARGET_DIR"]).resolve() / "release/libzec.a"
+                            if not target_lib.is_file():
+                                raise ValueError(f"native library missing after Cargo build: {target_lib}")
+                            shutil.copy2(target_lib, lib_path)
+                        else:
+                            command(*config["native_build"], cwd=checkout, env=native_env, capture=True)
                     except subprocess.CalledProcessError as exc:
                         detail = (exc.stderr or b"").decode(errors="replace").strip()
                         raise ValueError(f"native library build failed: {detail}") from exc
