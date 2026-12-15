@@ -12,7 +12,6 @@ import (
 	storetypes "cosmossdk.io/store/types"
 	wasmkeeper "github.com/CosmWasm/wasmd/x/wasm/keeper"
 	wasmtypes "github.com/CosmWasm/wasmd/x/wasm/types"
-	"github.com/cosmos/cosmos-sdk/runtime"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/stretchr/testify/require"
 	"gitlab.com/thorchain/thornode/v3/common"
@@ -138,8 +137,8 @@ func TestMixedFINLiquidityGas(t *testing.T) {
 		require.NoError(t, app.ThorchainKeeper.SetNodeAccount(ctx, node))
 	}
 	managers := thorchain.NewManagers(app.ThorchainKeeper, app.appCodec,
-		runtime.NewKVStoreService(app.keys[thortypes.StoreKey]), app.BankKeeper,
-		app.AccountKeeper, app.UpgradeKeeper, app.WasmKeeper)
+		app.keys[thortypes.StoreKey], app.BankKeeper,
+		app.AccountKeeper, app.UpgradeKeeper, &app.WasmKeeper, &thorchain.Tracer{})
 	require.NoError(t, managers.LoadManagerIfNecessary(ctx))
 	ctx = thorchain.WithSimulationManager(ctx, managers)
 

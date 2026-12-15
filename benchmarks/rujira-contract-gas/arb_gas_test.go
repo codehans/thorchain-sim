@@ -10,7 +10,6 @@ import (
 	"testing"
 
 	wasmkeeper "github.com/CosmWasm/wasmd/x/wasm/keeper"
-	"github.com/cosmos/cosmos-sdk/runtime"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/stretchr/testify/require"
 	"gitlab.com/thorchain/thornode/v3/common"
@@ -179,7 +178,7 @@ func measureArbGas(t *testing.T, c arbGasCase, finWasm, arbWasm []byte) {
 	trader := rujiraSimulationAddress("arb-bench-queue")
 	if c.queue > 0 {
 		fund(trader, sdk.NewInt64Coin("rune", int64(c.queue)*5_000_000))
-		mgr := thorchain.NewManagers(app.ThorchainKeeper, app.appCodec, runtime.NewKVStoreService(app.keys[types.StoreKey]), app.BankKeeper, app.AccountKeeper, app.UpgradeKeeper, app.WasmKeeper)
+		mgr := thorchain.NewManagers(app.ThorchainKeeper, app.appCodec, app.keys[types.StoreKey], app.BankKeeper, app.AccountKeeper, app.UpgradeKeeper, &app.WasmKeeper, &thorchain.Tracer{})
 		require.NoError(t, mgr.LoadManagerIfNecessary(ctx))
 		for i := 0; i < c.queue; i++ {
 			deposit := types.NewMsgDeposit(common.Coins{common.NewCoin(common.RuneAsset(), cosmos.NewUint(5_000_000))}, "=:BTC-BTC:"+trader.String()+":0/1/1", trader)
