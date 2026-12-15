@@ -167,7 +167,7 @@ func measureSwap(t *testing.T, c swapScenario) {
 		// Manager initialization writes native setup state. Isolate that work
 		// and verify both that queries are read-only and the parent is unchanged.
 		queries, _ := ctx.CacheContext()
-		manager := thorchain.NewManagers(app.ThorchainKeeper, app.appCodec, app.keys[types.StoreKey], app.BankKeeper, app.AccountKeeper, app.UpgradeKeeper, &app.WasmKeeper, &thorchain.Tracer{})
+		manager := thorchain.NewManagers(app.ThorchainKeeper, app.appCodec, app.keys[types.StoreKey], app.BankKeeper, app.AccountKeeper, app.UpgradeKeeper, app.WasmKeeper, &thorchain.Tracer{})
 		require.NoError(t, manager.LoadManagerIfNecessary(queries))
 		queries = thorchain.WithSimulationManager(queries, manager)
 		ready := simulationStateDigest(app, queries)

@@ -138,7 +138,7 @@ func TestMixedFINLiquidityGas(t *testing.T) {
 	}
 	managers := thorchain.NewManagers(app.ThorchainKeeper, app.appCodec,
 		app.keys[thortypes.StoreKey], app.BankKeeper,
-		app.AccountKeeper, app.UpgradeKeeper, &app.WasmKeeper, &thorchain.Tracer{})
+		app.AccountKeeper, app.UpgradeKeeper, app.WasmKeeper, &thorchain.Tracer{})
 	require.NoError(t, managers.LoadManagerIfNecessary(ctx))
 	ctx = thorchain.WithSimulationManager(ctx, managers)
 
