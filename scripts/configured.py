@@ -241,7 +241,8 @@ def build(config, source_argument, test=False, post_build=None):
             raise ValueError("simulator shim does not apply to this THORNode ref; "
                              f"select a compatible private hook ref: {detail}") from exc
         prepare_wasmd(config, stage / "wasmd")
-        (stage / "harness").symlink_to(ROOT / "harness", target_is_directory=True)
+        # A copy also works on mounted drives that do not support symlinks.
+        shutil.copytree(ROOT / "harness", stage / "harness")
         command("go", "mod", "edit",
                 "-require=github.com/codehans/thorchain-sim/harness@v0.0.0",
                 "-replace=github.com/codehans/thorchain-sim/harness=../harness",
