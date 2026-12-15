@@ -64,7 +64,7 @@ func TestMixedFINLiquidityGas(t *testing.T) {
 	swapCode, err := os.ReadFile(swapPath)
 	require.NoError(t, err)
 
-	app, ctx := simulationPerformanceFixture(t)
+	app, ctx := simulationFixture(t)
 	ctx = ctx.WithChainID("thorchain-1").WithBlockHeight(28618201)
 	app.ThorchainKeeper.SetMimir(ctx, "WasmArbSlipMinBps", 0)
 	require.NoError(t, app.ThorchainKeeper.SetPrice(ctx, thortypes.OraclePrice{Symbol: "BTC", Price: "2"}))
