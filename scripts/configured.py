@@ -201,7 +201,21 @@ def native_cache_path(checkout):
     return inside_root(".data/configured/native-cache") / (digest.hexdigest() + ".a")
 
 
-def build(config, source_argument, test=False):
+def run_post_build(argv, checkout, config, target, hook_commit, ldflags, env, stage):
+    """Run local tooling while the composed private source still exists."""
+    context = {
+        "node": str(checkout), "version": config["version"],
+        "source_commit": target, "hooks_commit": hook_commit,
+        "wasmd_version": config["wasmd_version"],
+        "build_tags": config["build_tags"], "ldflags": ldflags,
+    }
+    path = stage / "composed-context.json"
+    path.write_text(json.dumps(context, indent=2) + "\n")
+    command(*argv, cwd=ROOT,
+            env=dict(env, RUJIRA_SIM_COMPOSED_CONTEXT=str(path)))
+
+
+def build(config, source_argument, test=False, post_build=None):
     source = authorized_source(source_argument, config["repository"])
     work_parent = inside_root(".data/configured/work")
     work_parent.mkdir(parents=True, exist_ok=True)
@@ -291,6 +305,8 @@ def build(config, source_argument, test=False):
         tmp.write_text(json.dumps(manifest_for(config, target, hook_commit), indent=2) + "\n")
         os.replace(tmp, manifest)
         print(f"built {config['version']} from private ref {target[:12]} with shim {hook_commit[:12]}")
+        if post_build:
+            run_post_build(post_build, checkout, config, target, hook_commit, ldflags, env, stage)
     finally:
         shutil.rmtree(stage)
 
@@ -323,12 +339,15 @@ def main():
     build_parser = sub.add_parser("build", help="build from the configured private source and shim refs")
     build_parser.add_argument("--source", default=os.environ.get("THORNODE_PRIVATE_SOURCE"))
     build_parser.add_argument("--test", action="store_true", help="run simulator integration tests on the composed source")
+    build_parser.add_argument("--post-build", nargs=argparse.REMAINDER,
+                              help="run a local command against the composed source before cleanup")
     run_parser = sub.add_parser("run", help="run the binary matching this configuration")
     run_parser.add_argument("args", nargs=argparse.REMAINDER)
     args = parser.parse_args()
     config = read_config(args.config)
     if args.action == "build":
-        build(config, args.source or config["repository"], test=args.test)
+        build(config, args.source or config["repository"], test=args.test,
+              post_build=args.post_build)
     else:
         run(config, args.args[1:] if args.args[:1] == ["--"] else args.args)
 

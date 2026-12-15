@@ -1,9 +1,11 @@
 """Check the Arb runner without a THORNode checkout or any Wasm."""
 import copy
 import json
+import os
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import arb
 
@@ -87,6 +89,27 @@ class ArbTest(unittest.TestCase):
     def test_wrong_release_fails_before_preparing_node(self):
         with self.assertRaisesRegex(SystemExit, "No run started"):
             arb.verify_profile("wrong-version")
+
+    def test_configured_profile_uses_the_composed_source_and_release(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            node = root / "thornode"
+            (node / "app").mkdir(parents=True)
+            context = root / "context.json"
+            context.write_text(json.dumps({
+                "node": str(node), "version": "3.22.0", "source_commit": "a" * 40,
+                "hooks_commit": "b" * 40, "wasmd_version": "v0.54.12",
+                "ldflags": "-X version=3.22.0", "build_tags": ["mainnet"],
+            }))
+            with patch.dict(os.environ, RUJIRA_SIM_COMPOSED_CONTEXT=str(context)):
+                with self.assertRaisesRegex(SystemExit, "No run started"):
+                    arb.verify_profile("3.21.0")
+                with patch.object(arb, "output", side_effect=["a" * 40, "v2.2.9"]):
+                    actual, source, flags = arb.verify_profile("3.22.0")
+            self.assertEqual(node, actual)
+            self.assertEqual("a" * 40, source["thornode"]["commit"])
+            self.assertEqual("v0.54.12", source["wasmd"]["version"])
+            self.assertEqual("-X version=3.22.0", flags)
 
 
 if __name__ == "__main__":

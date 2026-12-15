@@ -163,18 +163,19 @@ def overlay(stage, node, version):
     # Align only that test constant in a temporary overlay. Never alter node logic.
     mixed = node / "app/simulation_mixed_liquidity_test.go"
     replacement = {str(node / "app/rujira_swap_gas_test.go"): str(SUITE)}
-    source = mixed.read_text()
+    fixture = mixed if mixed.is_file() else HERE / "mixed_fin_gas_test.go"
+    source = fixture.read_text()
     text, count = re.subn(r'(?m)^(\s*node\.Version\s*=\s*)"\d+\.\d+\.\d+"$',
                           lambda m: m[1] + json.dumps(version), source)
     if count > 1:
         raise ValueError("unexpected mixed fixture version assignments")
-    effective = mixed
-    if text != source:
+    effective = fixture
+    if text != source or fixture != mixed:
         effective = stage / mixed.name
         effective.write_text(text)
         replacement[str(mixed)] = str(effective)
     arb.save(stage / "overlay.json", {"Replace": replacement})
-    return {"mixed_original": arb.sha(mixed), "mixed_effective": arb.sha(effective),
+    return {"mixed_original": arb.sha(fixture), "mixed_effective": arb.sha(effective),
             "validator_override": text != source}
 
 
@@ -237,6 +238,12 @@ def main():
             "fixture_sha256": arb.sha(SUITE), "runner_sha256": arb.sha(Path(__file__)),
             "helpers_sha256": arb.sha(Path(arb.__file__)), **overlay(stage, node, args.version),
         }
+        context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
+        if context_path:
+            meta["configured_profile"] = {
+                key: value for key, value in json.loads(Path(context_path).read_text()).items()
+                if key != "node"
+            }
         out.mkdir(parents=True, exist_ok=False)
         arb.save(out / "metadata.json", meta)
         binary = stage / "swap.test"

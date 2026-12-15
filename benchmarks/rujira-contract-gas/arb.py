@@ -128,6 +128,22 @@ def artifacts(manifest, dest, contracts=("fin", "arb")):
 
 
 def verify_profile(version):
+    context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
+    if context_path:
+        context = json.loads(Path(context_path).read_text())
+        if version != context["version"]:
+            raise SystemExit(f"Requested THORNode {version}, simulator pins {context['version']}. No run started.")
+        node = Path(context["node"]).resolve()
+        if (not (node / "app").is_dir() or
+                output("git", "rev-parse", "HEAD", cwd=node) != context["source_commit"]):
+            raise SystemExit("Composed THORNode source differs from the configured build")
+        upstream = {
+            "thornode": {"commit": context["source_commit"], "hooks_commit": context["hooks_commit"]},
+            "wasmd": {"version": context["wasmd_version"]},
+            "runtime": {"wasmvm": output("go", "list", "-m", "-f", "{{.Version}}",
+                                          "github.com/CosmWasm/wasmvm/v2", cwd=node)},
+        }
+        return node, upstream, context["ldflags"]
     upstream = json.loads((ROOT / "mainnet/UPSTREAM.json").read_text())
     pin = upstream["thornode"]
     if version != pin["release"]:
@@ -190,6 +206,12 @@ def main():
             "go": output("go", "version", cwd=node), "fixture_sha256": sha(SUITE),
             "runner_sha256": sha(Path(__file__)), "ldflags": flags, "repetitions": 2,
         }
+        context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
+        if context_path:
+            metadata["configured_profile"] = {
+                key: value for key, value in json.loads(Path(context_path).read_text()).items()
+                if key != "node"
+            }
         out.mkdir(parents=True, exist_ok=False)
         save(out / "metadata.json", metadata)
         # One binary, one native profile and the same Go overlay for both builds.

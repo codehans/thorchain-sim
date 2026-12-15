@@ -25,7 +25,7 @@ For the vault cases the maker starts without the output asset. One vault holds 2
 
 ## Run locally
 
-Prepare the mainnet profile using the simulator's normal GitLab access. Build or obtain all Wasm files separately. The JSON manifest contains `baseline` and `candidate`, each with a source label and a path and independently verified SHA-256 per contract. Paths can be absolute or relative to the manifest.
+For a configured release, use the [shared configured command](README.md#configured-arb-and-swap-comparison). Build or obtain all Wasm files separately. The JSON manifest contains `baseline` and `candidate`, each with a source label and a path and independently verified SHA-256 per contract. Paths can be absolute or relative to the manifest.
 
 ```json
 {
@@ -44,7 +44,7 @@ Prepare the mainnet profile using the simulator's normal GitLab access. Build or
 }
 ```
 
-From the simulator root with Go, GNU Make and Python 3 available, run
+For the historical fixed `mainnet/thornode` profile, run from the simulator root with Go, GNU Make and Python 3 available:
 
 ```bash
 make prepare-mainnet

@@ -112,6 +112,17 @@ class SwapTest(unittest.TestCase):
             self.assertEqual(original, source.read_text())
             self.assertIn('"1.2.4"', (node / source.name).read_text())
 
+    def test_configured_profile_can_overlay_the_public_mixed_fixture(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            node = Path(tmp) / "thornode"
+            node.mkdir()
+            stage = Path(tmp) / "stage"
+            stage.mkdir()
+            info = swap.overlay(stage, node, "3.22.0")
+            mapping = json.loads((stage / "overlay.json").read_text())["Replace"]
+            self.assertIn(str(node / "app/simulation_mixed_liquidity_test.go"), mapping)
+            self.assertEqual(64, len(info["mixed_original"]))
+
     def test_mismatched_runtime_fails_before_build(self):
         with self.assertRaisesRegex(SystemExit, "No run started"):
             arb.verify_profile("wrong-version")

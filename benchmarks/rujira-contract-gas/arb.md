@@ -1,6 +1,6 @@
 # THORChain Arb gas benchmarks
 
-Run [arb.py](arb.py) locally to compare two sets of FIN and THORChain Arb Wasm files on one mainnet simulator build. The [Go fixture](arb_gas_test.go) uses the public FIN `arb` request, the native scheduler, and the native swap queue. All changes stay in disposable simulator state. No mainnet sync, signing key or broadcast is required.
+Run [arb.py](arb.py) locally to compare two sets of FIN and THORChain Arb Wasm files on one simulator build. The [Go fixture](arb_gas_test.go) uses the public FIN `arb` request, the native scheduler, and the native swap queue. All changes stay in disposable simulator state. No mainnet sync, signing key or broadcast is required.
 
 ## Workload
 
@@ -22,7 +22,7 @@ Each market schedules four preparation jobs and one FIN job. With ten scheduler 
 
 ## Run locally
 
-Use a clean simulator checkout with Go, GNU Make, Python 3 and access to the private simulator profile. Run from the repository root. Supply a local manifest with paths relative to that file or absolute paths. Obtain each SHA-256 independently from the chain code record or the candidate build manifest.
+Use a clean simulator checkout with Go, GNU Make, Python 3 and access to the private simulator profile. For a configured release, use the [shared configured command](README.md#configured-arb-and-swap-comparison). Supply a local manifest with paths relative to that file or absolute paths. Obtain each SHA-256 independently from the chain code record or the candidate build manifest.
 
 ```json
 {
@@ -38,6 +38,8 @@ Use a clean simulator checkout with Go, GNU Make, Python 3 and access to the pri
   }
 }
 ```
+
+For the historical fixed `mainnet/thornode` profile only:
 
 ```bash
 make prepare-mainnet

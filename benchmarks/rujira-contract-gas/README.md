@@ -1,6 +1,21 @@
 # Optional Rujira contract gas fixtures
 
-These native Go fixtures measure contract execution SDK gas in the **mainnet THORChain v3.21.0** profile. They use synthetic funded state and explicit Wasm files. Nothing is broadcast to a chain. The fixtures and runner live here; dated deployed baselines, artifact hashes and review conclusions live in [security-reports/performance](https://gitlab.com/team-rujira/security-reports/-/tree/main/performance). Running this suite is optional and is not a CI or merge gate.
+These native Go fixtures measure contract execution SDK gas in a pinned THORNode simulator profile. They use synthetic funded state and explicit Wasm files. Nothing is broadcast to a chain. The fixtures and runner live here; dated deployed baselines, artifact hashes and review conclusions live in [security-reports/performance](https://gitlab.com/team-rujira/security-reports/-/tree/main/performance). Running this suite is optional and is not a CI or merge gate.
+
+## Configured Arb and Swap comparison
+
+The [configured build](../../scripts/configured.py) composes the selected private THORNode source and shim in a temporary checkout. `--post-build` runs the [Arb and Swap comparisons](run_configured.py) before that checkout is removed. Use absolute Wasm manifest and result paths outside the Git tree. Both builds in each manifest run on the same configured THORNode version and source. The result metadata records its exact source, shim and Wasmd pins.
+
+```bash
+export CARGO_TARGET_DIR=/absolute/large-disk/cargo-target
+python3 scripts/configured.py build --source /absolute/thornode-private-checkout --test \
+  --post-build python3 benchmarks/rujira-contract-gas/run_configured.py \
+  --arb-manifest /absolute/arb-inputs.json \
+  --swap-manifest /absolute/swap-inputs.json \
+  --out /absolute/new-results-directory
+```
+
+The configured source clone must contain the release and shim refs selected by `SIM_CONFIG.json`. The output directory must not exist yet. If a build changes an economic outcome, the comparison is written and the command exits with code 2 for review. The separate historical runners below remain for fixed 3.21 profiles.
 
 | Suite | Coverage | Metric |
 | --- | --- | --- |
