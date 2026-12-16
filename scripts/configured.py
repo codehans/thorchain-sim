@@ -201,7 +201,21 @@ def native_cache_path(checkout):
     return inside_root(".data/configured/native-cache") / (digest.hexdigest() + ".a")
 
 
-def build(config, source_argument, test=False):
+def run_post_build(argv, checkout, config, target, hook_commit, ldflags, env, stage):
+    """Run local tooling while the composed private source still exists."""
+    context = {
+        "node": str(checkout), "version": config["version"],
+        "source_commit": target, "hooks_commit": hook_commit,
+        "wasmd_version": config["wasmd_version"],
+        "build_tags": config["build_tags"], "ldflags": ldflags,
+    }
+    path = stage / "composed-context.json"
+    path.write_text(json.dumps(context, indent=2) + "\n")
+    command(*argv, cwd=ROOT,
+            env=dict(env, RUJIRA_SIM_COMPOSED_CONTEXT=str(path)))
+
+
+def build(config, source_argument, test=False, post_build=None):
     source = authorized_source(source_argument, config["repository"])
     work_parent = inside_root(".data/configured/work")
     work_parent.mkdir(parents=True, exist_ok=True)
@@ -212,6 +226,8 @@ def build(config, source_argument, test=False):
         target = resolve_ref(checkout, config["ref"])
         hook_commit = resolve_ref(checkout, config["hooks_ref"])
         command("git", "-C", str(checkout), "checkout", "--quiet", "--detach", target)
+        # Refresh stat data before applying the shim on mounted filesystems.
+        command("git", "-C", str(checkout), "update-index", "--refresh")
         patch = command("git", "diff", "--binary", config["hooks_base"], hook_commit,
                         cwd=checkout, capture=True)
         command("git", "merge-base", "--is-ancestor", config["hooks_base"], hook_commit, cwd=checkout)
@@ -225,7 +241,8 @@ def build(config, source_argument, test=False):
             raise ValueError("simulator shim does not apply to this THORNode ref; "
                              f"select a compatible private hook ref: {detail}") from exc
         prepare_wasmd(config, stage / "wasmd")
-        (stage / "harness").symlink_to(ROOT / "harness", target_is_directory=True)
+        # A copy also works on mounted drives that do not support symlinks.
+        shutil.copytree(ROOT / "harness", stage / "harness")
         command("go", "mod", "edit",
                 "-require=github.com/codehans/thorchain-sim/harness@v0.0.0",
                 "-replace=github.com/codehans/thorchain-sim/harness=../harness",
@@ -250,7 +267,21 @@ def build(config, source_argument, test=False):
                                         config["rust_toolchain"], capture=True).decode().strip()
                         native_env["PATH"] = str(Path(cargo).parent) + os.pathsep + native_env.get("PATH", "")
                     try:
-                        command(*config["native_build"], cwd=checkout, env=native_env, capture=True)
+                        if (native_env.get("CARGO_TARGET_DIR")
+                                and config["native_build"] == ["make", "zec-lib"]):
+                            # THORNode's ZEC build script assumes Cargo's default
+                            # target directory. Keep the Cargo cache on the selected
+                            # drive, then place the library where the Go build needs it.
+                            native_env["RUSTFLAGS"] = "-C prefer-dynamic=no"
+                            command("cargo", "build", "--release", "--no-default-features",
+                                    "--features", "uniffi", cwd=checkout / "chain/zec",
+                                    env=native_env, capture=True)
+                            target_lib = Path(native_env["CARGO_TARGET_DIR"]).resolve() / "release/libzec.a"
+                            if not target_lib.is_file():
+                                raise ValueError(f"native library missing after Cargo build: {target_lib}")
+                            shutil.copy2(target_lib, lib_path)
+                        else:
+                            command(*config["native_build"], cwd=checkout, env=native_env, capture=True)
                     except subprocess.CalledProcessError as exc:
                         detail = (exc.stderr or b"").decode(errors="replace").strip()
                         raise ValueError(f"native library build failed: {detail}") from exc
@@ -291,6 +322,8 @@ def build(config, source_argument, test=False):
         tmp.write_text(json.dumps(manifest_for(config, target, hook_commit), indent=2) + "\n")
         os.replace(tmp, manifest)
         print(f"built {config['version']} from private ref {target[:12]} with shim {hook_commit[:12]}")
+        if post_build:
+            run_post_build(post_build, checkout, config, target, hook_commit, ldflags, env, stage)
     finally:
         shutil.rmtree(stage)
 
@@ -323,12 +356,15 @@ def main():
     build_parser = sub.add_parser("build", help="build from the configured private source and shim refs")
     build_parser.add_argument("--source", default=os.environ.get("THORNODE_PRIVATE_SOURCE"))
     build_parser.add_argument("--test", action="store_true", help="run simulator integration tests on the composed source")
+    build_parser.add_argument("--post-build", nargs=argparse.REMAINDER,
+                              help="run a local command against the composed source before cleanup")
     run_parser = sub.add_parser("run", help="run the binary matching this configuration")
     run_parser.add_argument("args", nargs=argparse.REMAINDER)
     args = parser.parse_args()
     config = read_config(args.config)
     if args.action == "build":
-        build(config, args.source or config["repository"], test=args.test)
+        build(config, args.source or config["repository"], test=args.test,
+              post_build=args.post_build)
     else:
         run(config, args.args[1:] if args.args[:1] == ["--"] else args.args)
 

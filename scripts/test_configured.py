@@ -13,6 +13,7 @@ import configured
 
 class ConfiguredBuildTests(unittest.TestCase):
     def setUp(self):
+        (configured.ROOT / ".data").mkdir(exist_ok=True)
         self.scratch = Path(tempfile.mkdtemp(dir=configured.ROOT / ".data"))
 
     def tearDown(self):
@@ -60,6 +61,23 @@ class ConfiguredBuildTests(unittest.TestCase):
             with patch.object(configured, "run") as runner:
                 configured.main()
         self.assertEqual(["--log_level", "debug"], runner.call_args.args[1])
+
+    def test_post_build_runs_before_source_cleanup_with_pinned_context(self):
+        source = self.scratch / "composed-thornode"
+        source.mkdir()
+        config = configured.read_config(configured.DEFAULT_CONFIG)
+        with patch.object(configured, "command") as run:
+            configured.run_post_build(["python3", "bench.py"], source, config,
+                                      "a" * 40, "b" * 40, "flags", {"GOCACHE": "cache"},
+                                      self.scratch)
+        path = self.scratch / "composed-context.json"
+        context = json.loads(path.read_text())
+        self.assertEqual(str(source), context["node"])
+        self.assertEqual(("a" * 40, "b" * 40),
+                         (context["source_commit"], context["hooks_commit"]))
+        self.assertEqual(config["version"], context["version"])
+        self.assertEqual(("python3", "bench.py"), run.call_args.args)
+        self.assertEqual(str(path), run.call_args.kwargs["env"]["RUJIRA_SIM_COMPOSED_CONTEXT"])
 
 
 if __name__ == "__main__":
