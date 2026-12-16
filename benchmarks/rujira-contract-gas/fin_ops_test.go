@@ -223,7 +223,7 @@ func (f finOps) rangeLifecycle(ctx sdk.Context) {
 	funded := func(n int64) sdk.Coins {
 		return sdk.NewCoins(sdk.NewInt64Coin("btc-btc", n*finUnit), sdk.NewInt64Coin("rune", 2*n*finUnit))
 	}
-	f.step(ctx, "range-create", finAction{f.lp, []byte(`{"range":{"create":{"config":{"low":"1.7","high":"2.3","spread":"0.005","fee":"0.001"},"slippage":null}}}`), funded(20)}, func(post sdk.Context) map[string]any {
+	f.step(ctx, "range-create", finAction{f.lp, []byte(`{"range":{"create":{"config":{"low":"1.7","high":"2.3","skew":"0","spread":"0.005","fee":"0.001"},"slippage":null}}}`), funded(20)}, func(post sdk.Context) map[string]any {
 		r := f.position(post)
 		require.Positive(f.t, finReserve(f.t, r.Base).Sign())
 		require.Positive(f.t, finReserve(f.t, r.Quote).Sign())

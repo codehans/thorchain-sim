@@ -41,3 +41,5 @@ Set `--version` to the version selected in `SIM_CONFIG.json`. Use a new results 
 Use the same manifest and command above with `--suite operations`, or pass `--fin-operations` to the [configured comparison](README.md#configured-comparisons). This produces 26 rows. The market has no connected external makers in these cases. Each measured step includes the keeper execution or smart query and its internal reads. Funding, oracle changes and trades that accrue LP fees are fixture setup and sit outside the meter. Each row has a 100 million gas fixture limit. The recorded gas repeats across both runs, so it is also the maximum observed for that operation.
 
 When comparing previously deployed FIN and Swap Wasm that exceeds today's fresh-upload limit, set `RUJ_PERF_LEGACY_LOCALS=1` for the configured runner. This changes only static upload validation in the optional test binary and records the allowance in metadata. The same 200-local limit applies to both builds.
+
+Both CCL fixtures send neutral `skew: 0`. FIN code 196 requires that field; newer FIN versions ignore it. This keeps the submitted range message identical across historical and current Wasm.

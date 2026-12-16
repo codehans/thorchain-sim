@@ -352,7 +352,7 @@ func TestRujiraFINPerformance(t *testing.T) {
 		name := fmt.Sprintf("ccl-%d", n)
 		t.Run(name, func(t *testing.T) {
 			market, _ := ctx.CacheContext()
-			msg := []byte(`{"range":{"create":{"config":{"low":"1.7","high":"2.3","spread":"0.005","fee":"0.001"},"slippage":null}}}`)
+			msg := []byte(`{"range":{"create":{"config":{"low":"1.7","high":"2.3","skew":"0","spread":"0.005","fee":"0.001"},"slippage":null}}}`)
 			// Hold total deposited liquidity and order size constant.
 			coins := sdk.NewCoins(sdk.NewInt64Coin("btc-btc", 20_000_000_000/int64(n)), sdk.NewInt64Coin("rune", 40_000_000_000/int64(n)))
 			for i := 0; i < n; i++ {
