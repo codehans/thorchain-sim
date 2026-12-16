@@ -43,3 +43,4 @@ Use the same manifest and command above with `--suite operations`, or pass `--fi
 When comparing previously deployed FIN and Swap Wasm that exceeds today's fresh-upload limit, set `RUJ_PERF_LEGACY_LOCALS=1` for the configured runner. This changes only static upload validation in the optional test binary and records the allowance in metadata. The same 200-local limit applies to both builds.
 
 Both CCL fixtures send neutral `skew: 0`. FIN code 196 requires that field; newer FIN versions ignore it. This keeps the submitted range message identical across historical and current Wasm.
+The CCL scaling check records actual input spent; FIN 196 may leave one atom unspent on a range boundary. The historical comparison permits that one-atom remainder and marks any resulting economic outcome difference.

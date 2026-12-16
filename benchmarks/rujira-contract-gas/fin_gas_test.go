@@ -232,7 +232,13 @@ func (f finWorkload) transaction(t *testing.T, msg []byte, amount int64, source 
 		balances := f.app.BankKeeper.GetAllBalances(post, f.trader)
 		spent := 20_000_000_000 - balances.AmountOf("rune").Int64()
 		received := balances.AmountOf("btc-btc").Int64()
-		require.Equal(t, amount, spent)
+		if source == "ccl" {
+			// FIN 196 can leave one atom unspent at a range boundary.
+			// Keep the observed spend in the recorded economic outcome.
+			require.True(t, spent == amount || spent == amount-1, "range spend %d of %d", spent, amount)
+		} else {
+			require.Equal(t, amount, spent)
+		}
 		fees := f.app.BankKeeper.GetAllBalances(post, f.fees)
 		if source == "cross" {
 			require.Positive(t, arbs)
