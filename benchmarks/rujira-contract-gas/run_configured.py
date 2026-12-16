@@ -17,6 +17,8 @@ def main():
     parser.add_argument("--swap-manifest", type=Path, required=True)
     parser.add_argument("--fin", action="store_true",
                         help="also measure FIN scaling with the FIN and Swap in --swap-manifest")
+    parser.add_argument("--fin-operations", action="store_true",
+                        help="also measure FIN order and range operations with --swap-manifest")
     parser.add_argument("--brune-manifest", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
@@ -24,15 +26,17 @@ def main():
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=False)
     review = False
-    suites = [("arb", args.arb_manifest), ("swap", args.swap_manifest)]
+    suites = [("arb", args.arb_manifest, "arb", []), ("swap", args.swap_manifest, "swap", [])]
     if args.fin:
-        suites.append(("fin", args.swap_manifest))
+        suites.append(("fin", args.swap_manifest, "fin", []))
+    if args.fin_operations:
+        suites.append(("fin", args.swap_manifest, "fin-operations", ["--suite", "operations"]))
     if args.brune_manifest:
-        suites.append(("brune", args.brune_manifest))
-    for suite, manifest in suites:
-        result = subprocess.run([sys.executable, str(HERE / f"{suite}.py"),
-                                 "--version", context["version"],
-                                 str(manifest.resolve()), str(out / suite)], check=False)
+        suites.append(("brune", args.brune_manifest, "brune", []))
+    for runner, manifest, directory, options in suites:
+        result = subprocess.run([sys.executable, str(HERE / f"{runner}.py"),
+                                 "--version", context["version"], *options,
+                                 str(manifest.resolve()), str(out / directory)], check=False)
         if result.returncode not in (0, 2):
             raise SystemExit(result.returncode)
         review |= result.returncode == 2

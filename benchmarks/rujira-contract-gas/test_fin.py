@@ -31,6 +31,21 @@ def log(rows):
 
 
 class FINTest(unittest.TestCase):
+    def test_operations_require_each_scaled_order_and_tracking_count(self):
+        counts = {"tracking-book": "tracking_levels", "tracking-fill": "filled_orders",
+                  "batch-place": "orders", "batch-update": "orders"}
+        rows = {}
+        for case in fin.OPS_CASES:
+            family, _, n = case.rpartition("-")
+            outcome = {counts[family]: int(n)} if family in counts else {"observed": True}
+            rows[case] = {"gas": 100, "limit": 200, "times_ns": list(range(1, 11)),
+                          "outcome": outcome}
+        parsed = fin.parse(log(rows), fin.OPS_CASES)
+        self.assertEqual(len(fin.combine(parsed, parsed, fin.OPS_CASES)), 26)
+        rows["tracking-fill-100"]["outcome"]["filled_orders"] = 99
+        with self.assertRaisesRegex(ValueError, "missing measured orders"):
+            fin.parse(log(rows), fin.OPS_CASES)
+
     def test_requires_full_depth_and_observed_work(self):
         for case, key, wrong in (("book-255", "quote", 63), ("ccl-200", "positions", 2),
                                  ("maker-true", "maker_queries", 0), ("arb-cross", "arbs", 0),

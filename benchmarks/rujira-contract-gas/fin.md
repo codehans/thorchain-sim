@@ -28,3 +28,14 @@ Set `--version` to the version selected in `SIM_CONFIG.json`. Use a new results 
 - The market uses artificial prices of 1 for RUNE and 2 for BTC before the oracle move. The 100 RUNE trade represents $100 at the fixture price. All balances are synthetic.
 - Each observation starts from a fresh copy of the same state. SDK gas includes internal reads during FIN execution or the direct book query. Funding, order setup, post-trade checks, transaction signing and EndBlock work are excluded. The 100 million gas ceiling is a local measurement limit.
 - Each independent run discards one warm-up per case and takes ten samples. Gas and outcomes must repeat across both runs. The median and nearest-rank p95 use all 20 timed samples per build. Local timings depend on machine load and exclude API, network and client processing.
+
+## Order and range operations
+
+| Workload | Cases | Checks |
+| --- | --- | --- |
+| Limit order lifecycle | Place, increase size, partially fill, claim, cancel | Resting size, taker receipt, claim payout and return of unsold BTC |
+| Oracle tracking orders | Book query and swap after the oracle moves from 2 to 1.94 RUNE per BTC, with 1, 10, 50 and 100 distinct oracle offsets | Every quote follows the new oracle and the swap fills every order. The total starting offer is 1 BTC in each case. |
+| CCL lifecycle | Create, deposit, claim after a trade, withdraw 25%, close | Reserves, earned fees, withdrawal and deletion of the closed range |
+| Batch order management | Place and increase 1, 10, 25 and 50 distinct orders in one message | Every target exists with the requested size and the maker's balance reflects the deposits |
+
+Use the same manifest and command above with `--suite operations`, or pass `--fin-operations` to the [configured comparison](README.md#configured-comparisons). This produces 26 rows. The market has no connected external makers in these cases. Each measured step includes the keeper execution or smart query and its internal reads. Funding, oracle changes and trades that accrue LP fees are fixture setup and sit outside the meter. Each row has a 100 million gas fixture limit. The recorded gas repeats across both runs, so it is also the maximum observed for that operation.

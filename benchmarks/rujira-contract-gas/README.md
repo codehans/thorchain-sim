@@ -4,7 +4,7 @@ These native Go fixtures measure contract execution SDK gas in a pinned THORNode
 
 ## Configured comparisons
 
-The [configured build](../../scripts/configured.py) composes the selected private THORNode source and shim in a temporary checkout. The [runner](run_configured.py) compares Arb and Swap before that checkout is removed. Include `--fin` to run the [five FIN workloads](fin.md) with the same Swap manifest. Include `--brune-manifest` to measure bRUNE.
+The [configured build](../../scripts/configured.py) composes the selected private THORNode source and shim in a temporary checkout. The [runner](run_configured.py) compares Arb and Swap before that checkout is removed. Include `--fin` for [FIN scaling](fin.md) and `--fin-operations` for [FIN order and range operations](fin.md#order-and-range-operations) with the same Swap manifest. Include `--brune-manifest` to measure bRUNE.
 
 Use absolute Wasm manifest and result paths outside the Git tree. Both builds in each manifest run on the same configured THORNode version and source. The result metadata records its exact source, shim and Wasmd pins.
 
@@ -15,6 +15,7 @@ python3 scripts/configured.py build --source /absolute/thornode-private-checkout
   --arb-manifest /absolute/arb-inputs.json \
   --swap-manifest /absolute/swap-inputs.json \
   --fin \
+  --fin-operations \
   --brune-manifest /absolute/brune-inputs.json \
   --out /absolute/new-results-directory
 ```
@@ -26,6 +27,7 @@ On WSL mounted drives, keep Go's linker scratch directory on a Linux filesystem,
 | Suite | Coverage | Metric |
 | --- | --- | --- |
 | [FIN performance](fin.md) | Overlapping CCL positions, internal arbitrage after an oracle move, fully populated books, small swaps and unused Swap quotes | SDK gas, local median and p95 time, fills, fees, LP balances, book depth and maker query count |
+| [FIN order and range operations](fin.md#order-and-range-operations) | Limit orders, oracle tracking orders, CCL lifecycle, and batches of up to 50 order targets | SDK gas, local median and p95 time, prices, balances and claim outcomes |
 | [THORChain Arb](arb.md) | Public FIN Arb calls, both trade directions, queued swaps, shared and independent pools, and batches of up to 20 markets | Per-job gas, all scheduled work, peak block, total window and extra gas over the same blocks without Arb |
 | [THORChain Swap comparison](swap.md) | Replays the mixed cases below, adds reverse queue loads, deep quotes and book reads, maker-only trades, a two-pool route, a burst of buys and Ghost Vault borrowing | FIN execution, native settlement, maker quote and execution, and next-block repayment gas |
 | [bRUNE comparison](brune.md) | Deployed and candidate bRUNE Wasm with the same FIN Wasm: maker fills and non-selected quotes, 1/69 nodes, 32 trades in one or successive blocks, real native LEAVE refund and post-return sale, and revenue recognition then payment after a quiet period | Whole FIN trade gas, native LEAVE gas, peak trade, total burst, pending rewards and staking payment |

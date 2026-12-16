@@ -14,13 +14,26 @@ import arb
 
 HERE = Path(__file__).resolve().parent
 FIXTURE = HERE / "fin_gas_test.go"
+OPS_FIXTURE = HERE / "fin_ops_test.go"
 CASES = ([f"ccl-{n}" for n in (2, 10, 50, 100, 200)]
          + ["arb-idle", "arb-cross", "book-20", "book-100", "book-255"]
          + [f"small-{n}" for n in (1, 32, 128, 255)] + ["maker-false", "maker-true"])
+OPS_CASES = (
+    [f"limit-{action}" for action in ("create", "amend", "partial-fill", "claim", "cancel")]
+    + [f"tracking-{action}-{n}" for action in ("book", "fill") for n in (1, 10, 50, 100)]
+    + [f"range-{action}" for action in ("create", "deposit", "claim", "withdraw", "close")]
+    + [f"batch-{action}-{n}" for action in ("place", "update") for n in (1, 10, 25, 50)]
+)
 
 
 def label(case):
-    kind, size = case.split("-")
+    kind, size = case.split("-", 1)
+    if kind in ("limit", "range"):
+        return f"{'Limit order' if kind == 'limit' else 'CCL range'}, {size.replace('-', ' ')}"
+    if kind in ("tracking", "batch"):
+        action, n = size.split("-")
+        name = "Tracking order" if kind == "tracking" else "Order batch"
+        return f"{name}, {action} ({n})"
     if kind == "arb":
         return "Internal arbitrage, " + ("crossed" if size == "cross" else "idle")
     if kind == "maker":
@@ -30,18 +43,18 @@ def label(case):
     return ("Book query" if kind == "book" else "Small swap") + f", {size} per side"
 
 
-def parse(log):
+def parse(log, cases=CASES):
     rows = {}
     for line in log.splitlines():
         if "FIN_GAS " not in line:
             continue
         row = json.loads(line.split("FIN_GAS ", 1)[1])
         case = row.pop("case")
-        if case in rows or case not in CASES:
+        if case in rows or case not in cases:
             raise ValueError(f"{case}: duplicate or unknown result")
         if not 0 < row["gas"] <= row["limit"] or len(row["times_ns"]) != 10 or min(row["times_ns"]) <= 0:
             raise ValueError(f"{case}: invalid gas or incomplete timings")
-        kind, size = case.split("-")
+        kind, size = case.split("-", 1)
         outcome = row["outcome"]
         if kind == "book":
             if outcome["base"] != int(size) or outcome["quote"] != int(size) or not outcome["sha256"]:
@@ -52,12 +65,20 @@ def parse(log):
         elif kind == "arb":
             if (outcome["arbs"] > 0) != (size == "cross"):
                 raise ValueError(f"{case}: wrong arbitrage activity")
+        elif kind in ("tracking", "batch"):
+            action, n = size.split("-")
+            key = {"book": "tracking_levels", "fill": "filled_orders",
+                   "place": "orders", "update": "orders"}[action]
+            if outcome.get(key) != int(n):
+                raise ValueError(f"{case}: missing measured orders")
         rows[case] = row
-    if set(rows) != set(CASES):
-        raise ValueError(f"incomplete FIN workload: {sorted(set(CASES) - set(rows))}")
+    if set(rows) != set(cases):
+        raise ValueError(f"incomplete FIN workload: {sorted(set(cases) - set(rows))}")
+    if "small-1" not in rows:
+        return rows
     # Identical fixed order at the touch. No deeper order or maker should fill.
     reference = rows["small-1"]["outcome"]
-    for case in CASES:
+    for case in cases:
         if case.startswith(("small-", "maker-")):
             out = rows[case]["outcome"]
             if (out["spent"] <= 0 or out["received"] <= 0 or out["trades"] != 1
@@ -67,9 +88,9 @@ def parse(log):
     return rows
 
 
-def combine(first, second):
+def combine(first, second, cases=CASES):
     results = {}
-    for case in CASES:
+    for case in cases:
         a, b = first[case], second[case]
         if any(a[k] != b[k] for k in ("gas", "limit", "outcome")):
             raise ValueError(f"{case}: repeated gas or outcome changed")
@@ -80,7 +101,7 @@ def combine(first, second):
     return results
 
 
-def measure(binary, node, inputs, dest):
+def measure(binary, node, inputs, dest, test, cases):
     dest.mkdir()
     env = {k: v for k, v in os.environ.items() if not k.startswith("RUJ_PERF_")}
     env.update({f"RUJ_PERF_{name.upper()}_WASM": path for name, path in inputs.items()})
@@ -88,19 +109,19 @@ def measure(binary, node, inputs, dest):
     for attempt in (1, 2):
         path = dest / f"run-{attempt}.log"
         with path.open("w") as stream:
-            result = subprocess.run([str(binary), "-test.v", "-test.run=^TestRujiraFINPerformance$"],
+            result = subprocess.run([str(binary), "-test.v", f"-test.run=^{test}$"],
                                     env=env, cwd=node / "app", stdout=stream, stderr=subprocess.STDOUT)
         log = path.read_text()
-        if result.returncode or "--- PASS: TestRujiraFINPerformance " not in log or "--- SKIP:" in log:
+        if result.returncode or f"--- PASS: {test} " not in log or "--- SKIP:" in log:
             raise SystemExit(f"Failed or skipped FIN benchmark. See {path}")
-        runs.append(parse(log))
-    results = combine(*runs)
+        runs.append(parse(log, cases))
+    results = combine(*runs, cases)
     arb.save(dest / "results.json", results)
     print(f"{dest.name}: {len(results)} FIN cases matched twice.", flush=True)
     return results
 
 
-def compare(baseline, candidate, meta, dest):
+def compare(baseline, candidate, meta, dest, cases=CASES):
     report = {}
     lines = [f"# FIN performance on THORNode {meta['node_version']}", "",
              f"**Deployed** · {meta['artifacts']['baseline']['source']}", "",
@@ -110,7 +131,7 @@ def compare(baseline, candidate, meta, dest):
              "See [build pins](metadata.json) and [recorded outcomes](comparison.json).", "",
              "| Case | Deployed gas | Candidate gas | Change | Deployed median / p95 (ms) | "
              "Candidate median / p95 (ms) | Outcome |", "| --- | ---: | ---: | ---: | ---: | ---: | --- |"]
-    for case in CASES:
+    for case in cases:
         a, b = baseline[case], candidate[case]
         same = a["outcome"] == b["outcome"]
         delta = round(100 * (b["gas"] - a["gas"]) / a["gas"], 3) if same else None
@@ -130,9 +151,13 @@ def compare(baseline, candidate, meta, dest):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", required=True)
+    parser.add_argument("--suite", choices=("scaling", "operations"), default="scaling")
     parser.add_argument("manifest", type=Path)
     parser.add_argument("out", type=Path)
     args = parser.parse_args()
+    operations = args.suite == "operations"
+    cases = OPS_CASES if operations else CASES
+    test = "TestRujiraFINOperations" if operations else "TestRujiraFINPerformance"
     node, upstream, flags = arb.verify_profile(args.version)
     out = args.out.resolve()
     with tempfile.TemporaryDirectory() as tmp:
@@ -149,20 +174,26 @@ def main():
                 "go": arb.output("go", "version", cwd=node), "ldflags": flags,
                 "fixture_sha256": arb.sha(FIXTURE), "runner_sha256": arb.sha(Path(__file__)),
                 "helpers_sha256": arb.sha(Path(arb.__file__))}
+        meta["suite"] = args.suite
+        if operations:
+            meta["operations_fixture_sha256"] = arb.sha(OPS_FIXTURE)
         if context := os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT"):
             meta["configured_profile"] = {k: v for k, v in json.loads(Path(context).read_text()).items()
                                           if k != "node"}
         out.mkdir(parents=True, exist_ok=False)
         arb.save(out / "metadata.json", meta)
         overlay = stage / "overlay.json"
-        arb.save(overlay, {"Replace": {str(node / "app/rujira_fin_gas_test.go"): str(FIXTURE)}})
+        replacements = {str(node / "app/rujira_fin_gas_test.go"): str(FIXTURE)}
+        if operations:
+            replacements[str(node / "app/rujira_fin_ops_test.go")] = str(OPS_FIXTURE)
+        arb.save(overlay, {"Replace": replacements})
         binary = stage / "fin.test"
         subprocess.run(["go", "test", "-mod=readonly", "-tags", "mainnet", "-c",
                         "-vet=off", "-ldflags", "-s -w " + flags,
                         "-overlay", str(overlay), "-o", str(binary), "./app"], cwd=node, check=True)
-        a = measure(binary, node, paths["baseline"], out / "baseline")
-        b = measure(binary, node, paths["candidate"], out / "candidate")
-    compare(a, b, meta, out)
+        a = measure(binary, node, paths["baseline"], out / "baseline", test, cases)
+        b = measure(binary, node, paths["candidate"], out / "candidate", test, cases)
+    compare(a, b, meta, out, cases)
 
 
 if __name__ == "__main__":
