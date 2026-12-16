@@ -182,7 +182,7 @@ def overlay(stage, node, version):
             "validator_override": text != source, **legacy_metadata}
 
 
-def measure(binary, node, paths, dest):
+def measure(binary, node, paths, dest, mixed_only=False):
     base = {k: v for k, v in os.environ.items() if not k.startswith("RUJ_PERF_")}
     base.update({f"RUJ_PERF_{name.upper()}_WASM": path for name, path in paths.items()})
     dest.mkdir()
@@ -202,18 +202,18 @@ def measure(binary, node, paths, dest):
                 raise SystemExit(f"Benchmark failed or skipped. See {log}")
             return text
 
-        rows = parse_swap(run("TestRujiraSwapGas", "maker"))
+        rows = {} if mixed_only else parse_swap(run("TestRujiraSwapGas", "maker"))
         for case, (direction, amount, extra, queue) in MIXED.items():
             raw = run("TestMixedFINLiquidityGas", case, RUJ_PERF_DIRECTION=direction,
                       RUJ_PERF_INPUT=str(amount), RUJ_PERF_EXTRA_ORDERS=str(extra),
                       RUJ_PERF_LIFECYCLE=str(int(queue is not None)), RUJ_PERF_QUEUE_ENTRIES=str(queue or 0))
             rows[case] = parse_mixed(case, raw)
         if reference is not None and reference != rows:
-            changed = [case for case in CASES if reference[case] != rows[case]]
+            changed = [case for case in rows if reference[case] != rows[case]]
             raise SystemExit(f"{dest.name} repetitions differ for {changed}. See {dest}")
         reference = rows
     arb.save(dest / "results.json", reference)
-    print(f"{dest.name}: {len(CASES)} rows matched twice.", flush=True)
+    print(f"{dest.name}: {len(rows)} rows matched twice.", flush=True)
     return reference
 
 
@@ -221,6 +221,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", required=True, help="exact THORNode release")
     parser.add_argument("--diagnostic", action="store_true", help="label a rehearsal")
+    parser.add_argument("--suite", choices=("all", "mixed"), default="all",
+                        help="use mixed FIN swaps alone for historical maker compatibility")
     parser.add_argument("manifest", type=Path)
     parser.add_argument("out", type=Path)
     args = parser.parse_args()
@@ -239,6 +241,7 @@ def main():
             "wasmd": upstream["wasmd"]["version"], "wasmvm": upstream["runtime"]["wasmvm"],
             "go": arb.output("go", "version", cwd=node), "ldflags": flags, "mixed_cases": MIXED,
             "fixture_sha256": arb.sha(SUITE), "runner_sha256": arb.sha(Path(__file__)),
+            "suite": args.suite,
             "helpers_sha256": arb.sha(Path(arb.__file__)), **overlay(stage, node, args.version),
         }
         context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
@@ -254,11 +257,32 @@ def main():
                         "-vet=off", "-ldflags", "-s -w " + flags,
                         "-overlay", str(stage / "overlay.json"), "-o", str(binary), "./app"],
                        cwd=node, check=True)
-        baseline = measure(binary, node, paths["baseline"], out / "baseline")
-        candidate = measure(binary, node, paths["candidate"], out / "candidate")
-    report = compare(baseline, candidate)
+        baseline = measure(binary, node, paths["baseline"], out / "baseline", args.suite == "mixed")
+        candidate = measure(binary, node, paths["candidate"], out / "candidate", args.suite == "mixed")
+    if args.suite == "mixed":
+        report = compare({**{case: {} for case in QUOTE + BOOK + TRADES}, **baseline},
+                         {**{case: {} for case in QUOTE + BOOK + TRADES}, **candidate})
+        report = {case: report[case] for case in MIXED}
+    else:
+        report = compare(baseline, candidate)
     arb.save(out / "comparison.json", report)
-    (out / "comparison.md").write_text(render(report, meta, baseline, candidate))
+    if args.suite == "mixed":
+        # Render the two relevant groups without pretending maker-only cases ran.
+        lines = [f"# Mixed FIN swaps on THORNode {args.version}", "",
+                 "SDK gas. FIN-only rows exclude EndBlock; lifecycle rows include it.", "",
+                 "| Case | Previous gas | Deployed gas | Change | Outcome |",
+                 "| --- | ---: | ---: | ---: | --- |"]
+        for case in MIXED:
+            item = report[case]
+            m = item["metrics"]["gas"]
+            change = m["change_pct"]
+            outcome = ", ".join(item["changes"]) or "Same"
+            lines.append(f"| {case} | {m['baseline']:,} | {m['candidate']:,} | "
+                         f"{change:+.3f}% | {outcome} |")
+        lines.append("")
+        (out / "comparison.md").write_text("\n".join(lines))
+    else:
+        (out / "comparison.md").write_text(render(report, meta, baseline, candidate))
     changes = {case: item["changes"] for case, item in report.items() if item["changes"]}
     print(f"Results in {out}")
     if changes:
