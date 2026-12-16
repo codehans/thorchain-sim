@@ -11,6 +11,7 @@ import subprocess
 import tempfile
 
 import arb
+import legacy_upload
 
 HERE = Path(__file__).resolve().parent
 FIXTURE = HERE / "fin_gas_test.go"
@@ -162,6 +163,7 @@ def main():
     out = args.out.resolve()
     with tempfile.TemporaryDirectory() as tmp:
         stage = Path(tmp)
+        legacy_mapping, legacy_metadata = legacy_upload.prepare(node, stage)
         inputs, paths = arb.artifacts(args.manifest.resolve(), stage, ("fin", "swap"))
         # A shared Swap manifest can also pin a Vault which this suite does not use.
         artifacts = {k: {name: inputs[k][name] for name in ("source", "fin", "swap")}
@@ -173,7 +175,7 @@ def main():
                 "wasmd": upstream["wasmd"]["version"], "wasmvm": upstream["runtime"]["wasmvm"],
                 "go": arb.output("go", "version", cwd=node), "ldflags": flags,
                 "fixture_sha256": arb.sha(FIXTURE), "runner_sha256": arb.sha(Path(__file__)),
-                "helpers_sha256": arb.sha(Path(arb.__file__))}
+                "helpers_sha256": arb.sha(Path(arb.__file__)), **legacy_metadata}
         meta["suite"] = args.suite
         if operations:
             meta["operations_fixture_sha256"] = arb.sha(OPS_FIXTURE)
@@ -186,6 +188,7 @@ def main():
         replacements = {str(node / "app/rujira_fin_gas_test.go"): str(FIXTURE)}
         if operations:
             replacements[str(node / "app/rujira_fin_ops_test.go")] = str(OPS_FIXTURE)
+        replacements.update(legacy_mapping)
         arb.save(overlay, {"Replace": replacements})
         binary = stage / "fin.test"
         subprocess.run(["go", "test", "-mod=readonly", "-tags", "mainnet", "-c",

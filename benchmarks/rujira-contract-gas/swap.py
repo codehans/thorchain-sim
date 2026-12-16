@@ -10,6 +10,7 @@ import subprocess
 import tempfile
 
 import arb
+import legacy_upload
 
 HERE = Path(__file__).resolve().parent
 SUITE = HERE / "swap_gas_test.go"
@@ -174,9 +175,11 @@ def overlay(stage, node, version):
         effective = stage / mixed.name
         effective.write_text(text)
         replacement[str(mixed)] = str(effective)
+    legacy_mapping, legacy_metadata = legacy_upload.prepare(node, stage)
+    replacement.update(legacy_mapping)
     arb.save(stage / "overlay.json", {"Replace": replacement})
     return {"mixed_original": arb.sha(fixture), "mixed_effective": arb.sha(effective),
-            "validator_override": text != source}
+            "validator_override": text != source, **legacy_metadata}
 
 
 def measure(binary, node, paths, dest):
