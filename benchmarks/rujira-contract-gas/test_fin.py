@@ -31,6 +31,39 @@ def log(rows):
 
 
 class FINTest(unittest.TestCase):
+    def test_sustained_requires_all_blocks_and_transactions(self):
+        rows = {}
+        for case in fin.SUSTAINED_CASES:
+            busy = case.endswith("busy")
+            outcome = {"blocks": 12, "counts": {"buy": 24 if busy else 12,
+                        "sell": 24 if busy else 12, "order": 12, "range": 6},
+                       "block_gas": [10] * 12, "peak_block_gas": 10,
+                       "peak_tx_gas": 5, "ranges_sha256": "digest",
+                       "maker_quote_available": True,
+                       "ranges": [["1", "2", "0"] for _ in range(20 if busy else 2)],
+                       "balances": {k: "balance" for k in
+                                    ("buyer", "seller", "asker", "bidder", "lp", "fin", "fees", "swap_maker")}}
+            rows[case] = {"gas": 120, "limit": 200, "times_ns": list(range(1, 11)),
+                          "outcome": outcome}
+        self.assertEqual(len(fin.parse(log(rows), fin.SUSTAINED_CASES)), 2)
+        baseline = fin.combine(fin.parse(log(rows), fin.SUSTAINED_CASES),
+                               fin.parse(log(rows), fin.SUSTAINED_CASES), fin.SUSTAINED_CASES)
+        candidate = copy.deepcopy(baseline)
+        for result in candidate.values():
+            result["gas"] = 132
+            result["outcome"]["block_gas"] = [11] * 12
+            result["outcome"]["peak_block_gas"] = 11
+        meta = {"node_version": "test", "artifacts": {
+            "baseline": {"source": "old"}, "candidate": {"source": "new"}}}
+        with tempfile.TemporaryDirectory() as tmp:
+            fin.compare(baseline, candidate, meta, Path(tmp), fin.SUSTAINED_CASES)
+            comparison = json.loads((Path(tmp) / "comparison.json").read_text())
+            self.assertFalse(comparison["sustained-normal"]["changed_outcome"])
+            self.assertEqual(comparison["sustained-normal"]["gas_change_pct"], 10.0)
+        rows["sustained-busy"]["outcome"]["counts"]["buy"] -= 1
+        with self.assertRaisesRegex(ValueError, "incomplete sustained workload"):
+            fin.parse(log(rows), fin.SUSTAINED_CASES)
+
     def test_operations_require_each_scaled_order_and_tracking_count(self):
         counts = {"tracking-book": "tracking_levels", "tracking-fill": "filled_orders",
                   "batch-place": "orders", "batch-update": "orders"}

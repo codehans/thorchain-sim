@@ -19,6 +19,8 @@ def main():
                         help="also measure FIN scaling with the FIN and Swap in --swap-manifest")
     parser.add_argument("--fin-operations", action="store_true",
                         help="also measure FIN order and range operations with --swap-manifest")
+    parser.add_argument("--fin-sustained", action="store_true",
+                        help="also measure a continuing 12-block FIN market with --swap-manifest")
     parser.add_argument("--brune-manifest", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
@@ -31,6 +33,8 @@ def main():
         suites.append(("fin", args.swap_manifest, "fin", []))
     if args.fin_operations:
         suites.append(("fin", args.swap_manifest, "fin-operations", ["--suite", "operations"]))
+    if args.fin_sustained:
+        suites.append(("fin", args.swap_manifest, "fin-sustained", ["--suite", "sustained"]))
     if args.brune_manifest:
         suites.append(("brune", args.brune_manifest, "brune", []))
     for runner, manifest, directory, options in suites:

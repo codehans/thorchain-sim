@@ -44,3 +44,9 @@ When comparing previously deployed FIN and Swap Wasm that exceeds today's fresh-
 
 Both CCL fixtures send neutral `skew: 0`. FIN code 196 requires that field; newer FIN versions ignore it. This keeps the submitted range message identical across historical and current Wasm.
 The CCL scaling check records actual input spent; FIN 196 may leave one atom unspent on a range boundary. The historical comparison permits that one-atom remainder and marks any resulting economic outcome difference.
+
+## Sustained market activity
+
+Use the same manifest and command with `--suite sustained`. Two synthetic profiles each carry FIN state across 12 successive heights. The normal profile starts with 20 funded bid and ask levels and two CCL ranges. The busy profile starts with 50 funded levels per side and 20 CCL ranges. Both connect the Swap maker and verify that it offers a quote at setup; the suite does not attribute maker fills separately. Each height has a buy, a sell, a freshly funded ask, and periodic LP deposits or fee claims. The busy profile has a second buy and sell per height. Buyers, sellers, order owners and range owners are distinct accounts.
+
+The runner records cumulative execution gas, gas per block, peak block gas, peak transaction gas, elapsed local time and final bank balances. It compares all outcomes across Wasm builds. Setup, final queries, native EndBlock settlement, ante handling and live contention are outside the meter. The per-block value is the sum of the fixture's sequential FIN transactions, not a measured chain-wide block total. A changed payout or range digest must be reviewed before a gas percentage is treated as an optimization measure.

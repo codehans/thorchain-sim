@@ -16,6 +16,7 @@ import legacy_upload
 HERE = Path(__file__).resolve().parent
 FIXTURE = HERE / "fin_gas_test.go"
 OPS_FIXTURE = HERE / "fin_ops_test.go"
+SUSTAINED_FIXTURE = HERE / "fin_sustained_test.go"
 CASES = ([f"ccl-{n}" for n in (2, 10, 50, 100, 200)]
          + ["arb-idle", "arb-cross", "book-20", "book-100", "book-255"]
          + [f"small-{n}" for n in (1, 32, 128, 255)] + ["maker-false", "maker-true"])
@@ -25,9 +26,12 @@ OPS_CASES = (
     + [f"range-{action}" for action in ("create", "deposit", "claim", "withdraw", "close")]
     + [f"batch-{action}-{n}" for action in ("place", "update") for n in (1, 10, 25, 50)]
 )
+SUSTAINED_CASES = ["sustained-normal", "sustained-busy"]
 
 
 def label(case):
+    if case.startswith("sustained-"):
+        return "Sustained FIN workload, " + case.split("-", 1)[1]
     kind, size = case.split("-", 1)
     if kind in ("limit", "range"):
         return f"{'Limit order' if kind == 'limit' else 'CCL range'}, {size.replace('-', ' ')}"
@@ -72,6 +76,21 @@ def parse(log, cases=CASES):
                    "place": "orders", "update": "orders"}[action]
             if outcome.get(key) != int(n):
                 raise ValueError(f"{case}: missing measured orders")
+        elif kind == "sustained":
+            expected = {"normal": {"buy": 12, "sell": 12, "order": 12, "range": 6},
+                        "busy": {"buy": 24, "sell": 24, "order": 12, "range": 6}}[size]
+            blocks = outcome.get("block_gas")
+            if (outcome.get("blocks") != 12 or outcome.get("counts") != expected
+                    or not isinstance(blocks, list) or len(blocks) != 12
+                    or any(not isinstance(n, int) or n <= 0 for n in blocks)
+                    or sum(blocks) != row["gas"]
+                    or max(blocks) != outcome.get("peak_block_gas")
+                    or not 0 < outcome.get("peak_tx_gas", 0) <= max(blocks)
+                    or not outcome.get("ranges_sha256")
+                    or len(outcome.get("ranges", [])) != (20 if size == "busy" else 2)
+                    or outcome.get("maker_quote_available") is not True
+                    or set(outcome.get("balances", {})) != {"buyer", "seller", "asker", "bidder", "lp", "fin", "fees", "swap_maker"}):
+                raise ValueError(f"{case}: incomplete sustained workload")
         rows[case] = row
     if set(rows) != set(cases):
         raise ValueError(f"incomplete FIN workload: {sorted(set(cases) - set(rows))}")
@@ -124,17 +143,24 @@ def measure(binary, node, inputs, dest, test, cases):
 
 def compare(baseline, candidate, meta, dest, cases=CASES):
     report = {}
+    scope = ("Each row sums FIN transactions over 12 successive heights; setup and final state reads "
+             "are excluded. Peak block and peak transaction gas are in comparison.json. "
+             if cases == SUSTAINED_CASES else
+             "Each row is a single operation, including internal reads. Book timings exclude API and network overhead. ")
     lines = [f"# FIN performance on THORNode {meta['node_version']}", "",
-             f"**Deployed** · {meta['artifacts']['baseline']['source']}", "",
-             f"**Candidate** · {meta['artifacts']['candidate']['source']}", "",
-             "SDK gas and local warm timings (20 samples per build). Each row is a single "
-             "operation, including internal reads. Book timings exclude API and network overhead. "
+             f"**Baseline** · {meta['artifacts']['baseline']['source']}", "",
+             f"**Comparison** · {meta['artifacts']['candidate']['source']}", "",
+             "SDK gas and local warm timings (20 samples per build). " + scope +
              "See [build pins](metadata.json) and [recorded outcomes](comparison.json).", "",
-             "| Case | Deployed gas | Candidate gas | Change | Deployed median / p95 (ms) | "
-             "Candidate median / p95 (ms) | Outcome |", "| --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+             "| Case | Baseline gas | Comparison gas | Change | Baseline median / p95 (ms) | "
+             "Comparison median / p95 (ms) | Outcome |", "| --- | ---: | ---: | ---: | ---: | ---: | --- |"]
     for case in cases:
         a, b = baseline[case], candidate[case]
-        same = a["outcome"] == b["outcome"]
+        # Sustained profiles record resource telemetry beside the economic
+        # outcome. A gas change alone must not be called a changed payout.
+        ignored = {"block_gas", "peak_block_gas", "peak_tx_gas"} if case.startswith("sustained-") else set()
+        economic = lambda row: {k: v for k, v in row["outcome"].items() if k not in ignored}
+        same = economic(a) == economic(b)
         delta = round(100 * (b["gas"] - a["gas"]) / a["gas"], 3) if same else None
         report[case] = {"baseline": a, "candidate": b, "gas_change_pct": delta, "changed_outcome": not same}
         change = ("0%" if not delta else f"{delta:+.3f}%") if same else "—"
@@ -152,13 +178,14 @@ def compare(baseline, candidate, meta, dest, cases=CASES):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version", required=True)
-    parser.add_argument("--suite", choices=("scaling", "operations"), default="scaling")
+    parser.add_argument("--suite", choices=("scaling", "operations", "sustained"), default="scaling")
     parser.add_argument("manifest", type=Path)
     parser.add_argument("out", type=Path)
     args = parser.parse_args()
     operations = args.suite == "operations"
-    cases = OPS_CASES if operations else CASES
-    test = "TestRujiraFINOperations" if operations else "TestRujiraFINPerformance"
+    sustained = args.suite == "sustained"
+    cases = SUSTAINED_CASES if sustained else OPS_CASES if operations else CASES
+    test = "TestRujiraFINSustained" if sustained else "TestRujiraFINOperations" if operations else "TestRujiraFINPerformance"
     node, upstream, flags = arb.verify_profile(args.version)
     out = args.out.resolve()
     with tempfile.TemporaryDirectory() as tmp:
@@ -179,6 +206,8 @@ def main():
         meta["suite"] = args.suite
         if operations:
             meta["operations_fixture_sha256"] = arb.sha(OPS_FIXTURE)
+        if sustained:
+            meta["sustained_fixture_sha256"] = arb.sha(SUSTAINED_FIXTURE)
         if context := os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT"):
             meta["configured_profile"] = {k: v for k, v in json.loads(Path(context).read_text()).items()
                                           if k != "node"}
@@ -188,6 +217,8 @@ def main():
         replacements = {str(node / "app/rujira_fin_gas_test.go"): str(FIXTURE)}
         if operations:
             replacements[str(node / "app/rujira_fin_ops_test.go")] = str(OPS_FIXTURE)
+        if sustained:
+            replacements[str(node / "app/rujira_fin_sustained_test.go")] = str(SUSTAINED_FIXTURE)
         replacements.update(legacy_mapping)
         arb.save(overlay, {"Replace": replacements})
         binary = stage / "fin.test"
