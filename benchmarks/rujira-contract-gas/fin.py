@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Measure FIN execution and full book queries on a configured THORNode."""
 import argparse
-import datetime
 import json
 import math
 import os
@@ -195,36 +194,23 @@ def main():
         # A shared Swap manifest can also pin a Vault which this suite does not use.
         artifacts = {k: {name: inputs[k][name] for name in ("source", "fin", "swap")}
                      for k in ("baseline", "candidate")}
-        meta = {"started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                "artifacts": artifacts, "repetitions": 2, "samples_per_run": 10,
-                "simulator": arb.output("git", "rev-parse", "HEAD"),
-                "node_commit": upstream["thornode"]["commit"], "node_version": args.version,
-                "wasmd": upstream["wasmd"]["version"], "wasmvm": upstream["runtime"]["wasmvm"],
-                "go": arb.output("go", "version", cwd=node), "ldflags": flags,
-                "fixture_sha256": arb.sha(FIXTURE), "runner_sha256": arb.sha(Path(__file__)),
-                "helpers_sha256": arb.sha(Path(arb.__file__)), **legacy_metadata}
-        meta["suite"] = args.suite
+        meta = arb.run_metadata(node, upstream, flags, args.version, artifacts,
+                                FIXTURE, Path(__file__), samples_per_run=10,
+                                helpers_sha256=arb.sha(Path(arb.__file__)),
+                                suite=args.suite, **legacy_metadata)
         if operations:
             meta["operations_fixture_sha256"] = arb.sha(OPS_FIXTURE)
         if sustained:
             meta["sustained_fixture_sha256"] = arb.sha(SUSTAINED_FIXTURE)
-        if context := os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT"):
-            meta["configured_profile"] = {k: v for k, v in json.loads(Path(context).read_text()).items()
-                                          if k != "node"}
         out.mkdir(parents=True, exist_ok=False)
         arb.save(out / "metadata.json", meta)
-        overlay = stage / "overlay.json"
         replacements = {str(node / "app/rujira_fin_gas_test.go"): str(FIXTURE)}
         if operations:
             replacements[str(node / "app/rujira_fin_ops_test.go")] = str(OPS_FIXTURE)
         if sustained:
             replacements[str(node / "app/rujira_fin_sustained_test.go")] = str(SUSTAINED_FIXTURE)
         replacements.update(legacy_mapping)
-        arb.save(overlay, {"Replace": replacements})
-        binary = stage / "fin.test"
-        subprocess.run(["go", "test", "-mod=readonly", "-tags", "mainnet", "-c",
-                        "-vet=off", "-ldflags", "-s -w " + flags,
-                        "-overlay", str(overlay), "-o", str(binary), "./app"], cwd=node, check=True)
+        binary = arb.compile_fixture(node, stage, flags, "fin.test", replacements)
         a = measure(binary, node, paths["baseline"], out / "baseline", test, cases)
         b = measure(binary, node, paths["candidate"], out / "candidate", test, cases)
     compare(a, b, meta, out, cases)

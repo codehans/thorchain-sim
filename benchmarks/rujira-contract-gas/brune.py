@@ -2,7 +2,6 @@
 """Compare bRUNE maker, native refund and revenue gas on one configured node."""
 
 import argparse
-import datetime
 import json
 import os
 from pathlib import Path
@@ -60,6 +59,12 @@ def parse(log):
                    **({"native": native[case]} if case in native else {})} for case in CASES}
 
 
+def require_same_fin(manifest):
+    """Keep FIN bytecode fixed when attributing a gas change to bRUNE."""
+    if manifest["baseline"]["fin"]["sha256"] != manifest["candidate"]["fin"]["sha256"]:
+        raise ValueError("use identical supporting FIN Wasm for bRUNE comparisons")
+
+
 def measure(binary, node, inputs, out):
     env = dict(os.environ, RUJ_BRUNE_WASM=inputs["brune"], RUJ_BRUNE_FIN_WASM=inputs["fin"])
     out.mkdir()
@@ -91,28 +96,13 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         stage = Path(tmp)
         manifest, inputs = arb.artifacts(args.manifest.resolve(), stage, ("brune", "fin"))
-        metadata = {
-            "started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            "artifacts": manifest, "simulator": arb.output("git", "rev-parse", "HEAD"),
-            "node_commit": upstream["thornode"]["commit"], "node_version": args.version,
-            "wasmd": upstream["wasmd"]["version"], "wasmvm": upstream["runtime"]["wasmvm"],
-            "go": arb.output("go", "version", cwd=node), "fixture_sha256": arb.sha(SUITE),
-            "runner_sha256": arb.sha(Path(__file__)), "ldflags": flags, "repetitions": 2,
-        }
-        context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
-        if context_path:
-            metadata["configured_profile"] = {
-                key: value for key, value in json.loads(Path(context_path).read_text()).items()
-                if key != "node"
-            }
+        require_same_fin(manifest)
+        metadata = arb.run_metadata(node, upstream, flags, args.version, manifest,
+                                    SUITE, Path(__file__))
         out.mkdir(parents=True, exist_ok=False)
         arb.save(out / "metadata.json", metadata)
-        overlay = stage / "overlay.json"
-        arb.save(overlay, {"Replace": {str(node / "app/rujira_brune_gas_test.go"): str(SUITE)}})
-        binary = stage / "brune.test"
-        subprocess.run(["go", "test", "-mod=readonly", "-tags", "mainnet", "-c",
-                        "-vet=off", "-ldflags", "-s -w " + flags,
-                        "-overlay", str(overlay), "-o", str(binary), "./app"], cwd=node, check=True)
+        binary = arb.compile_fixture(node, stage, flags, "brune.test",
+                                     {str(node / "app/rujira_brune_gas_test.go"): str(SUITE)})
         baseline = measure(binary, node, inputs["baseline"], out / "baseline")
         candidate = measure(binary, node, inputs["candidate"], out / "candidate")
     report = {}

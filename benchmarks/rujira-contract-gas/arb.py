@@ -33,6 +33,38 @@ def save(path, data):
     path.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n")
 
 
+def run_metadata(node, upstream, flags, version, artifacts, fixture, runner, **extra):
+    """Record the pins shared by every configured contract gas comparison."""
+    metadata = {
+        "started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "artifacts": artifacts, "repetitions": 2,
+        "simulator": output("git", "rev-parse", "HEAD"),
+        "node_commit": upstream["thornode"]["commit"], "node_version": version,
+        "wasmd": upstream["wasmd"]["version"], "wasmvm": upstream["runtime"]["wasmvm"],
+        "go": output("go", "version", cwd=node), "ldflags": flags,
+        "fixture_sha256": sha(fixture), "runner_sha256": sha(runner),
+    }
+    context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
+    if context_path:
+        metadata["configured_profile"] = {
+            key: value for key, value in json.loads(Path(context_path).read_text()).items()
+            if key != "node"
+        }
+    metadata.update(extra)
+    return metadata
+
+
+def compile_fixture(node, stage, flags, name, replacements):
+    """Compile an optional Go fixture into a disposable simulator test binary."""
+    overlay = stage / "overlay.json"
+    save(overlay, {"Replace": replacements})
+    binary = stage / name
+    subprocess.run(["go", "test", "-mod=readonly", "-tags", "mainnet", "-c",
+                    "-vet=off", "-ldflags", "-s -w " + flags,
+                    "-overlay", str(overlay), "-o", str(binary), "./app"], cwd=node, check=True)
+    return binary
+
+
 def parse(log):
     """Reject truncated logs, missing jobs and unexpected work, even after a zero exit."""
     rows = [json.loads(line.split("ARB_GAS ", 1)[1])
@@ -197,30 +229,13 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         stage = Path(tmp)
         manifest, inputs = artifacts(args.manifest.resolve(), stage)
-        metadata = {
-            "started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            "diagnostic": args.diagnostic, "artifacts": manifest,
-            "simulator": output("git", "rev-parse", "HEAD"),
-            "node_commit": upstream["thornode"]["commit"], "node_version": args.version,
-            "wasmd": upstream["wasmd"]["version"], "wasmvm": upstream["runtime"]["wasmvm"],
-            "go": output("go", "version", cwd=node), "fixture_sha256": sha(SUITE),
-            "runner_sha256": sha(Path(__file__)), "ldflags": flags, "repetitions": 2,
-        }
-        context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
-        if context_path:
-            metadata["configured_profile"] = {
-                key: value for key, value in json.loads(Path(context_path).read_text()).items()
-                if key != "node"
-            }
+        metadata = run_metadata(node, upstream, flags, args.version, manifest,
+                                SUITE, Path(__file__), diagnostic=args.diagnostic)
         out.mkdir(parents=True, exist_ok=False)
         save(out / "metadata.json", metadata)
         # One binary, one native profile and the same Go overlay for both builds.
-        overlay = stage / "overlay.json"
-        save(overlay, {"Replace": {str(node / "app/rujira_arb_gas_test.go"): str(SUITE)}})
-        binary = stage / "arb.test"
-        subprocess.run(["go", "test", "-mod=readonly", "-tags", "mainnet", "-c",
-                        "-vet=off", "-ldflags", "-s -w " + flags,
-                        "-overlay", str(overlay), "-o", str(binary), "./app"], cwd=node, check=True)
+        binary = compile_fixture(node, stage, flags, "arb.test",
+                                 {str(node / "app/rujira_arb_gas_test.go"): str(SUITE)})
         baseline = measure(binary, node, inputs["baseline"], out / "baseline")
         candidate = measure(binary, node, inputs["candidate"], out / "candidate")
     report = compare(baseline, candidate)

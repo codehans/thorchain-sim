@@ -55,7 +55,7 @@ python3 -B "$suite/swap.py" --version "$EXPECTED_THORNODE_VERSION" /path/to/inpu
 
 Set `EXPECTED_THORNODE_VERSION` explicitly. Add `--diagnostic` for a rehearsal. Use a fresh output directory. The profile, native commit, build flags and supplied hashes are checked before compilation. A temporary Go overlay adds the test. If the earlier mixed test pins a synthetic validator to an old release, the overlay sets that assignment to the verified runtime. The runner records both hashes and whether it made that adjustment. The simulator checkout stays unchanged.
 
-For a comparison with an older Swap maker whose quote ladder and events differ from the current maker-only fixture, pass `--suite mixed`. This runs only the twelve mixed FIN swaps, including the six FIN-only rows. It retains identical inputs on both builds and records the selected suite in metadata. Do not treat it as coverage of maker-only quote or borrow cases.
+For a comparison with an older Swap maker whose quote ladder and events differ from the current maker-only fixture, pass `--suite mixed`. This runs only the twelve mixed FIN swaps, including the six FIN-only rows. It retains identical inputs on both builds and records the selected suite in metadata. The output uses neutral baseline and comparison headings with the manifest's source labels; the runner does not infer deployment status. Do not treat it as coverage of maker-only quote or borrow cases.
 
 ## Read the comparison
 

@@ -153,6 +153,16 @@ type bruneGasFixture struct {
 	mustJSON   func(any) []byte
 }
 
+func (f *bruneGasFixture) executeSwap(t *testing.T, ctx sdk.Context, denom string, input int64) (uint64, sdk.Events) {
+	t.Helper()
+	metered := ctx.WithEventManager(sdk.NewEventManager()).WithGasMeter(storetypes.NewGasMeter(100_000_000))
+	_, err := f.permission.Execute(wasmtypes.WithTXCounter(metered, 1), f.fin, f.trader,
+		[]byte(`{"swap":{"yolo":{"to":null,"callback":null}}}`),
+		sdk.NewCoins(sdk.NewInt64Coin(denom, input)))
+	require.NoError(t, err)
+	return metered.GasMeter().GasConsumed(), metered.EventManager().Events()
+}
+
 func setupBruneGasFixture(t *testing.T, bruneCode, finCode []byte, nodeCount int) *bruneGasFixture {
 	t.Helper()
 	sdk.GetConfig().SetBech32PrefixForAccount("thor", "thorpub")
@@ -248,6 +258,106 @@ func setupBruneGasFixture(t *testing.T, bruneCode, finCode []byte, nodeCount int
 	}
 }
 
+func runBruneRefreshCase(t *testing.T, fixture *bruneGasFixture, caseName, operation string, nodeCount int) {
+	t.Helper()
+	app, ctx := fixture.app, fixture.ctx
+	permission, brune, fin := fixture.permission, fixture.brune, fixture.fin
+	refresh := func(measured bool) uint64 {
+		metered := ctx.WithGasMeter(storetypes.NewGasMeter(100_000_000))
+		_, err := permission.Execute(wasmtypes.WithTXCounter(metered, 1), brune, fin,
+			[]byte(`{"refresh_nodes":{}}`), nil)
+		require.NoError(t, err)
+		if measured {
+			return metered.GasMeter().GasConsumed()
+		}
+		return 0
+	}
+	if operation == "refresh-warm" {
+		refresh(false)
+	}
+	if operation == "churn" {
+		node := fixture.nodes[0]
+		node.Bond = cosmos.ZeroUint()
+		node.RequestedToLeave = true
+		require.NoError(t, app.ThorchainKeeper.SetNodeAccount(ctx, node))
+		_, err := app.WasmKeeper.Sudo(ctx, brune, fixture.mustJSON(map[string]any{"process_node": map[string]string{"addr": node.NodeAddress.String()}}))
+		require.NoError(t, err)
+	}
+	gas := refresh(true)
+	state, err := app.WasmKeeper.QuerySmart(ctx, brune, []byte(`{"state":{}}`))
+	require.NoError(t, err)
+	var parsed struct {
+		Nodes struct {
+			Nodes []struct {
+				IsLeaving bool `json:"is_leaving"`
+			} `json:"nodes"`
+		} `json:"nodes"`
+	}
+	require.NoError(t, json.Unmarshal(state, &parsed))
+	require.Len(t, parsed.Nodes.Nodes, nodeCount)
+	leaving := 0
+	for _, n := range parsed.Nodes.Nodes {
+		if n.IsLeaving {
+			leaving++
+		}
+	}
+	if operation == "churn" {
+		require.Equal(t, 1, leaving)
+	}
+	t.Logf("BRUNE_GAS case=%s nodes=%d operation=%s input=0 gas=%d", caseName, nodeCount, operation, gas)
+	t.Logf("BRUNE_OUTCOME case=%s json=%s", caseName, fixture.mustJSON(map[string]int{"registered_nodes": len(parsed.Nodes.Nodes), "leaving_nodes": leaving}))
+}
+
+func runBruneRevenueCase(t *testing.T, fixture *bruneGasFixture, caseName string, nodeCount int, amount int64) {
+	t.Helper()
+	app, ctx, brune := fixture.app, fixture.ctx, fixture.brune
+	// A funded maker first obtains a bonded position. An external RUNE
+	// receipt then becomes unearned revenue at the next ordinary trade.
+	fixture.executeSwap(t, ctx, "rune", 1_000_000_000)
+	const surplus = int64(100_000_000)
+	funds := sdk.NewCoins(sdk.NewInt64Coin("rune", surplus))
+	require.NoError(t, app.BankKeeper.MintCoins(ctx, types.ModuleName, funds))
+	require.NoError(t, app.BankKeeper.SendCoinsFromModuleToAccount(ctx, types.ModuleName, brune, funds))
+	gasRecognize, _ := fixture.executeSwap(t, ctx, "rune", amount)
+	state, queryErr := app.WasmKeeper.QuerySmart(ctx, brune, []byte(`{"state":{}}`))
+	require.NoError(t, queryErr)
+	var recognized struct {
+		Revenue struct {
+			Pending string `json:"pending"`
+			Due     string `json:"due"`
+		} `json:"revenue"`
+	}
+	require.NoError(t, json.Unmarshal(state, &recognized))
+	require.NotEqual(t, "0", recognized.Revenue.Pending)
+	stakeBefore := app.BankKeeper.GetBalance(ctx, fixture.owner, "rune").Amount
+	ctx = ctx.WithBlockHeight(ctx.BlockHeight() + 1).WithBlockTime(ctx.BlockTime().Add(604801 * time.Second))
+	gasPay, _ := fixture.executeSwap(t, ctx, "rune", amount)
+	stakeAfter := app.BankKeeper.GetBalance(ctx, fixture.owner, "rune").Amount
+	require.True(t, stakeAfter.GT(stakeBefore), "mature rewards must reach the staking recipient")
+	state, queryErr = app.WasmKeeper.QuerySmart(ctx, brune, []byte(`{"state":{}}`))
+	require.NoError(t, queryErr)
+	var paid struct {
+		Revenue struct {
+			Pending string `json:"pending"`
+			Due     string `json:"due"`
+		} `json:"revenue"`
+	}
+	require.NoError(t, json.Unmarshal(state, &paid))
+	expectedPayment, parseErr := strconv.ParseInt(recognized.Revenue.Pending, 10, 64)
+	require.NoError(t, parseErr)
+	require.Equal(t, expectedPayment, stakeAfter.Sub(stakeBefore).Int64(), "mature pending rewards must be paid once")
+	require.Equal(t, "0", paid.Revenue.Pending, "completed release must clear pending rewards")
+	outcome := fixture.mustJSON(map[string]string{
+		"pending_after_recognition": recognized.Revenue.Pending,
+		"due_after_recognition":     recognized.Revenue.Due,
+		"pending_after_payment":     paid.Revenue.Pending,
+		"due_after_payment":         paid.Revenue.Due,
+		"staking_rune_delta":        stakeAfter.Sub(stakeBefore).String(),
+	})
+	t.Logf("BRUNE_GAS case=%s nodes=%d operation=revenue input=%d transactions=2 gas=%d max_gas=%d recognition_gas=%d payment_gas=%d", caseName, nodeCount, amount, gasRecognize+gasPay, max(gasRecognize, gasPay), gasRecognize, gasPay)
+	t.Logf("BRUNE_OUTCOME case=%s json=%s", caseName, outcome)
+}
+
 func runBruneGasCase(t *testing.T, bruneCode, finCode []byte, caseName, operation string, nodeCount int, amount int64) {
 	fixture := setupBruneGasFixture(t, bruneCode, finCode, nodeCount)
 	app, ctx := fixture.app, fixture.ctx
@@ -255,50 +365,11 @@ func runBruneGasCase(t *testing.T, bruneCode, finCode []byte, caseName, operatio
 	trader, nodes, mustJSON := fixture.trader, fixture.nodes, fixture.mustJSON
 	var err error
 	if operation == "refresh" || operation == "refresh-warm" || operation == "churn" {
-		refresh := func(measured bool) uint64 {
-			metered := ctx.WithGasMeter(storetypes.NewGasMeter(100_000_000))
-			_, err := permission.Execute(wasmtypes.WithTXCounter(metered, 1), brune, fin,
-				[]byte(`{"refresh_nodes":{}}`), nil)
-			require.NoError(t, err)
-			if measured {
-				return metered.GasMeter().GasConsumed()
-			}
-			return 0
-		}
-		if operation == "refresh-warm" {
-			refresh(false)
-		}
-		if operation == "churn" {
-			node := nodes[0]
-			node.Bond = cosmos.ZeroUint()
-			node.RequestedToLeave = true
-			require.NoError(t, app.ThorchainKeeper.SetNodeAccount(ctx, node))
-			_, err = app.WasmKeeper.Sudo(ctx, brune, mustJSON(map[string]any{"process_node": map[string]string{"addr": node.NodeAddress.String()}}))
-			require.NoError(t, err)
-		}
-		gas := refresh(true)
-		state, err := app.WasmKeeper.QuerySmart(ctx, brune, []byte(`{"state":{}}`))
-		require.NoError(t, err)
-		var parsed struct {
-			Nodes struct {
-				Nodes []struct {
-					IsLeaving bool `json:"is_leaving"`
-				} `json:"nodes"`
-			} `json:"nodes"`
-		}
-		require.NoError(t, json.Unmarshal(state, &parsed))
-		require.Len(t, parsed.Nodes.Nodes, nodeCount)
-		leaving := 0
-		for _, n := range parsed.Nodes.Nodes {
-			if n.IsLeaving {
-				leaving++
-			}
-		}
-		if operation == "churn" {
-			require.Equal(t, 1, leaving)
-		}
-		t.Logf("BRUNE_GAS case=%s nodes=%d operation=%s input=0 gas=%d", caseName, nodeCount, operation, gas)
-		t.Logf("BRUNE_OUTCOME case=%s json=%s", caseName, mustJSON(map[string]int{"registered_nodes": len(parsed.Nodes.Nodes), "leaving_nodes": leaving}))
+		runBruneRefreshCase(t, fixture, caseName, operation, nodeCount)
+		return
+	}
+	if operation == "revenue" {
+		runBruneRevenueCase(t, fixture, caseName, nodeCount, amount)
 		return
 	}
 	if operation == "order" || operation == "order-stress" || operation == "order-stress-blocks" || operation == "order-control" {
@@ -320,68 +391,16 @@ func runBruneGasCase(t *testing.T, bruneCode, finCode []byte, caseName, operatio
 	beforeBrune := app.BankKeeper.GetBalance(ctx, trader, "x/brune").Amount
 	var measuredEvents sdk.Events
 	swap := func(denom string, input int64, measured bool) uint64 {
-		metered := ctx.WithEventManager(sdk.NewEventManager()).WithGasMeter(storetypes.NewGasMeter(100_000_000))
-		_, err := permission.Execute(wasmtypes.WithTXCounter(metered, 1), fin, trader,
-			[]byte(`{"swap":{"yolo":{"to":null,"callback":null}}}`),
-			sdk.NewCoins(sdk.NewInt64Coin(denom, input)))
-		require.NoError(t, err)
+		gas, events := fixture.executeSwap(t, ctx, denom, input)
 		if measured {
-			measuredEvents = append(measuredEvents, metered.EventManager().Events()...)
-			return metered.GasMeter().GasConsumed()
+			measuredEvents = append(measuredEvents, events...)
+			return gas
 		}
 		return 0
 	}
 	var gas uint64
 	maxGas := uint64(0)
 	transactions := 1
-	if operation == "revenue" {
-		// A funded maker first obtains a bonded position. An external RUNE
-		// receipt then becomes unearned revenue at the next ordinary trade.
-		swap("rune", 1_000_000_000, false)
-		const surplus = int64(100_000_000)
-		funds := sdk.NewCoins(sdk.NewInt64Coin("rune", surplus))
-		require.NoError(t, app.BankKeeper.MintCoins(ctx, types.ModuleName, funds))
-		require.NoError(t, app.BankKeeper.SendCoinsFromModuleToAccount(ctx, types.ModuleName, brune, funds))
-		gasRecognize := swap("rune", amount, true)
-		state, queryErr := app.WasmKeeper.QuerySmart(ctx, brune, []byte(`{"state":{}}`))
-		require.NoError(t, queryErr)
-		var recognized struct {
-			Revenue struct {
-				Pending string `json:"pending"`
-				Due     string `json:"due"`
-			} `json:"revenue"`
-		}
-		require.NoError(t, json.Unmarshal(state, &recognized))
-		require.NotEqual(t, "0", recognized.Revenue.Pending)
-		stakeBefore := app.BankKeeper.GetBalance(ctx, fixture.owner, "rune").Amount
-		ctx = ctx.WithBlockHeight(ctx.BlockHeight() + 1).WithBlockTime(ctx.BlockTime().Add(604801 * time.Second))
-		gasPay := swap("rune", amount, true)
-		stakeAfter := app.BankKeeper.GetBalance(ctx, fixture.owner, "rune").Amount
-		require.True(t, stakeAfter.GT(stakeBefore), "mature rewards must reach the staking recipient")
-		state, queryErr = app.WasmKeeper.QuerySmart(ctx, brune, []byte(`{"state":{}}`))
-		require.NoError(t, queryErr)
-		var paid struct {
-			Revenue struct {
-				Pending string `json:"pending"`
-				Due     string `json:"due"`
-			} `json:"revenue"`
-		}
-		require.NoError(t, json.Unmarshal(state, &paid))
-		expectedPayment, parseErr := strconv.ParseInt(recognized.Revenue.Pending, 10, 64)
-		require.NoError(t, parseErr)
-		require.Equal(t, expectedPayment, stakeAfter.Sub(stakeBefore).Int64(), "mature pending rewards must be paid once")
-		require.Equal(t, "0", paid.Revenue.Pending, "completed release must clear pending rewards")
-		outcome := mustJSON(map[string]string{
-			"pending_after_recognition": recognized.Revenue.Pending,
-			"due_after_recognition":     recognized.Revenue.Due,
-			"pending_after_payment":     paid.Revenue.Pending,
-			"due_after_payment":         paid.Revenue.Due,
-			"staking_rune_delta":        stakeAfter.Sub(stakeBefore).String(),
-		})
-		t.Logf("BRUNE_GAS case=%s nodes=%d operation=%s input=%d transactions=2 gas=%d max_gas=%d recognition_gas=%d payment_gas=%d", caseName, nodeCount, operation, amount, gasRecognize+gasPay, max(gasRecognize, gasPay), gasRecognize, gasPay)
-		t.Logf("BRUNE_OUTCOME case=%s json=%s", caseName, outcome)
-		return
-	}
 	if operation == "buy-stress" {
 		transactions = 32
 		for i := 0; i < transactions; i++ {

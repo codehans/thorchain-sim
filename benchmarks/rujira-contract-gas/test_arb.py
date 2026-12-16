@@ -36,6 +36,38 @@ class ArbTest(unittest.TestCase):
     def setUp(self):
         self.rows = rows_for_tests()
 
+    def test_shared_runner_pins_context_and_compiles_only_the_overlay(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            node = root / "node"
+            (node / "app").mkdir(parents=True)
+            fixture = root / "fixture.go"
+            runner = root / "runner.py"
+            fixture.write_bytes(b"fixture")
+            runner.write_bytes(b"runner")
+            context = root / "context.json"
+            context.write_text(json.dumps({"node": str(node), "version": "3.22.0",
+                                           "source_commit": "a" * 40}))
+            upstream = {"thornode": {"commit": "a" * 40},
+                        "wasmd": {"version": "v0.54.12"},
+                        "runtime": {"wasmvm": "v2.2.11"}}
+            with patch.dict(os.environ, RUJIRA_SIM_COMPOSED_CONTEXT=str(context)):
+                with patch.object(arb, "output", side_effect=["sim-head", "go version test"]):
+                    meta = arb.run_metadata(node, upstream, "flags", "3.22.0",
+                                            {"baseline": {}}, fixture, runner, suite="test")
+            self.assertEqual("sim-head", meta["simulator"])
+            self.assertEqual("a" * 40, meta["configured_profile"]["source_commit"])
+            self.assertNotIn("node", meta["configured_profile"])
+            self.assertEqual(arb.sha(fixture), meta["fixture_sha256"])
+            self.assertEqual("test", meta["suite"])
+            replacement = {str(node / "app/fixture_test.go"): str(fixture)}
+            with patch.object(arb.subprocess, "run") as go:
+                binary = arb.compile_fixture(node, root, "flags", "fixture.test", replacement)
+            self.assertEqual(root / "fixture.test", binary)
+            self.assertEqual(replacement, json.loads((root / "overlay.json").read_text())["Replace"])
+            self.assertEqual(node, go.call_args.kwargs["cwd"])
+            self.assertIn("-overlay", go.call_args.args[0])
+
     def test_complete_run(self):
         self.assertEqual(self.rows, arb.parse(log(self.rows)))
         report = arb.compare(self.rows, self.rows)

@@ -2,7 +2,7 @@
 
 This optional suite runs the same synthetic bRUNE/RUNE FIN market with deployed and candidate bRUNE Wasm on one configured THORNode runtime. It does not broadcast transactions. The current benchmark covers 19 cases.
 
-The manifest has `baseline` and `candidate` objects. Each needs a descriptive `source` and `brune` and `fin` objects with absolute `path` and expected `sha256`. Use the same FIN Wasm on both sides when measuring a bRUNE change. Store the manifest and Wasm outside the Git tree.
+The manifest has `baseline` and `candidate` objects. Each needs a descriptive `source` and `brune` and `fin` objects with absolute `path` and expected `sha256`. Use the same FIN Wasm on both sides when measuring a bRUNE change; the runner rejects different FIN hashes. Store the manifest and Wasm outside the Git tree.
 
 ```bash
 python3 scripts/configured.py build --source /absolute/thornode-private-checkout \

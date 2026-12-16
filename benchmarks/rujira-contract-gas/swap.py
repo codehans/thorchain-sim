@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Compare FIN/Swap on one pinned simulator with matched Wasm and native runtime checks."""
 import argparse
-import datetime
 import json
 import os
 from pathlib import Path
@@ -159,6 +158,24 @@ def render(report, meta, before, after):
     return "\n".join(lines)
 
 
+def render_mixed(report, meta):
+    """Use manifest provenance rather than assuming either build was deployed."""
+    lines = [f"# Mixed FIN swaps on THORNode {meta['node_version']}", "",
+             f"Baseline {meta['artifacts']['baseline']['source']}. "
+             f"Comparison {meta['artifacts']['candidate']['source']}.", "",
+             "SDK gas. FIN-only rows exclude EndBlock; lifecycle rows include it.", "",
+             "| Case | Baseline gas | Comparison gas | Change | Outcome |",
+             "| --- | ---: | ---: | ---: | --- |"]
+    for case in MIXED:
+        item = report[case]
+        m = item["metrics"]["gas"]
+        change = m["change_pct"]
+        outcome = ", ".join(item["changes"]) or "Same"
+        lines.append(f"| {case} | {m['baseline']:,} | {m['candidate']:,} | "
+                     f"{change:+.3f}% | {outcome} |")
+    return "\n".join(lines) + "\n"
+
+
 def overlay(stage, node, version):
     # The existing mixed test may pin a synthetic validator to an old version.
     # Align only that test constant in a temporary overlay. Never alter node logic.
@@ -177,9 +194,8 @@ def overlay(stage, node, version):
         replacement[str(mixed)] = str(effective)
     legacy_mapping, legacy_metadata = legacy_upload.prepare(node, stage)
     replacement.update(legacy_mapping)
-    arb.save(stage / "overlay.json", {"Replace": replacement})
-    return {"mixed_original": arb.sha(fixture), "mixed_effective": arb.sha(effective),
-            "validator_override": text != source, **legacy_metadata}
+    return replacement, {"mixed_original": arb.sha(fixture), "mixed_effective": arb.sha(effective),
+                         "validator_override": text != source, **legacy_metadata}
 
 
 def measure(binary, node, paths, dest, mixed_only=False):
@@ -233,30 +249,14 @@ def main():
         inputs, paths = arb.artifacts(args.manifest.resolve(), stage, ("fin", "swap", "vault"))
         if inputs["baseline"]["vault"] != inputs["candidate"]["vault"]:
             raise ValueError("use identical supporting Vault Wasm")
-        meta = {
-            "started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            "diagnostic": args.diagnostic, "artifacts": inputs, "repetitions": 2,
-            "simulator": arb.output("git", "rev-parse", "HEAD"),
-            "node_commit": upstream["thornode"]["commit"], "node_version": args.version,
-            "wasmd": upstream["wasmd"]["version"], "wasmvm": upstream["runtime"]["wasmvm"],
-            "go": arb.output("go", "version", cwd=node), "ldflags": flags, "mixed_cases": MIXED,
-            "fixture_sha256": arb.sha(SUITE), "runner_sha256": arb.sha(Path(__file__)),
-            "suite": args.suite,
-            "helpers_sha256": arb.sha(Path(arb.__file__)), **overlay(stage, node, args.version),
-        }
-        context_path = os.environ.get("RUJIRA_SIM_COMPOSED_CONTEXT")
-        if context_path:
-            meta["configured_profile"] = {
-                key: value for key, value in json.loads(Path(context_path).read_text()).items()
-                if key != "node"
-            }
+        replacements, overlay_metadata = overlay(stage, node, args.version)
+        meta = arb.run_metadata(node, upstream, flags, args.version, inputs,
+                                SUITE, Path(__file__), diagnostic=args.diagnostic,
+                                mixed_cases=MIXED, suite=args.suite,
+                                helpers_sha256=arb.sha(Path(arb.__file__)), **overlay_metadata)
         out.mkdir(parents=True, exist_ok=False)
         arb.save(out / "metadata.json", meta)
-        binary = stage / "swap.test"
-        subprocess.run(["go", "test", "-mod=readonly", "-tags", "mainnet", "-c",
-                        "-vet=off", "-ldflags", "-s -w " + flags,
-                        "-overlay", str(stage / "overlay.json"), "-o", str(binary), "./app"],
-                       cwd=node, check=True)
+        binary = arb.compile_fixture(node, stage, flags, "swap.test", replacements)
         baseline = measure(binary, node, paths["baseline"], out / "baseline", args.suite == "mixed")
         candidate = measure(binary, node, paths["candidate"], out / "candidate", args.suite == "mixed")
     if args.suite == "mixed":
@@ -267,20 +267,7 @@ def main():
         report = compare(baseline, candidate)
     arb.save(out / "comparison.json", report)
     if args.suite == "mixed":
-        # Render the two relevant groups without pretending maker-only cases ran.
-        lines = [f"# Mixed FIN swaps on THORNode {args.version}", "",
-                 "SDK gas. FIN-only rows exclude EndBlock; lifecycle rows include it.", "",
-                 "| Case | Previous gas | Deployed gas | Change | Outcome |",
-                 "| --- | ---: | ---: | ---: | --- |"]
-        for case in MIXED:
-            item = report[case]
-            m = item["metrics"]["gas"]
-            change = m["change_pct"]
-            outcome = ", ".join(item["changes"]) or "Same"
-            lines.append(f"| {case} | {m['baseline']:,} | {m['candidate']:,} | "
-                         f"{change:+.3f}% | {outcome} |")
-        lines.append("")
-        (out / "comparison.md").write_text("\n".join(lines))
+        (out / "comparison.md").write_text(render_mixed(report, meta))
     else:
         (out / "comparison.md").write_text(render(report, meta, baseline, candidate))
     changes = {case: item["changes"] for case, item in report.items() if item["changes"]}

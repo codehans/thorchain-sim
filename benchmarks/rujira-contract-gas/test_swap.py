@@ -107,10 +107,11 @@ class SwapTest(unittest.TestCase):
             source = node / "app/simulation_mixed_liquidity_test.go"
             original = '\tnode.Version = "1.2.3"\n'
             source.write_text(original)
-            info = swap.overlay(node, node, "1.2.4")
+            mapping, info = swap.overlay(node, node, "1.2.4")
             self.assertTrue(info["validator_override"])
             self.assertEqual(original, source.read_text())
             self.assertIn('"1.2.4"', (node / source.name).read_text())
+            self.assertEqual(str(node / source.name), mapping[str(source)])
 
     def test_configured_profile_can_overlay_the_public_mixed_fixture(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -118,10 +119,22 @@ class SwapTest(unittest.TestCase):
             node.mkdir()
             stage = Path(tmp) / "stage"
             stage.mkdir()
-            info = swap.overlay(stage, node, "3.22.0")
-            mapping = json.loads((stage / "overlay.json").read_text())["Replace"]
+            mapping, info = swap.overlay(stage, node, "3.22.0")
             self.assertIn(str(node / "app/simulation_mixed_liquidity_test.go"), mapping)
             self.assertEqual(64, len(info["mixed_original"]))
+
+    def test_mixed_report_does_not_assume_deployment_provenance(self):
+        rows = {case: {"metrics": {"gas": {"baseline": 10, "candidate": 11,
+                                          "change_pct": 10.0}}, "changes": []}
+                for case in swap.MIXED}
+        meta = {"node_version": "test", "artifacts": {
+            "baseline": {"source": "source-built control"},
+            "candidate": {"source": "experimental Wasm"}}}
+        report = swap.render_mixed(rows, meta)
+        self.assertIn("Baseline source-built control", report)
+        self.assertIn("Comparison experimental Wasm", report)
+        self.assertIn("| Baseline gas | Comparison gas |", report)
+        self.assertNotIn("Deployed gas", report)
 
     def test_mismatched_runtime_fails_before_build(self):
         with self.assertRaisesRegex(SystemExit, "No run started"):

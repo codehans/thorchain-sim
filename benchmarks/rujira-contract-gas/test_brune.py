@@ -19,6 +19,14 @@ def log(*, omit=None, duplicate=None, native=True):
 
 
 class BruneTest(unittest.TestCase):
+    def test_comparison_requires_the_same_fin_wasm(self):
+        manifest = {"baseline": {"fin": {"sha256": "a" * 64}},
+                    "candidate": {"fin": {"sha256": "a" * 64}}}
+        brune.require_same_fin(manifest)
+        manifest["candidate"]["fin"]["sha256"] = "b" * 64
+        with self.assertRaisesRegex(ValueError, "identical supporting FIN"):
+            brune.require_same_fin(manifest)
+
     def test_complete_run_preserves_native_and_economic_evidence(self):
         rows = brune.parse(log())
         self.assertEqual(list(rows), list(brune.CASES))
