@@ -1,0 +1,257 @@
+{
+  "height": 29134876,
+  "txhash": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0",
+  "swap_contract": "thor1prh3ue5nd4he254eyg3vq4lxvzed65afp9prv9qvdl2cwfq6xcnqah3aet",
+  "vault": "thor1hs6wzyk4tf25ujd7lu07hhnkj4tl38m3wpp6qqw50y5r3e3x7zksnvj3qr",
+  "pool_before_height": 29134875,
+  "pools": {
+    "ETH.GUSD-0X056FD409E1D7A124BD7017459DFEA2F387B6D5CD": {
+      "balance_asset": 2807505490754,
+      "balance_rune": 6673179362899,
+      "decimals": 2
+    },
+    "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48": {
+      "balance_asset": 193170080888641,
+      "balance_rune": 435552664245078,
+      "decimals": 6
+    }
+  },
+  "native_slip_bps": 10,
+  "vault_debt_atomic": {
+    "29134875": 345011698235,
+    "29134876": 453679135756,
+    "29134890": 348808112801
+  },
+  "rows": [
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4345899000
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-1",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4332855800
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-2",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4193479200
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-3",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4120235600
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-4",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4108107500
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-5",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4096423700
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-6",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4084298700
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-7",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4072617800
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-8",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4060938400
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-9",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4048817900
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-10",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4319814300
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-11",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4306774600
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-12",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4294179600
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-13",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4281143300
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-14",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4268551700
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-15",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4255961700
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-16",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4243373300
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-17",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4230786600
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-18",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4218201600
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-19",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4205618200
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-20",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4180899000
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-21",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4168763200
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-22",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4156629000
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-23",
+      "input_atomic": 4166336093,
+      "promised_atomic": 4345602335,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828658,
+      "native_output_atomic": 4144496300
+    },
+    {
+      "native_id": "DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0-24",
+      "input_atomic": 4166336096,
+      "promised_atomic": 4345602338,
+      "maker_fee_atomic": 1094707,
+      "reserve_atomic": 30651801,
+      "unfloored_quote_atomic": 4378828661,
+      "native_output_atomic": 4132365200
+    }
+  ],
+  "sources": {
+    "transaction": "https://thorchain.ibs.team/api/cosmos/tx/v1beta1/txs/DD8E0CE53EBE16E4EFD8D761FF77E66831BBD81CABE6E4A0813667CC1C279DB0",
+    "native_results": "https://thorchain.ibs.team/rpc/block_results?height=29134876",
+    "historical_api": "https://thorchain.ibs.team/api"
+  }
+}

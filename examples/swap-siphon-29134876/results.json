@@ -1,0 +1,22 @@
+{
+  "height": 29134876,
+  "historical_funded_hedges": 25,
+  "historical_paid_plus_maker_fee_atomic": 108667426053,
+  "historical_native_output_atomic": 104871231200,
+  "historical_shortfall_atomic": 3796194853,
+  "first_old_payout_plus_fee_atomic": 4346697042,
+  "first_native_output_atomic": 4345899000,
+  "first_old_shortfall_atomic": 798042,
+  "preblock_ordinary_quote_atomic": 4378828658,
+  "preblock_certified_output_atomic": 4374253700,
+  "old_required_native_atomic": 4377348843,
+  "new_max_payout_atomic": 4342507192,
+  "new_first_margin_if_same_native_order_atomic": 2297101,
+  "new_same_pool_hedges_admissible_before_endblock": 1,
+  "vault_debt_atomic": {
+    "29134875": 345011698235,
+    "29134876": 453679135756,
+    "29134890": 348808112801
+  },
+  "scope": "historical events plus exact integer quote arithmetic; not a full-state future transaction replay"
+}
